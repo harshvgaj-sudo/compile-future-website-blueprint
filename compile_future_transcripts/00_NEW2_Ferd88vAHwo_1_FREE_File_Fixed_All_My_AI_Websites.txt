@@ -1,0 +1,291 @@
+================================================================================
+VIDEO: 1 FREE File Fixed All My AI Websites 🤯
+URL: https://www.youtube.com/watch?v=Ferd88vAHwo
+Published: 20261108 | Duration: 16:18 | Views: 21369
+Tags: design md, design.md, claude code design, claude code website, claude code web design, claude code design system, ai website design, ai slop website, make ai website look professional, free design md, open design md, claude code free, claude code tutorial, claude design alternative, claude design free, build website with ai, how to make a website with ai, astro js, tailwind css, google antigravity, ai website builder, website kaise banaye, claude code
+--------------------------------------------------------------------------------
+DESCRIPTION:
+Is your AI-built website looking like AI slop? Visitors (and Google) can tell instantly, and that kills your chances of earning from it. In this video I show you how to fix it with DESIGN.md, a single free file that makes Claude Code (or any AI agent) build websites with the design quality of brands like Apple, Stripe and Wise.
+
+DESIGN.md is just a markdown file in your project's root folder that holds your brand design: colours, typography, spacing, components and overall look & feel. Just like CLAUDE.md or AGENTS.md, your AI agent reads it automatically, so every page stays consistent, you write fewer correction prompts and you save tokens. It works with Claude Code, Cursor, Kilo Code, Codex and free AI agents too, whether you are fixing an existing website or building one from scratch. I build a full expense tracker app live using Astro JS.
+
+📥 What You'll Learn:
+- What DESIGN.md is: the one file that controls your website's brand design
+- Why AI websites look like AI slop, and how DESIGN.md saves tokens and limits
+- Where to get ~1,200 DESIGN.md files for FREE (with screenshots to preview)
+- How to fix an existing website's design with one prompt
+- How to let Claude pick the best DESIGN.md using the site's JSON index
+- Building an expense tracker from scratch in Astro JS with a Wise-style design
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://tothe.app/CFyt
+📸 Instagram: https://tothe.app/CFig
+🧵 Threads: https://tothe.app/Threads
+𝕏 X (Twitter): https://tothe.app/CFx
+✈️ Telegram: https://tothe.app/CFtg
+💬 WhatsApp: https://tothe.app/CFwa
+
+▶️ Playlists:
+- Earn with AI: https://www.youtube.com/playlist?list=PLal4oyrZYArSJNLkFookackDloK60bHdF
+- AI Token Saving Tricks: https://www.youtube.com/playlist?list=PLal4oyrZYArQzGMmHawjpmMwya49eL7I9
+- Code With AI FREE: https://www.youtube.com/playlist?list=PLal4oyrZYArT6jsniWUMppk-R1oAxdPlf
+
+🚀 Featured Videos:
+- 0 Jobs to ₹4L/Month The AI Business That Changed My Life: https://youtu.be/tDeLeyPvZn0
+- Use Claude Code FREE UNLIMITED: https://youtu.be/VwW-VcWdPSA
+- Claude Code Tutorial (2026): https://youtu.be/vGx5Y_gSEO0
+- Open Source Claude Code Alternative: https://youtu.be/B7wYBmpVsEg
+
+🛠️ Resources & Links:
+- OpenDESIGNmd (free DESIGN.md library): https://opendesignmd.com
+- Open DESIGN.md JSON index (give this URL to your AI agent): https://opendesignmd.com/api/designs.json
+- Claude Code: https://claude.com/claude-code
+- Google Antigravity: https://antigravity.google
+- VS Code: https://code.visualstudio.com
+- Astro JS: https://astro.build
+- Tailwind CSS: https://tailwindcss.com
+- Full beginner course (0 Jobs to ₹4L/Month, 1h 20m): https://youtu.be/tDeLeyPvZn0
+- Detailed course (0 Jobs to ₹50 LPA, 3h 14m): https://youtu.be/MeplZvhGkQI
+- Use AI agents for FREE: https://youtu.be/EaGvl3Q4qak
+- FREE Claude Code alternatives: https://youtu.be/hKP9qbBmEqA
+
+⏱️ Timestamps:
+00:00 - Why AI websites look like AI slop
+01:29 - What is DESIGN.md?
+02:45 - Why DESIGN.md saves tokens & keeps UI consistent
+04:28 - Fix an existing website's design
+05:07 - OpenDESIGNmd.com: ~1,200 FREE designs
+07:11 - Let Claude pick the best DESIGN.md
+08:02 - Add DESIGN.md: copy-paste or 1 command
+09:26 - Build from scratch: Astro JS setup
+11:12 - Pick a DESIGN.md with the JSON index
+12:28 - Mercury vs Stripe vs Wise
+13:46 - 1 short prompt builds the app
+15:27 - Final result: SpendWise expense tracker
+
+🏷️ TLDR;
+DESIGN.md is one free file that tells Claude Code or any AI agent exactly how your website should look, so it stops producing AI slop. Grab a free DESIGN.md (Apple, Stripe, Wise and ~1,200 more), drop it in your root folder, and get professional, consistent websites with fewer prompts and fewer tokens.
+
+Don't forget to SUBSCRIBE for more AI coding workflows
+--------------------------------------------------------------------------------
+TRANSCRIPT:
+[00:00] So if you're getting websites built with AI and your website looks something like this, totally
+[00:04] like AI slop, then forget about ever making money from that website, because
+[00:10] people can tell the moment they see it that the guy got this website built with AI,
+[00:15] and if people can figure all this out, why wouldn't Google? On the other hand, what if
+[00:19] I told you that you can also get websites built through AI whose design is so good
+[00:25] that any user who lands on your website won't even be able to tell whether you
+[00:30] built it yourself or got it made with AI? Because these are big brands, and
+[00:34] they spend a huge amount on their design, on their design language, on their
+[00:39] brand identity. And that's exactly what sets them apart from normal AI
+[00:45] website creators like us. So today I'm going to show you how you can build websites like these,
+[00:50] that too through AI, and that too in just one click. And guys, I'm going to explain it in a really easy
+[00:56] way today, and I'll build a full website and show you in this video,
+[01:00] that too live, in front of you. For those who don't know, I'm a solopreneur, and I get my own
+[01:05] projects built with AI and I earn from them. Plus, on this channel
+[01:09] I show you how you can use AI for free, that too in completely
+[01:14] simple, layman language, so that even if you have zero coding knowledge, you can still
+[01:19] easily use AI to automate your workflows. And in this fast-
+[01:24] moving AI world, you can stay ahead of everyone. So don't forget to subscribe
+[01:29] to our channel, because we keep bringing videos like this. So today we're going to use a concept
+[01:33] called DESIGN.md. Now what is this DESIGN.md? You don't need to
+[01:39] be scared of it. I'll explain in a really easy way what it is
+[01:43] and where you can download DESIGN.md files for free. Today I'll tell you everything from A
+[01:49] to Z. So DESIGN.md is nothing fancy. It's just a file in our root project
+[01:54] folder that decides our website's brand design.
+[01:59] It has our colours, our typography, our spacing,
+[02:02] the spaces, which components we're going to use, how our
+[02:06] components are going to look, what the overall look and feel of our website will be.
+[02:11] All of that is written in this DESIGN.md file. But what does DESIGN.md actually do? Well, our
+[02:18] AI agents, like Claude Code, Cursor, Kilo Code, Codex, all these AI
+[02:24] agents rely on .md files. For example, the CLAUDE.md file defines Claude Code's
+[02:29] rules. Similarly we have the AGENTS.md file, which has all
+[02:35] of our agent's rules written in it. In the same way, we have a DESIGN.md file
+[02:39] in our root folder, where all the design- related rules are written
+[02:45] down. Now what's the benefit of this? The benefit is that our AI,
+[02:50] if we don't tell it anything about the design, if we don't give it any direction,
+[02:54] it'll keep wandering off in every direction, and at the end it'll hand us some
+[02:58] website full of gradients, something that looks like AI slop. So
+[03:03] that's why we give it a DESIGN.md, so that the AI agent gives our project a consistent UI.
+[03:08] For example, you've had three or four pages of your website built
+[03:13] and you don't have a DESIGN.md, and now you want your fifth page built. You
+[03:19] tell the AI agent, and who knows, it might build it in some other design. But today's
+[03:24] agents have gotten really smart, so they read our whole project
+[03:29] first. So they'll go look at the design of the four pages that are already built,
+[03:34] and then build the fifth page. But guys, that also burns a lot of tokens.
+[03:38] Say you have 500 pages. Then what? So it's much better to
+[03:43] just give our AI agent one single file: DESIGN.md. With it, our AI agent learns our brand's
+[03:48] design, the look and feel, the brand identity. And
+[03:54] whatever pages we ask it to build in future, or whatever edits we
+[03:59] ask for, it'll do all of it on our brand identity, matching our
+[04:04] overall look. And of course, if it gets everything right, we won't have to write
+[04:08] those correction prompts. At the end, we'll consume far fewer AI tokens,
+[04:13] and our limits won't run out quickly. And this works with all
+[04:18] agents. Pick any agent: if you have a DESIGN.md file in your root
+[04:24] project folder, it'll read it automatically. And that's all you need to know
+[04:28] about DESIGN.md. Now let me show you how to build a website with DESIGN.md.
+[04:32] And if your website is already built, how to get its design fixed,
+[04:36] I'll show you that today too. So first, let me show you
+[04:40] if you already have a website and want its design fixed,
+[04:44] how to do it. You simply open your project in VS Code or Antigravity.
+[04:49] Then what do you do? Inside its root folder you
+[04:53] create a file named DESIGN.md. You can make it yourself by adding a new file here.
+[04:58] Here you can type DESIGN.md. Now what do you put inside it? Let me
+[05:03] tell you. And don't worry, if yours is a new project, I'll build that one too
+[05:07] and show you. So where do we get DESIGN.md files from? For that, go to Google
+[05:11] and search "Open DESIGN.md". Let me do the Google search here.
+[05:17] Google will then say "these are results for open design". Don't look
+[05:20] there. Look below at "Search instead for open design md". Click
+[05:26] on that. Then the first result you get, Open DESIGN.md .com, go
+[05:30] into that. Why am I telling you this? Because this website gives you
+[05:34] all the DESIGN.md files for free, and there are around 1,200
+[05:39] DESIGN.md files in it. I've tried a lot of other websites too. For example, if
+[05:43] I type "design md" here, there's getdesign.md, there's design.md. You do get the design.md files there,
+[05:50] but where do I see the UI, bro? You haven't even put up screenshots of the UI.
+[05:54] How am I supposed to know what my website will look like? Now
+[05:57] am I going to search every website one by one, going in from here,
+[06:01] coming back, opening a new tab, checking the design, not liking it,
+[06:04] coming back? That's the story with every one of these websites. Plus the ones that
+[06:08] do have screenshots, all their UIs look so bad. I just can't figure out
+[06:12] which one to choose. You can see it right here. You can use these too
+[06:16] if you like them, no problem at all. It's just a
+[06:20] personal preference. So I open this one from here. And don't worry, I'll put all
+[06:25] the links in the description, you can open it from there too. Then
+[06:29] after that you get screenshots here. If you hover, the screenshots
+[06:33] change too. So it gets really easy for me to choose which
+[06:37] DESIGN.md I like, or which one will be best for my website.
+[06:41] You can see here, this is the one I like the most, the Arc one,
+[06:45] arc.net, the one I showed you earlier. I really like this DESIGN.md.
+[06:49] I really like this one too. Then after that there's Sentry's
+[06:53] as well, I like this one a lot too. Then here you can build an Apple-like website
+[06:57] by following their design language. Whatever you like here,
+[07:01] that's the DESIGN.md you choose. You'll get practically unlimited DESIGN.md files here,
+[07:06] around 1,000 to 1,200. You'll just keep scrolling. But choose the one you
+[07:11] actually like. If you can't decide, do what I do. I
+[07:15] simply go and copy its URL, and I simply open my AI agent.
+[07:19] For example, I use Claude, so I open Claude.
+[07:22] After opening Claude, I simply tell it, bro,
+[07:27] here's the website's name: "suggest me top three DESIGN.mds for my project". If you
+[07:34] already have your project's code, it'll suggest which
+[07:38] DESIGN.md is best for you, and you can choose from there. Now add here
+[07:42] "from this website". So Claude Code will simply go to this website, look at all the DESIGN.md files,
+[07:46] and it'll simply list out the best DESIGN.md for our
+[07:50] project. I'll do all of this and show you
+[07:55] live in a bit. Right now I'm explaining it for those whose project is already built,
+[07:59] and for those building from scratch, I'm going to show it live. Don't stress about
+[08:02] anything. So first, this is how you can choose a DESIGN.md here.
+[08:06] For example, you've picked Apple's DESIGN.md, saying bro, I like this
+[08:11] DESIGN.md the most. Then simply open it and
+[08:14] you'll find a copy button here. You don't even need to open it. You can copy it directly from here.
+[08:17] There's a copy button here. After copying, go to the file you made here,
+[08:21] DESIGN.md, and simply paste it. And that's it, your job's done.
+[08:26] After that just give a prompt: "I have my new", put @ here and pick DESIGN.md.
+[08:32] Or you can just write normally: "redesign my whole project according to this
+[08:38] DESIGN.md". That's the only prompt you give your AI agent, and done. Your whole
+[08:44] website's design will become Apple-like. Plus if you
+[08:48] don't want to create the file manually here, you can simply copy the command too.
+[08:53] There's a command here as well. If you simply copy the command here, for
+[08:57] example, let me delete this and show you. Simply copy the command, press
+[09:01] Enter, and your DESIGN.md will show up here automatically. For example, we
+[09:05] picked Apple's DESIGN.md, so Apple's DESIGN.md has automatically appeared
+[09:09] here. You don't need to create a new file, and you don't need to copy-paste.
+[09:13] Go to the terminal and simply paste one command. So that covers people whose website
+[09:18] is already built, the code's already ready, and they just want the design changed. Bro, they want their
+[09:22] AI slop design removed and made nice. That's all you have to do. Now let me
+[09:26] tell you what to do if you're building from scratch. So I'll open my
+[09:30] project in my Antigravity. Here I open my
+[09:34] terminal. And after that, first we need to set up our tech stack,
+[09:38] whatever we're going to use. I use Astro JS
+[09:43] because I can deploy it on Cloudflare for free. So for that, first
+[09:46] I go to Astro JS, and here on its website I simply
+[09:52] copy the first command, and paste it here. What this does
+[09:56] is initialise Astro in my directory. You can use anything,
+[10:01] guys. You can use Next.js, you can use Vue.js, you can
+[10:05] use React. Use anything, this method will work everywhere. Now I
+[10:10] want to initialise it in the root folder, right? So I'll put a dot here because
+[10:14] this is my folder. I've opened VS Code, or Antigravity,
+[10:19] inside this. And I'll keep pressing Enter. And here
+[10:22] you can see the Astro JS template, the basic template, has arrived. And
+[10:27] if none of this makes any sense to you, like what's going on here,
+[10:30] I'd recommend first going and watching my popular videos. This one has 800K
+[10:35] views, go watch this one. This "jobless" video is about 1 hour
+[10:40] 20 minutes. And if you want to learn in detail, you can watch this
+[10:44] video, it's 3 hours 14 minutes. Guys, I've explained everything there. Everything, and
+[10:49] from the basics, so much that even an 8-year-old could do it. Check the views,
+[10:54] read the comments too, if you have any doubts. You'll only find positive
+[10:59] ones. And for how to use AI agents for free, watch this video.
+[11:03] I posted it recently. You can see the views on this one too, how much
+[11:06] people liked it. So simply watch all of these. Now my tech stack has been
+[11:12] initialised. So after this I need to add the DESIGN.md. That's the very first job. Now
+[11:16] we do it the same way we added it earlier. But now we'll have it choose for us,
+[11:20] which one to use. You must have thought of some project idea in your mind,
+[11:23] what you're going to build. And yes, you can use any agent. If
+[11:28] you're using free ones, you can use the free ones too. No problem
+[11:31] at all. This method works everywhere. So say I want to build an expense tracker app and
+[11:36] I want it to choose its DESIGN.md for me. And I can't figure out here
+[11:40] which DESIGN.md to choose. If you already know which
+[11:44] DESIGN.md to use, then it's simple, bro. But say you can't figure it out.
+[11:48] And generally I can't figure out which one to use either. So I simply
+[11:51] tell Claude: "I want to make an expense tracker, choose top three DESIGN.mds
+[11:59] from". Now here you have to give it the URL of the JSON index. Here you'll find the JSON
+[12:05] index. Click on it. And copy this JSON index
+[12:08] URL and give it to the agent. And this design JSON,
+[12:12] this website made it specifically for AI agents, so that AI agents don't waste
+[12:16] tokens unnecessarily. It simply gets a text file. So your AI
+[12:20] agent won't waste tokens, and your limits will last longer. That's why I give this
+[12:24] URL to my AI agents. And I simply press Enter. And you
+[12:28] can see, within 30 seconds it gave all the recommendations, because it had a JSON
+[12:33] API. So it suggested Mercury to me. So I'll simply copy
+[12:37] Mercury here, go to the Open DESIGN.md website, and search
+[12:42] for Mercury. Now I'll find it here, and I'll simply click "Visit site" and check
+[12:47] what it's like, whether I like it or not. Or you can go into its
+[12:51] screenshots and look at them. Guys, I don't really like this one,
+[12:55] so I'll skip it. Second is Stripe. Yeah, this is probably a good website.
+[13:00] I use it quite a lot too. Went to Stripe. And you can see,
+[13:03] I really like its design. I really, really like its design. And
+[13:07] third is Wise. This is also a really good website. Let me go to Open DESIGN.md and search for it.
+[13:12] And I'll go in, click "Visit site" and take a look, whether I like it
+[13:16] or not. Man, this looks really awesome. Let me
+[13:20] check its screenshots here too. And you can see what an awesome
+[13:23] website it is. And you can see all these websites were finance ones, that's why it
+[13:27] recommended them. So I'm going to use Wise here. So now I simply
+[13:31] close my agent here. After closing it, I need to add the
+[13:35] DESIGN.md for Wise. I'll just add it with the command. Why would I create it
+[13:38] manually there? I'll simply paste the command and press Enter. And my DESIGN.md is
+[13:42] here now. So that's our DESIGN.md job done. Now we'll open
+[13:46] our Claude again, or whatever AI agent you're using, open that.
+[13:51] And now simply tell it: "I have @DESIGN.md, use this to create an app,
+[13:59] expense tracker app, in Astro JS", or whatever you're using. And after that,
+[14:05] press Enter. And you can see how short a prompt I wrote, because
+[14:09] I gave it the DESIGN.md, and all the rules are already written inside it.
+[14:12] And now watch what kind of app it builds for us. It's started building.
+[14:17] You can tell it to use Tailwind CSS, because here it's using normal CSS.
+[14:21] It doesn't make that much difference, because these days we get websites built from here anyway.
+[14:25] But Tailwind CSS is an industry standard, so I mostly use
+[14:29] that. So you can simply tell it "use Tailwind CSS", just two more words to add.
+[14:36] But mainly I wanted to show you how powerful DESIGN.md is. And
+[14:40] I'm currently using it, and what lovely websites come
+[14:44] out of it. You'll notice it yourself. And you'll come comment on this video too, saying
+[14:49] bro, what awesome websites it's building for me. And guys, making all these videos
+[14:53] takes a lot of hard work. Please like this video and definitely drop a comment
+[14:57] too. Anything, guys, any comment. It really helps us a lot
+[15:00] to keep bringing videos like this. And compare it yourself.
+[15:05] First get your app built without DESIGN.md, then get it built with DESIGN.md. And
+[15:11] see the difference, it'll be night and day. And ever since I started using Open DESIGN.md,
+[15:16] my website traffic has gone up too. Because now
+[15:19] people just can't tell whether a website was built by AI or by a human.
+[15:23] Because it looks so professional that even I get confused, like man,
+[15:27] how did it build such a good website? And you can see it's built our website
+[15:31] and handed it over. Let me open it and show you. And you can see what an
+[15:35] awesome website it's made. And it properly followed Wise's DESIGN.md. And
+[15:41] you can add anything here. For example, if I add something here and
+[15:45] add transport here, you can see how awesome
+[15:49] the UI looks here. Whereas if it were gradient-style, it would have looked so
+[15:53] bad. Right now it genuinely looks good. You can have it add dark mode. Plus
+[15:57] you'll keep adding lots of things here, and it'll look even better.
+[16:01] And it even named it for us: SpendWise. So guys, this is how you can get really
+[16:04] good websites built, that too through your AI. And if you want to know about Claude Code's
+[16:08] free alternatives, you can watch the video on the left.
+[16:12] And guys, that's all for today's video. See you in the next video. Until
+[16:15] then, keep compiling the future.

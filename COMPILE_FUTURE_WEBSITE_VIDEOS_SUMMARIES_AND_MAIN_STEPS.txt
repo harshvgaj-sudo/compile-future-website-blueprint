@@ -1,0 +1,607 @@
+================================================================================
+COMPILE FUTURE (@CompileFuture) — COMPLETE WEBSITE BUSINESS BLUEPRINT,
+MAIN STEPS, EXACT PROMPTS, CONTEXT & SUMMARIES (ALL 13 WEBSITE VIDEOS ONLY)
+Channel ID: UCn3o-gnsVNfBhP5TtyV2RxQ | 80+ Micro-Tool Websites | ₹4L/Month (~₹50 LPA)
+================================================================================
+
+INCLUDED WEBSITE-RELATED VIDEOS (13 VIDEOS KEPT; 25 NON-WEBSITE VIDEOS DELETED):
+01. [#01 | MdRLRRt9kxg] How I Got AdSense Approval on 80+ Websites... Here's the Secret (34m 51s)
+02. [#02 | HT93qgZ3SAc] How I Get Backlinks for My ₹4L/Month Websites [No Paid Links] (19m 32s)
+03. [#05 | YI4bB5VpYGY] How I Get 10X More Traffic to My Websites (And Make ₹4 Lakhs/Month) (42m 44s)
+04. [#07 | MeplZvhGkQI] 0 Jobs to ₹50 LPA: The AI Business That Changed My Life [Full 3h 14m Live Build: fontfinderai.com]
+05. [#09 | hKP9qbBmEqA] I Found 5 FREE Claude Code Alternatives (Unlimited & Full Workflow) 2026 [Includes Live Astro.js Website Build + DESIGN.md + AGENTS.md] (1h 03m 34s)
+06. [#10 | tDeLeyPvZn0] 0 Jobs to ₹4L/Month: The AI Business That Changed My Life [Full 1h 20m Live Build: realonlineruler.com]
+07. [#13 | gv9L-bAmxMs] This Claude Alternative creates Professional Websites for FREE (Google AI Studio + Vercel) (8m 37s)
+08. [#17 | ALKaqPALI4E] Unlimited FREE Claude Design Alternative! Google Stitch AI (stitch.withgoogle.com + designmd.me) (12m 11s)
+09. [#20 | 9MiVWNaeMQc] Unlimited FREE Claude Design Alternative (Open Source & No GPU) [OpenDesign Website UI Prototyping] (11m 06s)
+10. [#22 | vGx5Y_gSEO0] Claude Code Tutorial: Full AI Coding Workflow for Beginners (2026) [Astro 6 Website Build + MCP + sksh.sh Frontend Design Skills] (30m 51s)
+11. [#25 | S8CAJ_o6e9M] [NEW] shadcn create - Build unique websites with shadcn new ui + Google Antigravity (8m 42s)
+12. [#26 | 0ZJCtUarafw] FREE Lovable, Replit & Cursor Alternative! Create Landing Pages in Seconds (Google AI Studio + Gemini 3.0 Pro) (5m 50s)
+13. [#27 | FTuRam4ukfw] STOP Paying for Cursor! Use FREE Google AntiGravity Instead [Live WebP-to-JPG Image Converter Website Build] (8m 44s)
+
+================================================================================
+PART 1: CREATOR CONTEXT & THE CORE MICRO-TOOL WEBSITE BUSINESS MODEL
+================================================================================
+
+1. Creator Backstory & Why Micro-Tools Work:
+   - Scored 70% in Class 12 (2019), took a drop year at Allen Kota for JEE, failed to get into IIT/NIT, and joined a Tier-3 private engineering college in 2020 on an education loan.
+   - Graduated B.Tech CSE in 2024 during the recession with 0 job offers.
+   - Built 7-8 large, complex websites first — all failed to rank because large sites compete against huge companies with massive budgets.
+   - Realized the "Power of Small Steps": instead of building one giant multi-tool website (like a PDF suite with 50 tools), build single-purpose Micro-Niche Tool Websites where the entire domain is dedicated to ONE specific tool (e.g., an online ruler or a font detector).
+   - Now runs 80+ micro-tool websites earning ~₹4 Lakhs/month (~₹50 LPA) via Google AdSense as a solo developer.
+   - Live Proof Shown on Screen: `realonlineruler.com` (built live in Video #10) reached Google Page 1 Position #2 (right below `ruler.onl`) within 1.5-2 months, generating 400,000+ impressions, 21,000-22,000 organic clicks, and ~800 daily active users with zero paid backlinks.
+
+================================================================================
+PART 2: THE COMPLETE END-TO-END STEP-BY-STEP BLUEPRINT (ZERO STEPS SKIPPED)
+================================================================================
+
+--------------------------------------------------------------------------------
+PHASE 1: NICHE & IDEA DISCOVERY (2 PROVEN METHODS)
+--------------------------------------------------------------------------------
+Method A — The Personal Daily Friction Log (Best Method):
+1. Create a note in your phone's Notes app.
+2. Every time you search Google for a small utility or face a minor frustration in daily work, write it down immediately.
+   - Example 1 (Video #10): Needed to measure an object at home -> searched "online scale" -> discovered people worldwide search "online ruler" -> built `realonlineruler.com`.
+   - Example 2 (Video #07): Wanted to know which font a competitor used in a YouTube thumbnail -> searched "font extractor" -> discovered the main keyword is "font finder" / "font detector" -> built `fontfinderai.com`.
+
+Method B — Reddit & Quora Google Dork Search:
+1. Go to Google Search and type with exact quotation marks:
+   - `"is there a tool for" site:reddit.com`
+   - `"is there a tool for" site:quora.com`
+2. Open threads where real users are complaining that no good/free tool exists for a specific task.
+3. If a thread is long, copy-paste the entire thread into Gemini or Claude and prompt:
+   "Extract all micro-tool website ideas from this thread that can be built as a web tool."
+
+--------------------------------------------------------------------------------
+PHASE 2: KEYWORD VALIDATION & SERP WEAKNESS AUDIT
+--------------------------------------------------------------------------------
+Step 1 — Check Search Volume & Keyword Difficulty (KD):
+1. Open **Ahrefs Free Keyword Generator** (`ahrefs.com/keyword-generator`).
+2. Keep Country set to **United States** (or your target country) and enter your seed idea.
+3. Look for the true keyword people actually search (e.g., `"online scale"` only had ~350 searches, whereas `"online ruler"` had **96,000+ monthly searches**; `"font extractor"` had lower volume whereas `"font finder"` had **93,000+ searches** and `"font detector"` had **9,900+ searches**).
+4. **Target Volume Rule for Beginners:**
+   - Start with keywords having **100 to 1,000 monthly searches** (or up to **1,000–10,000** with Easy/Medium KD).
+   - Do NOT start with 50,000–100,000 volume keywords on your very first site because high competition takes months and depresses beginners. Win small keywords first to build confidence and cash flow.
+
+Step 2 — Check Google SERPs (Pages 1, 2, and 3) for "Golden Weakness Signals":
+Search the target keyword on Google and inspect the top 10–30 results:
+1. **Subpage vs. Root Domain Check:** Are the ranking websites general multi-tool sites ranking an internal subpage (`example.com/tools/font-finder`) instead of a dedicated root domain? A dedicated micro-niche root domain (`fontfinderai.com`) gets higher topical authority from Google for that specific search.
+2. **Forum / Non-Tool Signals (Guaranteed Fast Ranking):** Do **Reddit posts, Quora answers, PDFs, Google Play Store / App Store links, `.vercel.app` free links, or irrelevant government pages** appear on Page 1, Page 2, or Page 3?
+   - If Reddit, Quora, or Play Store app links are on Page 1 or 2, Google is starving for dedicated web tools on that keyword — you will rank very fast.
+
+Step 3 — Competitor Traffic & UI/Feature Flaw Audit:
+1. Copy the URLs of the top 3–5 ranking tool websites and paste them into **Ahrefs Free Website Traffic Checker** (`ahrefs.com/traffic-checker`).
+2. Check:
+   - Their total monthly organic traffic (e.g., `ruler.onl` getting 23,900+/mo; `whatfontis.com` getting 776,000+/mo; `fontdetector.org` getting 5,000+/mo purely from foreign languages).
+   - Their **Top 5 Keywords** and **Top 5 Countries**.
+3. Open every competitor website on both **Desktop** and **Chrome DevTools Mobile View (iPhone XR / iPhone 14 Pro Max)** and write down every single flaw:
+   - Examples from `realonlineruler.com` audit (Video #10): Competitors had ugly old UI, broken dark mode (ruler markings stayed black on black background), layout shifts when switching tabs, outdated device calibration list (stopped at iPhone 14 while users now have iPhone 17 Pro Max / MacBook M5), or cluttered controls.
+   - Examples from `fontfinderai.com` audit (Video #07): Competitors only linked to **paid fonts** ($30–$100 on MyFonts) while users want **100% Free Google Fonts alternatives**; competitors required typing `https://` manually in website URL inspector (`compilefuture.com` threw an error without `https://`); competitors only accepted images, whereas users also search for **Font Finder from PDF, GIF, and Website URL**.
+
+--------------------------------------------------------------------------------
+PHASE 3: DOMAIN NAME SELECTION & CHEAPEST REGISTRAR TRICK
+--------------------------------------------------------------------------------
+Rule 1 — NEVER Buy the Domain First:
+- Always build and test the complete website locally (and on Cloudflare's preview URL) FIRST. Only buy the domain when the website is 100% built and ready to deploy, so you never waste money on abandoned ideas.
+
+Rule 2 — Strict `.com` + Main Keyword Rule:
+- Always buy a **`.com`** domain (never `.xyz`, `.net`, `.org`, and NEVER apply for AdSense or try to rank with free `.pages.dev`, `.vercel.app`, or `.netlify.app` subdomains).
+- Your `.com` domain MUST contain your primary target keyword.
+
+Rule 3 — The Google Autocomplete "Space Trick" for Taken Domains:
+If `<keyword>.com` (like `onlineruler.com` or `fontfinder.com`) is already taken:
+1. Go to Google Search and type your main keyword.
+2. Press **Space AFTER** the keyword (`online ruler `) or **Space BEFORE** the keyword (` online ruler`), or type letters `a`, `b`, `c`... before/after it.
+3. Google Autocomplete will reveal the exact natural modifiers real users type (`real online ruler`, `actual size online ruler`, `free online ruler`, `font finder ai`, `free font detector`).
+4. Paste those autocomplete phrases into **`instantdomainsearch.com`** to find an available `.com` (e.g., `realonlineruler.com`, `fontfinderai.com`, `freefontdetector.com`). Pick the shortest, easiest-to-remember `.com` that contains the highest-volume root keyword.
+
+Rule 4 — Registrar Comparison & The $3.62 (~₹364) `.com` Trick:
+- **Avoid GoDaddy, BigRock, and Hostinger "₹1 / cheap first year" multi-year traps:** They force 2–3 year lock-ins or charge ₹500–₹600 extra for WHOIS Privacy Protection (exposing your personal name, home address, email, and phone number to spammers if you don't pay).
+- **Recommended Registrar #1 — Spaceship (`spaceship.com`):**
+  1. Works smoothly with Indian Debit/Credit cards (Visa/Mastercard).
+  2. Includes **100% FREE WHOIS Privacy Protection**.
+  3. Has the lowest renewal price (~$9.98/year vs ₹1,300–₹1,500 elsewhere).
+  4. **Promo Code Trick:** Apply promo code **`COM67`** (or **`COOM67`** from Spaceship's domain promo page) at checkout to slash a `.com` domain from ~$9.98 down to **$3.62 (~₹364–₹374)** for the first year!
+  5. **Mandatory Post-Purchase Step:** Immediately go to Spaceship **Launchpad -> Domain Manager -> Turn OFF Auto-Renewal** so your card is never auto-charged next year if a site doesn't make money.
+- **Recommended Alternative (If You ONLY Have UPI and No Card):**
+  - Use **Hostinger** (~₹904–₹1,081/yr with free privacy) or **BigRock** (~₹883/yr without privacy).
+
+--------------------------------------------------------------------------------
+PHASE 4: TECH STACK & AI CODING ENVIRONMENT SETUP
+--------------------------------------------------------------------------------
+1. **Why Astro.js Instead of React.js / Next.js:**
+   - Standard React (`create-react-app` / Vite SPA) renders an empty `<div id="root"></div>` and relies on client-side JS, which is bad for Google SEO crawlers and slower on low-end devices.
+   - **Astro.js** renders ultra-fast, server-first static HTML with zero unnecessary JavaScript by default and creates a true **Multi-Page Application (MPA)** where every page route (`/`, `/pdf`, `/privacy`, `/about`) loads as a distinct HTML document that Google indexes effortlessly.
+
+2. **Why Cloudflare Pages & Workers Instead of Vercel or Netlify:**
+   - **Vercel & Netlify Free Tier Trap:** Both cap free bandwidth at **100 GB/month** (~50,000 visitors). Worse, Vercel's Hobby plan strictly **prohibits commercial use / Google AdSense monetization**. If your site goes viral or gets suspended even for 1 day, Google de-ranks it immediately.
+   - **Cloudflare Pages (For Static Sites — 99% of Micro-Tools):**
+     - **Unlimited bandwidth forever (100% Free)** — handles 50,000 or 50,000,000 visitors for ₹0, and fully allows commercial/AdSense sites.
+   - **Cloudflare Workers + Workers AI (For Dynamic Sites Needing Backend/AI):**
+     - Gives **100,000 free requests/day** + **10,000 free AI neurons/day** (allows running open-source Vision/LLM models like Llama 3.2 11B Vision on Cloudflare's GPU cloud for ₹0, as demonstrated on `fontfinderai.com` in Video #07).
+
+3. **Initializing the Astro Project:**
+   - Install **Git**, **Node.js (via NVM)**, and **VS Code** or **Google Antigravity IDE** + the **Astro VS Code extension**.
+   - Create a project folder named after your domain (e.g., `realonlineruler.com` or `fontfinderai.com`), open terminal inside it, and run:
+     ```bash
+     npm create astro@latest .
+     ```
+   - Select: *Minimal (empty) template* -> *Install dependencies: Yes* -> *Initialize Git repository: Yes*.
+   - **Token-Saving Rule:** Always run `npm create astro@latest .` manually yourself rather than asking the AI agent to scaffold the boilerplate (saves tokens and avoids version errors).
+
+4. **Anti-"AI Slop" Setup: Agent Skills + `DESIGN.md` + Astro Docs MCP + `AGENTS.md`:**
+   To prevent your website from looking like generic purple-gradient AI slop and to prevent the AI from hallucinating outdated Astro/Tailwind v3 code:
+   - **Step A — Install 3 Vercel Agent Skills (`skills.dev` or `sksh.sh`):**
+     Install at the project level (choose **Symlink** so storage isn't duplicated across `.agents`, `.claude`, `.gemini`):
+     1. **Astro Skill** (`npx skills add ...`)
+     2. **Tailwind v4 Docs Skill** (critical so AI doesn't mix Tailwind v3 and v4 syntax)
+     3. **Web Design Guidelines / Frontend Design Skill**
+   - **Step B — Download a Real Brand's `DESIGN.md` (`getdesign.dev` / `designmd.me`):**
+     - Go to **`getdesign.dev`** (or **`designmd.me`** / **Google Stitch AI**) and preview real design systems (Vercel, Stripe, Linear, Apple, Claude, Airbnb, Retool).
+     - Download your chosen `DESIGN.md` (he frequently uses **Vercel `DESIGN.md`**) and place it in the root of your Astro project.
+   - **Step C — Connect Astro Docs MCP Server:**
+     - Search Google for `"Astro MCP"` -> copy the official **Astro Docs MCP** installation command (`--scope global` or project level) so the AI reads live Astro 6 documentation.
+   - **Step D — Create `AGENTS.md` (and `.clauderules` / `.geminirules` / `CLAUDE.md`):**
+     - Create `AGENTS.md` in the project root with these exact instructions:
+       ```markdown
+       Always use Astro, Tailwind, and Web Design Guidelines skills for this project.
+       Always use DESIGN.md for this project.
+       ```
+     - Copy the same file as `.clauderules`, `.geminirules`, `.cursorrules`, and `.github/copilot-instructions.md` so whichever free AI coding tool you switch to mid-project obeys the exact same rules.
+
+--------------------------------------------------------------------------------
+PHASE 5: EXACT PROMPTS FOR BUILDING, ON-PAGE SEO, SCHEMA, FAVICON & LEGAL PAGES
+--------------------------------------------------------------------------------
+**Golden Git & Token Discipline (Repeat Before Every Prompt!):**
+1. Before giving ANY new prompt, go to VS Code / Antigravity **Source Control (Git)** -> type a commit message -> click **Commit**.
+   - *Why:* If the AI breaks your layout or hallucinates, do NOT waste tokens asking the AI to fix its own mess. Click the **Discard Changes (Undo arrow)** in Git Source Control to revert instantly for 0 tokens!
+2. Before starting a new distinct task (e.g., switching from UI fixes to SEO content, or from SEO content to Favicon), always run **`/new`** or **`/clear`** to wipe the chat history. Otherwise, the AI re-reads 50,000 tokens of old conversation on every single message.
+
+**Prompt 1 — Master Website Build Prompt (Use Plan Mode `Shift+Tab` First!):**
+```text
+Website Name: [e.g., Font Finder AI / Real Online Ruler]
+Domain: [e.g., fontfinderai.com / realonlineruler.com]
+Description: [Describe what the tool does clearly, e.g., Find fonts from images, PDFs, GIFs, and website URLs, and suggest 100% free Google Fonts alternatives]
+Competitors: [Paste 2-3 competitor URLs]
+Analyze these competitors and suggest features that will make our website better than all of them.
+Build this as a Multi-Page Application (MPA) where every tool/tab has its own dedicated URL route and loads as a full page.
+Everything must be 100% Free, Unlimited, with No Account / No Sign-Up required.
+Include both Dark Mode and Light Mode, and make it 100% Mobile Responsive.
+```
+*(Note: If your tool needs AI vision/backend logic without paying for APIs, add: "Use Cloudflare Workers AI free tier models for the backend and convert the Astro adapter to Cloudflare Workers.")*
+
+**Prompt 2 — On-Page SEO & Helpful Content Prompt (Run in a `/new` session):**
+- Gather your **Main Keyword** and 10–15 relevant **Supporting Keywords** from Ahrefs Free Keyword Generator.
+- **STRICT FILTERING RULE:** Never include competitor brand names (like `"WhatTheFont"`, `"MyFonts"`, `"Canva"`, `"Adobe"`) or features your tool doesn't have in your supporting keywords!
+```text
+Optimize this website for On-Page SEO.
+Main Keyword: [YOUR MAIN KEYWORD]
+Supporting Keywords: [COMMA-SEPARATED RELEVANT KEYWORDS]
+1. Add comprehensive, genuinely helpful SEO content (at least 600–1,000+ words on the homepage, or 2,000–3,000 words when preparing for AdSense) naturally targeting the main and supporting keywords.
+2. Optimize all Meta Titles, Meta Descriptions, H1/H2/H3 headings, Open Graph (og:) tags, Twitter cards, canonical URLs, and semantic HTML.
+3. Add WebApplication JSON-LD structured data schema.
+```
+
+**Prompt 3 — Real User FAQ + FAQPage JSON-LD Schema Prompt (Run in a `/new` session):**
+- How to get real FAQs:
+  1. Go to **Ahrefs Free Keyword Generator -> Click "Questions"** tab and copy relevant questions.
+  2. Go to **Google Search**, type your main keyword (if "People Also Ask" doesn't show up, type **`what`** after your keyword, e.g., `font finder what`), click to expand 4–6 questions, and copy them.
+```text
+Add a dedicated FAQ section to the homepage answering these exact questions, and add valid FAQPage JSON-LD structured data schema for them so they can appear in Google rich results:
+[PASTE YOUR 6-10 QUESTIONS HERE]
+```
+
+**Prompt 4 — Custom Logo & Full Multi-Device Favicon Setup (Run in a `/new` session):**
+1. Go to **`logofa.st`**, pick the **Simple** preset, choose a clean Lucide icon matching your tool, set **Rounded = ~60**, **Padding = 0**, **Shadow = None**, and download both **PNG** and **SVG**.
+2. Go to **`realfavicongenerator.net`**, upload the **PNG**, enter your full website name and short name, click **Next**, download the **Favicon Package ZIP**, extract all files into your project's **`public/`** folder (delete Astro's default `favicon.ico` and `favicon.svg`), and copy the HTML `<link>` snippet provided by RealFaviconGenerator.
+3. Prompt the AI:
+   ```text
+   I have added all the favicon images inside the public/ directory. Please add this HTML code into the <head> for full favicon support across all pages:
+   [PASTE REALFAVICONGENERATOR HTML SNIPPET]
+   ```
+4. Open the downloaded `.svg` file in your browser -> Right-click **Inspect** -> Copy the `<svg>...</svg>` element -> Prompt the AI:
+   ```text
+   In the website header/footer, use this inline SVG code as the logo of the website so it automatically adapts its color in Dark Mode and Light Mode. The favicon is already done, do not touch the favicon:
+   [PASTE <svg> CODE]
+   ```
+
+**Prompt 5 — Mandatory Legal Pages & Custom Error Pages (Run in a `/new` session):**
+```text
+Create these 4 mandatory legal pages as separate full Multi-Page Application (MPA) routes and link them clearly in the footer (and navigation) of every page:
+1. Privacy Policy (/privacy-policy) — include Google AdSense, cookies, DoubleClick DART cookie, and GDPR/CCPA disclosures.
+2. Terms and Conditions (/terms)
+3. About Us (/about)
+4. Contact Us (/contact) — display our official contact email hello@[yourdomain.com] and a working contact layout.
+
+Also create custom, branded 404 (Not Found) and 500 (Server Error) pages matching our DESIGN.md so default Astro error pages are never shown.
+```
+
+**Prompt 6 — Sitemap & `robots.txt` Setup (Run in a `/new` session):**
+```text
+Use the Astro Docs MCP server to properly install and configure @astrojs/sitemap and create a robots.txt file pointing to https://[yourdomain.com]/sitemap-index.xml. Ensure all pages are included in the sitemap.
+```
+- **Verification Rule:** Sitemaps in Astro only generate during a production build! Always test by running:
+  ```bash
+  npm run build && npm run preview
+  ```
+  and visiting `/sitemap-index.xml`, `/sitemap-0.xml`, and `/robots.txt` in your browser.
+
+--------------------------------------------------------------------------------
+PHASE 6: CLOUDFLARE DEPLOYMENT, DUPLICATE URL FIX & FREE CUSTOM EMAIL
+--------------------------------------------------------------------------------
+1. **Authenticate Wrangler CLI:**
+   - Open terminal and run:
+     ```bash
+     npx wrangler login
+     ```
+     (If `wrangler` isn't installed, run `npm install wrangler@latest --save-dev` first). Authorize in the browser.
+2. **Deploy via AI Agent & Add `"deploy"` Script:**
+   - Prompt the AI:
+     ```text
+     Deploy this website to Cloudflare Pages [or Cloudflare Workers if dynamic] using Wrangler, and add a "deploy" script to package.json so I can deploy future updates with npm run deploy.
+     ```
+3. **Connect Custom `.com` Domain & Cloudflare Nameservers:**
+   - Now buy your `.com` domain (e.g., on Spaceship with promo code `COM67`).
+   - In Cloudflare Dashboard -> **Add a Domain** -> enter `yourdomain.com` -> select **Free Plan**.
+   - Delete any default parking `A` or `CNAME` records imported from the registrar.
+   - Copy the 2 Cloudflare Nameservers and paste them into Spaceship (**Domain Manager -> Nameservers -> Custom DNS**).
+   - Inside your Cloudflare Pages / Workers project -> **Custom Domains** -> add **`yourdomain.com`** (and **`www.yourdomain.com`**, or add a Cloudflare Redirect Rule from `www` to root using template *"Redirect www to root"* + a proxied dummy `AAAA` record `www` -> `100::`).
+   - In Cloudflare **SSL/TLS**, set encryption mode to **Full** (or **Full (Strict)**).
+
+4. **CRITICAL SEO STEP — Block Google from Indexing `.pages.dev` / `.workers.dev` (Prevent Duplicate Content!):**
+   When Cloudflare deploys your site, it also creates a public `https://yourproject.pages.dev` or `*.workers.dev` URL. If Google indexes both that URL and your `.com` domain, your site gets penalized for duplicate content!
+   - **If Using Cloudflare Pages (Static Site):**
+     Create a file at **`public/_headers`** with these exact 2 lines (note the **2 leading spaces** on line 2, and use the main `.pages.dev` URL without any random commit hash prefix):
+     ```text
+     https://your-project-name.pages.dev/*
+       X-Robots-Tag: noindex
+     ```
+     Then run `npm run deploy`.
+   - **If Using Cloudflare Workers (Dynamic Site):**
+     Go to Cloudflare Dashboard -> **Workers & Pages** -> Select your Worker -> **Settings** -> **Domains & Routes** -> Click on **`*.workers.dev`** -> **Disable** both the `.workers.dev` route and **Preview URLs**.
+
+5. **Set Up Free Custom Domain Email (`hello@yourdomain.com`) for ₹0:**
+   - Go to Cloudflare Dashboard -> Select your domain -> **Email** -> **Email Routing**.
+   - Click **Get Started / Onboard Domain** -> Cloudflare automatically adds the required `MX`, `SPF`, and `DKIM` DNS records.
+   - Go to **Destination Addresses** -> Add your personal Gmail address and verify the confirmation link in Gmail.
+   - Go to **Routing Rules** -> Create custom addresses **`hello@yourdomain.com`** and **`admin@yourdomain.com`** forwarding to your Gmail. (Put `hello@yourdomain.com` on your Contact Us and Privacy Policy pages — builds massive trust with users and Google AdSense reviewers!).
+
+--------------------------------------------------------------------------------
+PHASE 7: GOOGLE SEARCH CONSOLE, BING WEBMASTER TOOLS & GOOGLE ANALYTICS
+--------------------------------------------------------------------------------
+1. **Google Search Console (`search.google.com/search-console`):**
+   - Click **Add Property** -> Choose **Domain** (Left box) -> Enter `yourdomain.com` (without `https://` or slashes).
+   - Select **Any DNS Provider** -> Copy the `TXT` record -> Go to Cloudflare **DNS -> Records -> Add Record** -> Type: `TXT`, Name: `@`, Content: paste TXT value -> Save -> Click **Verify** in Search Console.
+   - Go to **Sitemaps** -> Submit **`sitemap-index.xml`** and **`sitemap-0.xml`**.
+   - Go to **URL Inspection** at the top -> Paste `https://yourdomain.com/` -> Click **Request Indexing** (repeat for every major subpage you built).
+   - *Note:* Your custom favicon takes ~7 days after indexing to appear next to your site in Google Search results.
+2. **Bing Webmaster Tools (`bing.com/webmasters`):**
+   - Sign in with the **exact same Google Account** -> Click **Import from Google Search Console** -> Select your site (skips DNS verification!) -> Submit sitemaps and use **URL Submission** to index `https://yourdomain.com/` on Bing/Yahoo/DuckDuckGo/ChatGPT Search.
+3. **Google Analytics (`analytics.google.com`):**
+   - Create an Account & Property -> Choose **Web** stream -> Enter `https://yourdomain.com` -> Copy the manual **`gtag.js` Google Tag** snippet -> Paste into your AI coding agent: *"Add this Google Analytics tracking code to the head of all pages on this website"* -> Commit, push to GitHub, run `npm run deploy`, and click **Test Installation** in Google Analytics.
+
+--------------------------------------------------------------------------------
+PHASE 8: HOW TO GET 10X TRAFFIC WITH INTERNATIONAL SEO (VIDEO #05)
+--------------------------------------------------------------------------------
+Why International SEO Is a Cheat Code:
+- Everyone builds tools in English for the US/UK/India, making English keywords ("online ruler", "font finder") `Hard` difficulty.
+- Meanwhile, non-English countries like **Brazil (Portuguese), Spain/Mexico (Spanish), Germany (German), France (French), Indonesia, Vietnam, Poland, Italy, Turkey, and Japan** have huge populations searching in their native language with almost **ZERO dedicated micro-tool websites** (`Easy` difficulty!).
+
+Step-by-Step International Keyword & SERP Research:
+1. Translate your core English keyword into a target language using Google Translate (e.g., `"online ruler"` -> Portuguese `"régua online"`, Spanish `"regla online"`, German `"online lineal"`).
+2. Open **Ahrefs Free Keyword Generator**, enter the translated keyword, and **change the Country dropdown** to that specific country (e.g., **Brazil**).
+3. Install the free **Urban VPN** Chrome extension (`urban-vpn.com`), connect to that country (e.g., Brazil), open Google for that country (`google.com.br` with `hl=pt-BR`), and search the keyword to see what native sites rank in that country.
+4. **Native Slang Discovery Trick:** Direct Google Translate isn't always what locals type! Copy the #1 ranking local website (e.g., `reguaonline.com`) and paste it into **Ahrefs Free Website Traffic Checker**. Look at its top organic keywords to discover colloquial native terms (e.g., discovering Brazilians search **`"régua tamanho real"`** meaning *"actual size ruler"* over 1,000+ times/month with `Easy` difficulty, and **`reguatamanhoreal.com`** was 100% available to buy!).
+
+How to Choose Between Method 1 vs. Method 2 (Compile Future's Rule of Thumb):
+- **Method 1 — Dedicated Single-Language `.com` Website (When Foreign Keyword Volume is 1,000+/month & Easy KD):**
+  - Example: `reguatamanhoreal.com` (100% Brazilian Portuguese on the root domain).
+  - Why: A dedicated single-language micro-niche domain outranks multi-language `/pt/` subfolders because Google sees 100% topical and linguistic authority for Brazil. (And you don't need a `.com.br` local tax ID — a `.com` containing the Portuguese keyword ranks #1).
+  - **Workflow:** Clone your finished English project folder -> delete `.wrangler` cache -> open in Antigravity/Claude -> run this exact prompt:
+    ```text
+    This is my English website. Convert this full website to Portuguese (pt-BR) to rank for this keyword and domain: reguatamanhoreal.com.
+    We want to rank in Brazil and all Portuguese-speaking countries. Add hreflang markup for Portuguese and set <html lang="pt-BR">.
+    IMPORTANT NOTE: Do not create /pt/ subpages. Convert this entire website into a 100% Portuguese website on the root domain. We only want Portuguese content, no other languages.
+    Change the full content of this website to rank for:
+    Primary Keyword: [e.g., régua tamanho real]
+    Secondary Keywords: [paste native keywords from Ahrefs]
+    ```
+- **Method 2 — Multi-Language `i18n` Subfolders on Your Existing English Site (When Foreign Keyword Volume is 100–1,000/month):**
+  - If individual foreign countries have smaller volume (100–800 searches/mo), don't buy separate domains. Add `/es/`, `/pt/`, `/de/`, `/fr/` subfolders to your existing English `.com` website so 10 countries combine to multiply your traffic by 5X–10X!
+  - **Workflow:**
+    1. First, make sure your Cloudflare `www` -> root 301 redirect is active.
+    2. Use the **Astro Docs MCP Server** so the AI uses Astro's native `i18n` routing (`astro.config.mjs`).
+    3. Run this exact prompt:
+       ```text
+       Use the Astro Docs MCP server to add multi-language i18n support to this website for Spanish (/es/), Portuguese (/pt/), French (/fr/), and German (/de/).
+       Keep English as the default language on the root domain (/) without an /en/ prefix.
+       Create localized routes and translate all UI, tool labels, meta tags, and SEO content for each language targeting these country-specific keywords:
+       - Spanish: [keywords]
+       - Portuguese: [keywords]
+       - French: [keywords]
+       - German: [keywords]
+       Add a clean Language Switcher dropdown in the header/footer and add proper <link rel="alternate" hreflang="..." /> tags (including x-default) across all pages and in the sitemap.
+       ```
+
+--------------------------------------------------------------------------------
+PHASE 9: HOW TO GET BACKLINKS FOR ₹0 [NO PAID LINKS] (VIDEO #02)
+--------------------------------------------------------------------------------
+1. **Why Paid Backlinks Are a Trap:**
+   - Seller directories and Fiverr/agency backlinks sell links from "link farms" that link out to thousands of unrelated gambling/crypto/general sites. Google detects and penalizes them.
+2. **Domain Rating (DR) vs. Organic Traffic:**
+   - **Domain Rating (DR)** is Ahrefs' internal metric (not Google's) and can be easily manipulated for ₹500 on Fiverr with spam links.
+   - When evaluating any website for a backlink, check its **Organic Search Traffic** in Ahrefs Traffic Checker, NOT just its DR. A link from a site with real Google organic traffic is worth 100x more than a high-DR site with 0 traffic.
+3. **Dofollow vs. Nofollow:**
+   - Links pasted on Reddit, Quora, X, YouTube, Instagram, or comments automatically get `rel="nofollow"` (or `ugc`), which brings initial referral visitors and helps Google discover your site, but **does NOT pass SEO ranking authority**.
+   - Only **`dofollow`** links (standard `<a href="...">` without `nofollow`) inside relevant content pass SEO authority.
+4. **Compile Future's Secret Weapon — Cross-Linking Your Own Portfolio of Micro-Tool Sites:**
+   - Once you build 2, 5, 10, or 80 micro-tool websites, **you become your own backlink network**!
+   - When one of your older websites starts ranking and getting organic traffic from Google, you place a **contextual `dofollow` link inside a relevant paragraph of its homepage content** pointing to your newer website, using the newer website's **exact target keyword as the anchor text** (e.g., `<a href="https://realonlineruler.com">online ruler</a>`).
+5. **Strict Safety Rules So Google Never Penalizes Your Portfolio:**
+   - **Rule 1 (Wait 30 Days):** NEVER give a backlink to a brand-new website on Day 1. Wait **at least 1 month (30 days)** after launching and indexing the new site before pointing any backlink to it.
+   - **Rule 2 (Max 1 Backlink Per Month):** Give a new website **at most 1 backlink per month** (e.g., 1 link in Month 2, 1 link in Month 3). Adding 10 backlinks at once looks unnatural and triggers Google spam filters.
+   - **Rule 3 (Contextual Paragraph Placement, NOT Footer/Sidebar):** Place the link naturally inside a helpful body paragraph where the topic makes sense — never dump a list of 20 unrelated links in the footer.
+   - **Rule 4 (Only Link From Sites With Traffic):** Only send backlinks from older sites that are already getting real Google impressions/clicks.
+
+--------------------------------------------------------------------------------
+PHASE 10: HOW TO GET GOOGLE ADSENSE APPROVAL ON 80+ WEBSITES & FIX "LOW VALUE CONTENT" (VIDEO #01)
+--------------------------------------------------------------------------------
+1. **Pre-Application Mandatory Checklist (Do NOT Apply on Day 1!):**
+   - **Rule 1 — Custom Top-Level Domain Only:** Must be `.com` (or `.in`/`.org` etc.), never `.pages.dev` or `.vercel.app`.
+   - **Rule 2 — Wait for Real Organic Search Traffic (1 to 3 Months):**
+     - Do NOT apply for AdSense the day you build the site! Even if you have 50 daily users from Reddit/social media, AdSense rejects sites that have zero Google organic search rankings.
+     - Wait **1 to 3 months** until Google Search Console shows consistent **daily organic clicks from Google Search (at least 2–10+ organic clicks/day)** and your pages are indexed.
+   - **Rule 3 — All 4 Legal Pages + Working Navigation:**
+     - **Privacy Policy, Terms & Conditions, About Us, Contact Us** must be live, reachable in 1 click from the homepage footer/header, and must NOT be broken or placeholder text.
+   - **Rule 4 — Rich Text Content Below the Tool (2,000 to 3,000 Words):**
+     - A bare tool (just a ruler canvas or an upload box with 100 words) will get rejected for **"Low Value Content"** because Google AdSense crawlers read text, not interactive JS canvases.
+     - Add **2,000 to 3,000 words** of well-structured, original guide content, how-to steps, measurement/typography tables, use cases, and FAQs on the homepage below the tool.
+   - **Rule 5 — Remove Other Ad Networks Before Applying:**
+     - Do not run sketchy pop-under or third-party ad networks while your site is under AdSense review.
+
+2. **Step-by-Step Technical AdSense Setup (And the Crucial Cloudflare `/ads.txt` Fix!):**
+   - **Step 1:** In Google AdSense -> **Sites -> New Site** -> Enter `yourdomain.com` (without `https://` or `www`).
+   - **Step 2:** Copy the **AdSense code snippet** (`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-..." crossorigin="anonymous"></script>`) and tell your AI coding agent: *"Put this AdSense verification script in the `<head>` of every page across the entire website."*
+   - **Step 3:** Copy the **`ads.txt`** line (`google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`) and ask the AI agent to create **`public/ads.txt`** with that exact line. Run `npm run deploy` and verify `https://yourdomain.com/ads.txt` opens in your browser.
+   - **Step 4 — CRITICAL CLOUDFLARE `/ads.txt` BOT & CACHE BYPASS RULES (Why Many Cloudflare Sites Fail AdSense Verification!):**
+     Sometimes Cloudflare caches an old response or its WAF bot-fight mode blocks Google's AdSense crawler from reading `/ads.txt`, causing stuck *"Getting Ready"* or *"Not Found"* errors! Fix it in Cloudflare Dashboard for every domain:
+     - **Cloudflare Rule A (Cache Bypass for `/ads.txt`):**
+       Go to **Caching -> Cache Rules -> Create Rule**:
+       - Rule Name: `Bypass Cache for ads.txt`
+       - If incoming requests match: **URI Path** `equals` `/ads.txt`
+       - Then: **Cache eligibility** -> **Bypass cache** -> Deploy.
+     - **Cloudflare Rule B (WAF Security Skip for `/ads.txt`):**
+       Go to **Security -> WAF -> Custom Rules -> Create Rule**:
+       - Rule Name: `Allow ads.txt for Google AdSense`
+       - If incoming requests match: **URI Path** `equals` `/ads.txt`
+       - Then take action: **Skip** -> Check all remaining custom rules / Super Bot Fight Mode -> Deploy.
+
+3. **Mandatory Post-Approval AdSense Settings (Do Immediately):**
+   - **Enable Auto Ads + Auto Optimize:**
+     Go to **Ads -> By Site -> Edit (Pencil icon)** -> Turn ON **Auto Ads** (keep **Anchor Ads** and **Vignette Ads** ON — Vignette ads earn the highest RPM; leave Side Rail ads on default) -> Click **Apply to Site**. Also go to **Experiments -> Auto Optimize** and turn it **ON**.
+   - **Enable Privacy & Messaging (GDPR + US State Regulations + Ad Blocking Recovery):**
+     Go to **Privacy & Messaging** in AdSense sidebar:
+     1. **European Regulations (GDPR):** Create a consent message -> Select your site -> Include "Consent" and "Manage options" -> Publish. (Mandatory! Without this, European visitors won't see personalized ads or your account risks policy violation).
+     2. **US State Regulations (CCPA/CPRA):** Turn ON and publish.
+     3. **Ad Blocking Recovery:** Turn ON the Ad Blocking Recovery message (and enable the Acceptable Ads tag) so users with AdBlock either allow ads or see non-intrusive ads.
+
+4. **How to Fix "Low Value Content" Rejection (100% Working Protocol):**
+   If Google AdSense rejects your tool website with **"Low value content"** or **"Policy violation"**:
+   - **Mistake Everyone Makes:** Changing 2 paragraphs and clicking *"Request Review"* the same day. If you re-apply immediately, AdSense auto-rejects you again and eventually hits you with a **30-day "Site Review Limit" cooldown ban**!
+   - **Step 1 — Expand Homepage Content to 2,000–3,000 Words:** Ensure the homepage has deep, well-formatted educational guides, tables, and FAQs.
+   - **Step 2 — Add a `/blog` Section with 20 to 30 Long-Tail Articles (Drip-Fed 1 Per Day!):**
+     1. Go to **Ahrefs Free Keyword Generator**, enter your main keyword, and look for **20 to 30 low-competition long-tail keywords & questions** (volume 10–500, e.g., *"how to measure inches on phone screen without ruler"*, *"actual size of credit card in cm for calibration"*).
+     2. Prompt your AI agent to create a clean **`/blog`** section in your Astro MPA.
+     3. Generate **1 high-quality, 1,000–1,500 word helpful article per day** (do NOT publish 30 AI articles in 1 hour! Drip-feed 1 article per day over 20–30 days, or batch-schedule them).
+     4. Every time you publish an article, go to **Google Search Console -> URL Inspection -> Request Indexing** so Google actually indexes all 20–30 blog URLs.
+   - **Step 3 — Wait a Full 30 Days Before Clicking "Request Review":**
+     - Wait until at least 20–25 of those blog posts show as **"URL is on Google" (Indexed)** in Search Console and your organic impressions/clicks have grown for **30 days**.
+     - Then tick *"I confirm I have fixed the issues"* and click **Request Review** — it gets approved cleanly!
+
+================================================================================
+PART 3: VIDEO-BY-VIDEO SUMMARIES & SPECIFIC STEPS (ALL 13 WEBSITE VIDEOS)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. VIDEO #01: How I Got AdSense Approval on 80+ Websites... Here's the Secret
+   - URL: https://www.youtube.com/watch?v=MdRLRRt9kxg | Duration: 34m 51s
+--------------------------------------------------------------------------------
+- **Summary:** Complete masterclass on getting Google AdSense approval on micro-tool websites (`fontfinderai.com` and `realonlineruler.com` used as live examples) and fixing the notorious "Low Value Content" rejection.
+- **Main Steps Covered:**
+  1. Explains the 5 pre-requisites before applying: `.com` domain, 4 legal pages (`/privacy-policy`, `/terms`, `/about`, `/contact`), 2,000–3,000 words of helpful homepage text, removing other ad networks, and waiting 1–3 months for real Google Search Console organic clicks.
+  2. Live walkthrough adding a site to AdSense, injecting the `<script>` tag via AI agent, and creating `public/ads.txt`.
+  3. Shows the exact Cloudflare Cache Rule (`URI Path equals /ads.txt` -> *Bypass Cache*) and Cloudflare WAF Custom Rule (`URI Path equals /ads.txt` -> *Skip*) so Google's crawler never gets blocked.
+  4. Configures Auto Ads (Vignette + Anchor ads), Auto Optimize, GDPR European Consent message, US State Privacy message, and Ad Blocking Recovery.
+  5. Detailed "Low Value Content" recovery plan: adding a `/blog` section, finding 20–30 long-tail keywords on Ahrefs, publishing & indexing 1 article/day in Search Console, and waiting 30 days before re-applying.
+
+--------------------------------------------------------------------------------
+2. VIDEO #02: How I Get Backlinks for My ₹4L/Month Websites [No Paid Links]
+   - URL: https://www.youtube.com/watch?v=HT93qgZ3SAc | Duration: 19m 32s
+--------------------------------------------------------------------------------
+- **Summary:** Reveals how he ranks his micro-tool websites on Google Page 1 without ever buying a single backlink or paying SEO agencies.
+- **Main Steps Covered:**
+  1. Explains what a backlink is (`<a>` hyperlink from Site A to Site B) and the difference between `nofollow` (social media/forums like Reddit, Quora, X — good for early referral traffic and indexing, zero SEO juice) vs. `dofollow` (passes Google ranking authority).
+  2. Exposes the "High DR (Domain Rating)" scam on Fiverr where sellers inflate Ahrefs DR using spam links while the site has 0 organic traffic. Shows how to verify real organic traffic using Ahrefs Free Website Traffic Checker.
+  3. Demonstrates his **Self-Owned Micro-Tool Network Strategy**: once Website #1 (`realonlineruler.com`) has organic traffic, he edits its homepage in Antigravity/Claude to add a natural contextual paragraph containing a `dofollow` link to Website #2 (`fontfinderai.com`) with the exact target keyword (`font finder`) as anchor text.
+  4. Gives the 4 golden safety rules: wait 30 days after launching a new site before linking to it, add max 1 backlink per month, keep links contextual inside body text (never footer-wide), and only link from sites that already have Google traffic.
+
+--------------------------------------------------------------------------------
+3. VIDEO #05: How I Get 10X More Traffic to My Websites (And Make ₹4 Lakhs/Month)
+   - URL: https://www.youtube.com/watch?v=YI4bB5VpYGY | Duration: 42m 44s
+--------------------------------------------------------------------------------
+- **Summary:** Step-by-step guide to multiplying micro-tool website traffic 5X–10X using International SEO (targeting non-English countries with high search volume and `Easy` keyword difficulty).
+- **Main Steps Covered:**
+  1. Shows live proof of `realonlineruler.com` ranking #2 on Google Page 1 (21K+ clicks, 400K+ impressions).
+  2. Demonstrates translating `"online ruler"` into Portuguese (`"régua online"`), checking Brazil in Ahrefs Keyword Generator (`Easy` KD vs `Hard` in US), and using **Urban VPN** to inspect Brazilian Google SERPs (`google.com.br`).
+  3. Shows how to paste the #1 local Brazilian competitor (`reguaonline.com`) into Ahrefs Traffic Checker to find native colloquial keywords (`"régua tamanho real"` — 1K+ volume, `Easy` KD) and finding `reguatamanhoreal.com` available on Instant Domain Search.
+  4. **Live Build — Method 1 (Single-Language Dedicated `.com` Site for 1K+ Volume Keywords):** Copies `realonlineruler.com` codebase, deletes `.wrangler`, prompts Antigravity to convert 100% of the root domain to `pt-BR` Portuguese with `hreflang` and native keywords (no `/pt/` subfolder), buys `reguatamanhoreal.com` on Spaceship with promo code `COM67` for $3.62 (~₹364), deploys to Cloudflare Pages, adds `public/_headers` `X-Robots-Tag: noindex` for `.pages.dev`, connects Cloudflare DNS, and submits to Google Search Console.
+  5. **Live Build — Method 2 (Multi-Language `i18n` Subfolders `/es/ /pt/ /de/ /fr/` for 100–1K Volume Keywords):** Shows how to add a Cloudflare 301 Redirect Rule (`www` -> root with dummy `AAAA` `100::` record), connects Astro Docs MCP, and prompts Antigravity to add Spanish, Portuguese, French, and German subfolders with a language switcher and `hreflang` tags.
+
+--------------------------------------------------------------------------------
+4. VIDEO #07: 0 Jobs to ₹50 LPA: The AI Business That Changed My Life
+   - URL: https://www.youtube.com/watch?v=MeplZvhGkQI | Duration: 3h 14m 41s
+--------------------------------------------------------------------------------
+- **Summary:** His flagship 3-hour 14-minute A-to-Z masterclass building a dynamic AI-powered micro-tool website (**`fontfinderai.com`**) from scratch using free AI coding tools, Astro.js, and Cloudflare Workers AI.
+- **Main Steps Covered:**
+  1. Shares his full personal story (Allen Kota drop year, Tier-3 college loan, 2024 recession with 0 jobs, failing on 7–8 big websites before discovering micro-tools).
+  2. Keyword & Competitor Audit for `"font finder"` (93K volume) / `"font detector"` (9.9K volume): identifies competitor flaws (`whatfontis.com`, `myfonts.com`, `fontdetector.org`) — paid font links, broken URL input without `https://`, and missing PDF/GIF/URL font detection tabs.
+  3. Domain search using the Google Autocomplete Space Trick + `instantdomainsearch.com` -> selects `fontfinderai.com`.
+  4. Sets up Astro.js project (`npm create astro@latest .`), installs 3 Vercel Agent Skills (Astro, Tailwind v4, Web Design Guidelines), downloads **Vercel `DESIGN.md`** from `getdesign.dev`, installs Astro Docs MCP, and creates `AGENTS.md`.
+  5. Prompts AI agent (using OpenCode / Gemini CLI / Antigravity) to build `fontfinderai.com` as a Multi-Page Application with 4 tools: **Font Finder from Image, from PDF, from GIF, and from Website URL**, plus a **"Free Google Fonts Alternatives"** filter.
+  6. Integrates **Cloudflare Workers AI** (10,000 free neurons/day running Llama Vision model) so image font recognition works dynamically in the cloud for ₹0 without paid OpenAI/Claude API keys!
+  7. Walks through testing & bug fixing (fixing `https://` auto-prepend on Website URL input, fixing dark mode contrast), Git commit/discard workflow, On-Page SEO prompt, FAQ + JSON-LD prompt, LogoFast + RealFaviconGenerator setup, 4 Legal Pages + 404/500 pages, `@astrojs/sitemap` + `robots.txt`.
+  8. Deploys to **Cloudflare Workers** (`npx wrangler login` + `npm run deploy`), compares domain registrars (Spaceship `COM67` $3.62 vs Namecheap/Hostinger/BigRock/GoDaddy), connects custom domain, **disables `.workers.dev` route and preview URLs** to prevent duplicate indexing, sets up **Cloudflare Email Routing (`hello@fontfinderai.com`)**, verifies **Google Search Console + Bing Webmaster Tools**, adds **Google Analytics**, and explains promotion & AdSense.
+
+--------------------------------------------------------------------------------
+5. VIDEO #09: I Found 5 FREE Claude Code Alternatives (Unlimited & Full Workflow) 2026
+   - URL: https://www.youtube.com/watch?v=hKP9qbBmEqA | Duration: 1h 03m 34s
+--------------------------------------------------------------------------------
+- **Summary:** Complete setup of his 5-tool zero-cost AI coding rotation inside a single IDE window, followed by a 25-minute live Astro.js website build (`39:03–01:02:57`).
+- **Main Steps Covered:**
+  1. Why he stopped paying ₹2,000/mo for Claude Code (5-hour session limits run out too fast when building multiple websites).
+  2. **The 5 Free AI Coding Tools Rotation:**
+     - **Tool #1: Google Antigravity IDE (`antigravity.google`)** — Uses **Gemini 3.5 Flash (Medium)** (refreshes every 5 hours; warns against using Claude models inside Antigravity because their quota takes 5+ days to refresh). Enables *Auto Execution* + *Always Proceed* for autonomous browser testing.
+     - **Tool #2: OpenCode CLI (`npm i -g opencode-ai`)** — Runs inside Antigravity's terminal (`/connect` -> **OpenCode Zen** -> `/models` -> **OpenCode Zen Free** for **MiniMax M3, Xiaomi MiMo V2.5, DeepSeek V4 Flash, NVIDIA Nemotron-3 Ultra**). Note: IP-based limits, so turn OFF VPN.
+     - **Tool #3: Blackbox AI VS Code Extension** — Free access to **Kimi K2.6** and **MiniMax M2.7**.
+     - **Tool #4: Kilo Code VS Code Extension** — Free access to **NVIDIA Nemotron-3 Ultra** and free cloud models.
+     - **Tool #5: OpenRouter Free Models (`openrouter.ai`)** — Filter models by **Free** (`:free` suffix) or use the **OpenRouter Free Auto-Router** API key inside Kilo Code / Cline / OpenCode.
+  3. **Live Website Build (`39:03–01:02:57`):** Scaffolds an Astro.js website, downloads **Vercel `DESIGN.md`**, configures **`AGENTS.md`** + `.clauderules` + `.geminirules`, installs skills, and demonstrates switching seamlessly from Antigravity to OpenCode to Blackbox/KiloCode mid-build on the exact same Astro codebase without losing context.
+
+--------------------------------------------------------------------------------
+6. VIDEO #10: 0 Jobs to ₹4L/Month: The AI Business That Changed My Life
+   - URL: https://www.youtube.com/watch?v=tDeLeyPvZn0 | Duration: 1h 20m 46s
+--------------------------------------------------------------------------------
+- **Summary:** His viral 1-hour 20-minute video (814,000+ views) building **`realonlineruler.com`** live from idea to Cloudflare Pages deployment.
+- **Main Steps Covered:**
+  1. Explains the micro-tool solopreneur model and how he went from 0 job offers to ₹4 Lakhs/month.
+  2. Live keyword research: `"online scale"` (350 searches) -> discovers `"online ruler"` (96,000 searches in US, 300,000+ globally).
+  3. Audits top ranking competitor `ruler.onl` (23,900 monthly visits) on desktop and mobile DevTools -> finds broken dark mode, layout shift, and outdated device screen calibration list.
+  4. Uses Google Autocomplete Space Trick + `instantdomainsearch.com` to pick **`realonlineruler.com`**.
+  5. Initializes Astro.js (`npm create astro@latest .`), adds Astro + Tailwind v4 + Web Design Guidelines skills, downloads **Vercel `DESIGN.md`** from `getdesign.dev`, installs Astro Docs MCP, and writes `AGENTS.md`.
+  6. Prompts AI agent to build `realonlineruler.com` with 2D ruler, device screen size auto-calibration (including latest iPhones/MacBooks), credit-card calibration, cm/inch converter subpages, dark/light mode, and mobile responsiveness.
+  7. Runs On-Page SEO prompt, FAQ + JSON-LD prompt, LogoFast + RealFaviconGenerator favicon & inline SVG logo setup, 4 Legal Pages, `@astrojs/sitemap`, and `robots.txt`.
+  8. Deploys to **Cloudflare Pages** (unlimited free bandwidth), creates `public/_headers` with `X-Robots-Tag: noindex` on `realonlineruler.pages.dev/*` to prevent duplicate indexing, connects `realonlineruler.com` from BigRock/Spaceship, verifies Google Search Console + Bing Webmaster Tools, and adds Google Analytics.
+
+--------------------------------------------------------------------------------
+7. VIDEO #13: This Claude Alternative creates Professional Websites for FREE
+   - URL: https://www.youtube.com/watch?v=gv9L-bAmxMs | Duration: 8m 37s
+--------------------------------------------------------------------------------
+- **Summary:** Shows how to build and deploy a complete multi-theme frontend website for free using **Google AI Studio (`aistudio.google.com`)** and **Vercel**.
+- **Main Steps Covered:**
+  1. **Pro Prompting Trick:** Instead of writing a short prompt yourself, first ask standard **Google Gemini** to write a detailed website specification prompt for your idea.
+  2. Open **Google AI Studio (`aistudio.google.com`) -> Build tab**, select **Gemini 2.5 Pro** (or latest Pro model) and choose your framework (**React / Next.js / Angular**).
+  3. Paste the structured prompt, choose or type a custom design theme and accent color, and use the built-in **Device Preview** (Mobile/Tablet/Desktop) and **Interactive Edit Tool** to tweak specific UI elements.
+  4. Click **Sync to GitHub** (or download ZIP to run `npm install && npm start` locally), then connect the GitHub repository to **Vercel** for 1-click live deployment and custom domain attachment.
+
+--------------------------------------------------------------------------------
+8. VIDEO #17: Unlimited FREE Claude Design Alternative! Google Stitch AI
+   - URL: https://www.youtube.com/watch?v=ALKaqPALI4E | Duration: 12m 11s
+--------------------------------------------------------------------------------
+- **Summary:** How to design high-end website UIs and generate custom `DESIGN.md` files for free using **Google Stitch AI (`stitch.withgoogle.com`)** and **`designmd.me`**.
+- **Main Steps Covered:**
+  1. Open **`stitch.withgoogle.com`** (Google's free AI UI/UX design canvas alternative to paid Claude Design).
+  2. Choose **Web** or **Mobile** canvas and prompt Stitch to design a website (or upload a reference screenshot).
+  3. Use **`designmd.me`** (or `getdesign.dev`) to copy a curated **`DESIGN.md`** specification (colors, typography, spacing, border radii, shadows) or export the `DESIGN.md` directly from Google Stitch.
+  4. Use Stitch's ** Prototype / Interactive Flow** feature to connect screens, and click **Export to Google AI Studio** (or download HTML/code into Antigravity/Claude Code with `DESIGN.md`) to turn the UI design into a working website.
+
+--------------------------------------------------------------------------------
+9. VIDEO #20: Unlimited FREE Claude Design Alternative (Open Source & No GPU)
+   - URL: https://www.youtube.com/watch?v=9MiVWNaeMQc | Duration: 11m 06s
+--------------------------------------------------------------------------------
+- **Summary:** Shows how to use the open-source **OpenDesign** tool to prototype professional websites (demonstrated on `fontextractor.com`) using Dribbble visual references and deploy directly to Vercel.
+- **Main Steps Covered:**
+  1. Installs and launches **OpenDesign** locally (connects to free cloud models like Gemini so no local GPU is required).
+  2. Selects **Prototype**, names the project `fontextractor.com`, sets style to **Bold** and fidelity to **High**.
+  3. Answers OpenDesign's interactive clarifying questions (Single Tool vs Landing Page, Modern/Minimal tone, Vercel/Stripe/GitHub theme direction).
+  4. **Dribbble Reference Trick:** Searches `"Tools website"` on **Dribbble.com**, saves a high-end UI screenshot, uploads it into OpenDesign with the prompt *"Use the design language from the image I shared"*, and lets OpenDesign generate a matching Brand Spec + live HTML/CSS/JS prototype.
+  5. Uses natural language edits (*"remove the sign-in button"*), inspects source code, downloads ZIP/HTML, or clicks **Share -> Deploy to Vercel** using a Vercel token.
+
+--------------------------------------------------------------------------------
+10. VIDEO #22: Claude Code Tutorial: Full AI Coding Workflow for Beginners (2026)
+    - URL: https://www.youtube.com/watch?v=vGx5Y_gSEO0 | Duration: 30m 51s
+--------------------------------------------------------------------------------
+- **Summary:** Complete 30-minute crash course on his professional AI website-building workflow using **`CLAUDE.md`**, **Astro 6 + AstroDocs MCP**, **Frontend Design Skills (`sksh.sh`)**, and **Multi-Agent Code Review**.
+- **Main Steps Covered:**
+  1. Configures terminal alias (`alias ccd='claude'`), custom status line (`~/.claude/status` showing 5-hour session & weekly quota %), and model/effort selection (`/model` Sonnet default, `/effort medium`).
+  2. **`CLAUDE.md` Context Secret:** Always generate `CLAUDE.md` right after the initial project structure is created so whenever you run `/clear` to save tokens, the AI immediately knows the entire project architecture without re-reading every file.
+  3. **Astro 6 + AstroDocs MCP:** Initializes `npm create astro@latest fontextractor.com`, adds the **AstroDocs MCP server** (`--scope global`), and builds the landing page with zero Astro 6 syntax errors.
+  4. **Frontend Design Skill (`sksh.sh`):** Visits `sksh.sh`, installs the top **Frontend Design Skill** via `npx sksh` using **Symlink** mode into `.agents` / `.claude/skills`, and rebuilds `fontextractor2` to show the massive jump from generic AI UI to a bespoke, high-end interface.
+  5. **Multi-Agent Implementation + Review Workflow:** Uses one AI agent (e.g., Claude Code or OpenCode) to implement a feature, commits via Git, and runs a second free AI agent (e.g., Gemini CLI) to review the code and catch edge-case bugs.
+
+--------------------------------------------------------------------------------
+11. VIDEO #25: [NEW] shadcn create - Build unique websites with shadcn new ui + Google Antigravity
+    - URL: https://www.youtube.com/watch?v=S8CAJ_o6e9M | Duration: 8m 42s
+--------------------------------------------------------------------------------
+- **Summary:** How to stop Shadcn websites from all looking identical by using **`ui.shadcn.com` ("Shadcn Create")** custom visual styles paired with **Google Antigravity IDE**.
+- **Main Steps Covered:**
+  1. Goes to **`ui.shadcn.com` -> Click "Create" (Build Your Own Shadcn UI)**.
+  2. Customizes the design system visually:
+     - **Component Primitive:** Radix UI
+     - **Visual Style:** Chooses **Lyra** (boxy & sharp) over Vega (classic), Nova, or Maia.
+     - **Base Color & Theme Accent:** Zinc base + Indigo accent.
+     - **Icon Library & Font:** Lucide Icons + custom font & border radius.
+  3. Clicks **Create Project -> Next.js**, copies the generated CLI bootstrap command, and runs it in the terminal to scaffold the custom-themed Next.js + Tailwind v4 project.
+  4. Opens the folder in **Google Antigravity IDE**:
+     - **Hybrid Model Strategy:** Uses **Claude Opus** in **Planning Mode** (with *Request Review* enabled) to architect the implementation plan, then switches the model dropdown to **Gemini Pro** (with *Always Proceed* enabled) to execute the frontend UI code and dark mode toggle.
+  5. Uses Antigravity's autonomous Chrome browser preview (blue border) to test adding tasks, notices dark mode wasn't applying to the background, and lets Antigravity automatically inspect the DOM and fix the dark mode bug.
+
+--------------------------------------------------------------------------------
+12. VIDEO #26: FREE Lovable, Replit & Cursor Alternative! Create Landing Pages in Seconds
+    - URL: https://www.youtube.com/watch?v=0ZJCtUarafw | Duration: 5m 50s
+--------------------------------------------------------------------------------
+- **Summary:** Fast workflow for generating complete SaaS/tool landing pages in under 60 seconds using **Google AI Studio (`aistudio.google.com`)** with **Gemini 3.0 Pro**.
+- **Main Steps Covered:**
+  1. Goes to **`aistudio.google.com` -> Build tab**, selects **Gemini 3.0 Pro** and **React TypeScript**.
+  2. Uses standard Gemini chat first to expand a simple idea (*"Project and Task Management Tool"*) into a detailed landing page prompt (and optionally uploads a reference UI screenshot).
+  3. Pastes the prompt into AI Studio -> clicks **Build** -> previews the generated Tailwind CSS landing page full-screen.
+  4. Downloads the ZIP file (or exports to GitHub / Google Drive), extracts it, opens in VS Code / Antigravity, runs `npm i` and `npm run dev`, and customizes multi-page routes locally for free.
+
+--------------------------------------------------------------------------------
+13. VIDEO #27: STOP Paying for Cursor! Use FREE Google AntiGravity Instead
+    - URL: https://www.youtube.com/watch?v=FTuRam4ukfw | Duration: 8m 44s
+--------------------------------------------------------------------------------
+- **Summary:** Complete walkthrough of **Google Antigravity IDE** where he builds a working **WebP-to-JPG Image Converter Micro-Tool Website** from scratch, including UI mockup generation with Google Imagen.
+- **Main Steps Covered:**
+  1. Installs Google Antigravity IDE (`antigravity.google`) and the **Antigravity Chrome Extension** for autonomous browser testing.
+  2. Explains **Agent Manager** (running parallel background tasks) vs. Sidebar Agent, and **Planning Mode** vs. **Fast Mode**.
+  3. **UI Style Selection via Built-in Google Imagen:** Creates an `image-converter` folder (`agy image-converter`) and prompts Antigravity: *"First generate example images of 3 different UI styles so I can choose one before you start coding."*
+  4. Antigravity uses Imagen to generate 3 visual UI mockups: **Cyberpunk**, **Glassmorphism**, and **Minimal**.
+  5. He adds an inline comment on the Implementation Plan (*"Add Download ZIP option for multiple converted files"*), replies `"Glassmorphism"`, and lets Antigravity code the entire WebP-to-JPG converter tool website and test converting an image in the browser.
+================================================================================
+
+
+================================================================================
+PART 4: LATEST VIDEOS ADDED (DECEMBER 2, 2026 SCAN — 2 NEW WEBSITE VIDEOS)
+================================================================================
+
+--------------------------------------------------------------------------------
+14. VIDEO #NEW1: How I Find Website Ideas That Make ₹4L/Month (Full Process)
+    - URL: https://www.youtube.com/watch?v=xcjSNi6sLA8 | Published: 2026-11-20 | Duration: 21m 26s
+--------------------------------------------------------------------------------
+- **Summary:** Complete A-to-Z framework for finding, filtering, and validating profitable micro-tool website ideas (now running 100+ micro-tool websites).
+- **Main Steps Covered:**
+  1. **The 5 Validation Checks (Filter Before Building):**
+     - **Check 1 — DO Intent:** Only target keywords where users want to *do* something (convert, calculate, generate, check) — NOT *Read* intent (e.g., avoid informational queries).
+     - **Check 2 — Demand:** Check monthly search volume in **Ahrefs Keyword Generator** (`ahrefs.com/keyword-generator`) and **Google Trends** (`trends.google.com`) for rising new keywords.
+     - **Check 3 — Weak Top 10:** Check Google Page 1 for forums (Reddit/Quora), subpages of general sites, or outdated UIs.
+     - **Check 4 — Avoid AI Overview Keywords:** If Google shows a huge AI Overview box answering the query directly, skip it.
+     - **Check 5 — Build in 1–2 Days:** Must be simple enough to build and ship with AI in 1–2 days.
+  2. **The 100 -> 1,000 -> 10,000 Growth Ladder:** Start with 100-search-volume keywords to win fast, then use backlinks from your own sites to climb to 1,000 and 10,000+ volume keywords.
+  3. **4 Places to Find Ideas:**
+     - Place 1: Your own daily problems.
+     - Place 2: Google Autocomplete using action modifiers (`calculator`, `converter`, `generator`, `checker`, `maker`, `online`, `free`).
+     - Place 3: Big multi-tool websites (inspect their sub-tools in Ahrefs Traffic Checker).
+     - Place 4: Reddit & Quora (`"your keyword" site:reddit.com` / `site:quora.com`).
+  4. **The "Easy KD Trap" & AI Prompt:** Never chase Easy-KD branded keywords (like "Apple" or "iPhone"). Use AI properly with the prompt: *"Here is my keyword list. Group it. Find DO intent."* And never share your validated niche idea publicly before ranking.
+
+--------------------------------------------------------------------------------
+15. VIDEO #NEW2: 1 FREE File Fixed All My AI Websites 🤯 (DESIGN.md + OpenDESIGNmd)
+    - URL: https://www.youtube.com/watch?v=Ferd88vAHwo | Published: 2026-11-08 | Duration: 16m 18s
+--------------------------------------------------------------------------------
+- **Summary:** Shows how a single free `DESIGN.md` file in your project root eliminates "AI slop" (generic purple gradients) and saves massive tokens across Claude Code, Antigravity, Cursor, Kilo Code, and Codex.
+- **Main Steps Covered:**
+  1. **What `DESIGN.md` Is:** A markdown file in your project root defining exact brand colors, typography, spacing, components, and look & feel — just like `CLAUDE.md` or `AGENTS.md`.
+  2. **OpenDESIGNmd (`https://opendesignmd.com`):** Free library of ~1,200 `DESIGN.md` files (Apple, Stripe, Wise, Mercury, etc.) with live screenshots to preview.
+  3. **JSON Index Trick for AI Agents:** Give your AI agent `https://opendesignmd.com/api/designs.json` so it can automatically pick the best `DESIGN.md` for your website's niche.
+  4. **Live Build:** Builds a complete **SpendWise** expense tracker app from scratch in **Astro.js + Tailwind CSS** using a Wise-style `DESIGN.md` with 1 short prompt.
+================================================================================

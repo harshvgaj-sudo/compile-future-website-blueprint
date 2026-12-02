@@ -1,0 +1,500 @@
+VIDEO #22: 🚀 Claude Code Tutorial: Full AI Coding Workflow for Beginners (2026)
+URL: https://www.youtube.com/watch?v=vGx5Y_gSEO0
+Published: 2026-04-29 | Duration: PT30M51S | Views: 32576 | Likes: 1268 | Comments: 180
+Caption Tracks Available: English (en, manual)
+Transcript Track Used: English (en, manual)
+Tags (21): claude code, claude code tutorial, claude code for beginners, claude code in action, claude code skills, claude code agents, claude code architecture, claude code advanced, claude code automation, claude code ai agent, claude code app, anthropic claude code, advanced claude code, claude code beginner, claude code basics, claude code build website, claude code beginners guide, best claude code workflow, claude code course, claude code cli, claude code crash course
+------------------------------------------------------------------------
+DESCRIPTION:
+Welcome to the ultimate claude code tutorial! In this comprehensive claude code beginners guide, I show you exactly how to build a full website from scratch using Anthropic's new Claude Code CLI. If you've been wanting to see claude code in action, this is the complete claude code crash course you need to 10x your development speed.
+
+🚀 What You Will Learn
+- Claude Code Basics & Architecture: Step-by-step setup for the claude code app and command-line interface.
+- The Best Claude Code Workflow: Watch me live-code a complete website while showing you how to maximize token usage and bypass limits efficiently.
+- Claude Code Skills & MCP: How to extend the CLI using Model Context Protocol to give your AI superpowers.
+- Claude Code Agents & Automation: Reviewing code changes, adding new features, and squashing bugs alongside a powerful claude code ai agent.
+- Claude Code Alternatives: A deep dive into the best open-source and free alternatives to proprietary AI coding tools.
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://youtube.com/@CompileFuture
+📸 Instagram: https://www.instagram.com/compilefuture
+🧵 Threads: https://www.threads.com/@compilefuture
+𝕏 X (Twitter): https://x.com/futurecompile
+✈️ Telegram: https://telegram.dog/CompileFuture
+
+⏱️ Timestamps
+00:00 - Intro & Claude Code Pro Workflow
+01:26 - How to Install Claude Code CLI
+02:03 - Setup, Modes & Signing In
+04:02 - Model Selection (Haiku, Sonnet, Opus)
+05:04 - CLAUDE.md: The Secret to Context Management
+06:28 - Customizing the Status Line
+08:35 - Terminal Shortcuts & CCD Alias
+09:32 - MCP Guide: Connecting External Apps
+11:35 - Adding MCP Documentation Servers
+13:20 - Initializing an Astro 6 Project
+14:30 - Live Demo: Building a Website with MCP
+16:49 - Agent Skills & sksh.sh Overview
+18:17 - How to Install & Symlink Skills
+20:24 - Building Premium UI with Design Skills
+23:06 - Token Saving & Optimization Tricks
+25:26 - Free Claude Code Alternative: Gemini CLI
+26:47 - Source Control & Git Workflow
+27:58 - Multi-Agent Workflow: Implementation & Review
+30:44 - Final Tips & Outro
+
+🔗 Recommended Videos & Resources
+- All Files and Links : https://compilefuture.com/blog/claude-code-tutorial/
+- Unlimited FREE Claude Code Alternative (Open Source & No GPU) 🚀
+https://youtu.be/B7wYBmpVsEg
+
+💡 About This Video
+Are you looking for a complete claude code course? Whether you are a claude code beginner or looking to transition into advanced claude code development, this video covers everything from the claude code cli tutorial to running a multi-agent setup.
+
+We explore the anthropic claude code ecosystem in depth, showcasing claude code automation and how to leverage the claude code cli for your own projects. Stop struggling with manual coding—watch this claude code tutorial to master the core concepts, deploy your first application, and learn exactly how to let claude code build website features for you seamlessly! Learn the claude code advanced techniques today.
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] So hey guys, after watching this video today you will be able to use Claude Code like a pro.
+[00:05] You'll learn... Today I'm going to give you all my tips and tricks that I've learned.
+[00:09] I've learned from my experiences so far. So guys, I'm an indie hacker. You can call me an
+[00:13] You could also call me a solopreneur. I build these applications on my own, and that too with AI.
+[00:17] I earn through those applications. And guys, it's been five
+[00:21] years since I've been doing all this. Today, I'm going to share my entire experience with you.
+[00:25] I'm going to explain the workflow in this video. Today I'll show you how to use Claude Code,
+[00:29] how to set it up, how to easily open it via shortcut. Below that, there's a status line.
+[00:34] We also need to add a line that shows us the usage stats of Claude Code.
+[00:38] I'll tell you about MCP. And yes guys, life has become much easier after MCP came into existence.
+[00:43] This is for those used to coding with AI. Then I'll tell you about Claude
+[00:47] about skills. And guys, it's been a while since skills have been around.
+[00:51] It's become very easy. Then I'll tell you a lot of tricks so you
+[00:55] will be able to save the tokens of your Claude Code credits and
+[01:00] your limits won't be hit quickly. Then I'll tell you
+[01:04] how we can add new features to a project after it's created.
+[01:08] You can also review it through AI. And guys, at the end of this video, I'll share
+[01:12] a free alternative to Claude Code that has all of these features.
+[01:18] They are available. So guys, whatever you learn here, you can use it in that alternative as well.
+[01:22] You'll find it. So, let's get started guys without further ado. So, install Claude Code.
+[01:26] To do this, you need to go to the Claude Code website. And yes guys, in this video,
+[01:30] whatever links you may have used or any codes, you will get everything through this video.
+[01:34] You can find it in the description. You can also copy and paste it from there. So guys, for Claude
+[01:38] once you're on the Claude Code website, you'll see a command next to it.
+[01:42] Press the copy button, then go to your terminal and you'll see this.
+[01:46] Paste the command and press Enter. This will load Claude Code onto your machine for you.
+[01:50] After Claude is installed, you will need to restart your terminal once.
+[01:54] You have to restart and then type 'claude' and press enter.
+[01:58] The Claude setup will appear. You can select your preferred mode here.
+[02:03] I'll select Dark Mode here. To use Claude, you
+[02:06] there are three ways to do this: you either have a Claude Pro subscription or
+[02:10] you can use the Claude API or a third-party platform.
+[02:14] Free third-party APIs are also starting to support Claude Code. So, you can use those too.
+[02:18] Today I'll just teach you how to use Claude Code. To learn about other free APIs,
+[02:22] I'll tell you how to use them in my next video. So, subscribe to this channel.
+[02:26] Subscribe so that you get the notification first when that video comes out.
+[02:30] For now, I'll sign in with my subscription. Your browser should be open.
+[02:33] If your browser won't open for some reason, you can press C.
+[02:37] This link will be copied. Then you can paste it into your browser.
+[02:41] You need to sign in with your Claude account. I'll explain this here.
+[02:44] I'll authorize it. You'll then receive a code. You'll need to paste it into the terminal.
+[02:49] Then press Enter. You can see that my login was successful.
+[02:52] Now we need to press Enter. Then there are some security notes here. You should
+[02:56] read them and press Enter. And guys, your Claude Code will open. I've used my
+[03:00] I've hidden everything, including emails, so there's a bit less detail here. Also, for yours,
+[03:04] all of these things won't be coming in. This is called the status line. We'll set this up now.
+[03:08] So this is Claude Code. To use this Claude Code, you need to add it to your project.
+[03:12] Go to the folder, type "claude" and press Enter.
+[03:16] You can use Claude for any project. If you need something done, you can
+[03:20] type here and Claude will do it for you. Then Claude has some modes.
+[03:24] You have to press Shift and Tab. To change the mode, I press again.
+[03:28] Yes. Here's where YOLO mode is turned on. What happens is that your changes are
+[03:32] automatically accepted. Then you have to press Shift plus Tab again. Then you can change your plan.
+[03:36] You're in plan mode. Now, what happens in plan mode? First, you give Claude the task.
+[03:41] He will create a complete plan based on it. He will ask you for a review of that plan. You may also want to add a little
+[03:45] change yourself. If you think it's right, you'll agree right away. So Claude,
+[03:50] then it will start coding. But if you press Shift plus Tab again, then
+[03:54] nothing appears here. This means it will ask you for permission for each step.
+[03:58] This will keep your files safe. If you type a slash in this box,
+[04:02] if you type /model here and press Enter, you'll have access to a number of commands.
+[04:06] If you press it, then you can select the model from which you want to get the coding done.
+[04:10] The smallest and most affordable model is Haiku. It's very fast and quick.
+[04:15] It's perfect for small tasks. Then, my mid-model, which I use to code, is
+[04:20] Sonnet. It's perfect for your coding. No issues. And it's a bit medium.
+[04:24] This is a standard model. So it doesn't use many tokens. Next comes Opus.
+[04:28] What's in Opus? It's the top-tier model. It's very expensive.
+[04:32] So, your limits will be exceeded very quickly. So, here I am,
+[04:35] I keep the default. By default, it uses Sonnet 3.5. And it works perfectly
+[04:39] for me. So, we'll press Enter as the default. Also, you can click here,
+[04:43] but you can choose effort. You just type in /effort here. And you can choose.
+[04:48] You can estimate how much effort the AI model will put into completing your task.
+[04:52] I usually keep it on medium or high. So, I'll set it to medium for now.
+[04:56] So we use fewer tokens. But if you think your task
+[04:59] requires more thought, you can set it to high. Now, let me tell you about CLAUDE.md.
+[05:04] CLAUDE.md is a file that we can put in the root of our project
+[05:08] directory. In this, we write an overview of our entire project.
+[05:13] We'll write the structure, and we'll briefly describe our project.
+[05:17] What happens is if we clear the session... And yes,
+[05:20] guys, if you want to start a new session, you can use /clear.
+[05:24] You don't have to type it in. If you type 'cl' directly and press Enter,
+[05:28] it will clear. Basically, a new session will open for you. So, now the new session is open.
+[05:32] Now Claude doesn't know anything about our project. So it will look again.
+[05:36] He will read our project, and it consumes a lot of time and tokens.
+[05:40] The CLAUDE.md file is designed in such a way that before doing anything,
+[05:45] Claude reads this file. If we describe our project in it,
+[05:49] then whenever we clear it and start a new session, he'll have the context.
+[05:54] So, how do I create this CLAUDE.md file?
+[05:59] I always get it done by Claude. So, first, I get a project done by Claude.
+[06:02] And I tell him in the same chat to create a CLAUDE.md file for it. What does that do?
+[06:07] He creates a very nice CLAUDE.md file and gives it to me. And basically,
+[06:11] I think it's best to create a CLAUDE.md file only after the project structure is in place.
+[06:14] If you don't have a project, why create a CLAUDE.md file?
+[06:18] That's how I work. And it works best for me. Basically,
+[06:22] after the structure, if we implement any feature in it, then Claude will have
+[06:25] the context of the entire project. So, guys, let's look at the status line.
+[06:28] How do you get it? So guys, you don't have to do anything. You just have to type /status here and
+[06:32] just press enter on the status line and Claude will create a status line for you.
+[06:36] I'm not creating it here because mine is already built in. This replaces it.
+[06:39] I've put a lot of work into it and tailored it to my liking so that here
+[06:44] the folder name appears, the model name appears, and the Claude limits appear here.
+[06:48] So how do Claude's limits work? So, Claude has a 5-hour limit.
+[06:52] If you started coding at 12:00, you'd have a window.
+[06:56] The session starts at 12:00 PM. Then your session will continue till 5 o'clock. Now, during this window,
+[07:01] the limit for this 5-hour window is shown here.
+[07:05] If you reach this limit, you won't be able to get any work done through Claude until it resets.
+[07:10] There's also a weekly limit, which you can see here. I set it here.
+[07:13] And you can see here when your session will end. You can also see your
+[07:18] limits by going to Settings and then Usage.
+[07:22] You can see the weekly limits and current session limits here. I've used 73% here.
+[07:26] At the end of 34 minutes, that is, at 7:40, this limit for the current session
+[07:31] will reset. Meaning, a new session will begin for me. So the Claude
+[07:34] limits work like this. So guys, whatever your status is, you can write a status line.
+[07:38] This is a basic line. You might want something custom here. To get my status
+[07:42] line, you need to open a new window. Then you need to type 'cd', then
+[07:46] tilde sign (~), then forward slash, then .claude. Then press Enter.
+[07:50] You need to type 'code .' What does this do? This is your Claude config folder.
+[07:54] It will open in VS Code. And guys, you will find a file here called 'status'.
+[07:59] I will give you the status line commands in the description of this video.
+[08:03] We have a website called compilefuture.com, and I'll put it all there. You'll find it there.
+[08:07] Copy it from there and paste it here. Paste it and save it.
+[08:11] And you have to make sure that this code of yours has arrived in the settings for the status
+[08:16] line. Well, Claude must have put it in, but if he doesn't, you
+[08:19] can paste this directly. I'll also provide the settings menu on my website.
+[08:23] Then you have to close VS Code. To end, you have to press Control+C twice.
+[08:27] Press "Enter" and you'll need to open your Claude Code again.
+[08:31] You have to type 'claude' because you haven't set up a shortcut yet. Now let's get to the shortcut.
+[08:35] Here's how I access Claude Code by typing 'ccd'.
+[08:39] But before that, a status line will appear here. So guys, we've set the status
+[08:43] line. Now let's move on to shortcuts. You can also skip this shortcut if you want.
+[08:47] It isn't necessary. We'll need to create an alias in our bash file
+[08:52] or in a zsh file. So guys, to create this shortcut, you have to go here
+[08:55] to the terminal and type 'code ~/.zshrc' or '.bashrc'.
+[09:00] If you're using WSL on Windows, you'll type '.bashrc'.
+[09:04] Even if you're using Git Bash, you'll still type '.bashrc'. I'm using Mac here,
+[09:09] so I'll type '.zshrc'.
+[09:13] Then you need to press Enter. This file should appear. At the very end,
+[09:17] you'll find a line in the description. You need to paste it in: alias ccd='claude'
+[09:20] You have to save it and close it. Then you
+[09:24] need to close the terminal once and turn it back on. Then if you type 'ccd',
+[09:29] your Claude Code will open. So guys, we're done setting up our Claude Code.
+[09:32] Now let's move on to our MCP. So guys, what is an MCP?
+[09:37] Before, whatever Claude Code did, it did based on its current knowledge.
+[09:42] It did not care about the outside world, what apps were running outside or what
+[09:46] was happening. So what does MCP do? It connects external apps to the Claude environment.
+[09:50] External apps like Notion, documentation, or Google Drive.
+[09:55] Now Claude can connect to all these apps and work on them for you.
+[09:59] For example, if you use Notion, which is a note-taking app, if you use the MCP with Claude Code,
+[10:05] then if you want to make notes of anything from Claude Code, or create any HTML
+[10:10] file or any instruction file, you can tell him to go and
+[10:14] save it to Notion, and he will go to Notion and use your account to work for you.
+[10:19] He will also create a new note. You don't need to do anything. Before,
+[10:22] we used to have to manually paste it. Now we don't need to do that. Claude Code
+[10:26] can do it for us itself. The biggest use case for MCP is documentation.
+[10:30] For example, we are currently using Tailwind 3, and the data on the internet
+[10:34] for Tailwind is mostly for version 3. So Claude knows Tailwind 3 quite well.
+[10:38] But when we use Tailwind on our projects, sometimes there's a mismatch.
+[10:42] If I install Tailwind version 4, Claude might still use version 3 code.
+[10:46] Because his training is based on older data, he enters that code in Tailwind 3, and then
+[10:50] our app simply stops working. Every new version comes with changes.
+[10:53] So we can connect to that documentation through the MCP.
+[10:57] For example, I use Astro for my apps. And Astro
+[11:02] has just launched version 6. And if I look at its documentation,
+[11:05] it's changed quite a bit. Claude might not know about Astro version 6.
+[11:10] So what should I do? I'll go to Google and type 'Astro MCP' and I'll find it.
+[11:14] I'll find the Astro MCP server here. I'll scroll down a bit.
+[11:19] I'll get the command for Claude Code CLI. You can do it on all the other platforms too.
+[11:23] It's available on CLI apps and other AI apps. You don't have to pay anything.
+[11:27] You have to copy and paste this command given here into your
+[11:31] terminal. Now exit Claude Code. Then to install it, you just need to
+[11:35] copy and paste the command. What will this do? AstroDocs MCP
+[11:39] will be added to our Claude Code. Now Claude can code in Astro 6.1.
+[11:45] And now he's a pro at Astro 6. So, if I work on Astro 6 now,
+[11:50] Claude Code will use this MCP, extract documentation from it, and learn from it.
+[11:55] Our task will then execute correctly, allowing us to create perfect apps.
+[11:59] Let's look at how to use MCP. So you'll understand how important it is.
+[12:03] MCPs are available for everything. Just search on Google.
+[12:07] Whichever MCP you want, its name followed by "MCP". You will need its official name.
+[12:13] You can find MCPs on websites, and their commands are also available.
+[12:17] If you don't find it, you can tell Claude yourself, "I want this MCP, add it."
+[12:21] Just say that, and it will add it automatically. So now let's go and use this MCP.
+[12:25] For example, I am creating a directory called fontextractor.com.
+[12:28] I'll go into this directory using 'cd'. I'm using this as an example.
+[12:32] Now let's open our Claude Code. Now we can see with '/mcp'
+[12:36] how many MCP servers we have. You'll go down and you'll see.
+[12:40] You can see we don't have AstroDocs MCP here, because we've created a Playground folder
+[12:44] and installed it there. If I go back to Playground and see,
+[12:48] I'm in MCP and you can see the AstroDocs MCP is connected.
+[12:53] Basically, this MCP is installed in this Playground directory.
+[12:57] If we want to install it globally, then in the command we have to write '--scope global'.
+[13:02] Then your MCP will be added for the user.
+[13:06] Now if we go to our fontextractor.com, we'll do 'ccd'.
+[13:11] And now we check the MCP, and you can see our Astro's MCP
+[13:16] is connected. You can click on it to disable it or reconnect it.
+[13:21] Yes. You have to press Escape twice. Now how do you use this?
+[13:25] First, let me quickly initialize Astro. Just like you would initialize React,
+[13:29] we can initialize Astro. We just have to write
+[13:33] 'npm create astro@latest fontextractor.com'
+[13:39] You can always use boilerplate code like what we do with 'npm create'.
+[13:42] Don't get it done through Claude Code. You'll waste your tokens.
+[13:46] You can do it yourself. Just type one command and everything will be perfect.
+[13:51] I'll go here. I'll leave everything as default. And this will also work for me.
+[13:54] It's initializing. You need to install Git. Why is that? Because if Claude
+[13:58] makes edits, we can't undo them easily without it. That's why we need to use Git.
+[14:02] So we can undo edits in Claude Code. There's also a rewind function in Claude,
+[14:06] but it consumes tokens. So it's better not to use it.
+[14:11] You should use the industry standard Git. I'll show you using it live.
+[14:15] I'll show you this too. So, there's nothing left to do. Just 'brew install git'.
+[14:18] If you are on Windows, then directly search 'install git' on Google and you will install it.
+[14:21] Our project for Astro 6 has already been initialized.
+[14:25] Now let's give him a prompt. So guys, I've given him a prompt.
+[14:30] And I have written here: "Create a Font Extractor website landing page using
+[14:34] Astro, also use the AstroDocs MCP server." All you have to do is mention it.
+[14:39] Even if you don't mention it, Claude Code is intelligent enough to automatically use that MCP server.
+[14:43] I also tell it to use Tailwind CSS for
+[14:47] styling. And I'll press Enter. Now let's see what we've created.
+[14:51] It will ask us for permission to use the MCP. You have to click "Yes" here.
+[14:56] Click on "Don't ask again," or you can just say "Yes." I'll start here.
+[14:59] So guys, he got all the Astro information from MCP.
+[15:04] Anyway, it's asking if I have permission to create this file.
+[15:08] I've hit yes. You need to tap Shift+Tab to turn on YOLO mode.
+[15:13] He will do the editing himself. Now it wants to run this bash command. It's asking if you want to
+[15:17] give permission for this or not. I'll say yes. For any bash command,
+[15:21] you need to first look at it and then press Enter. So guys, now it asks us
+[15:25] if I want to install npm. I'll select yes. And
+[15:29] guys, he's created the entire website. Now he's asking, "Can I run this website?"
+[15:32] So I said yes. And guys, that made our website live.
+[15:36] And guys, this gives a complete overview of what I've done. Now
+[15:39] let's see what kind of website it has created for us. We go to our browser.
+[15:42] Let's paste the link in a new tab and see how it turned out.
+[15:46] Guys, you can see it's working perfectly. Why? Because we
+[15:50] used AstroDocs MCP. I didn't encounter a single error. You can see for yourself.
+[15:54] It's all implemented. Now let's see if it works.
+[15:58] I don't expect it to yet, but let's see. Yeah, it's not working fully. Currently it's just a landing page.
+[16:02] So guys, he's made a pretty good website. Now you
+[16:05] must be familiar with using MCP. Let me open this project in VS Code.
+[16:09] To open it in VS Code, type 'code .' into a new terminal.
+[16:13] After going to that folder, I will press enter, and our project
+[16:17] will open in VS Code. Now let's create our project structure.
+[16:21] It's done. Now we'll create its CLAUDE.md file. I'll tell him in this chat,
+[16:25] "Create a CLAUDE.md file." And now
+[16:30] this will create the MD file for us. And guys, now we can go into VS Code and see this file.
+[16:34] You can see the CLAUDE.md file. This defines our entire project. Now
+[16:38] if we make any changes by clearing the session, Claude will first read CLAUDE.md
+[16:42] and have all the context. And our token usage will be smaller.
+[16:45] So guys, you've now become a pro at MCP.
+[16:49] Let me tell you what skills are. Before understanding skills, let's first understand AI prompting.
+[16:53] If we provide a prompt, it's very important that the prompt for the AI is very specific.
+[16:58] If we give it a very vague prompt, it wanders here and there and he
+[17:02] can't decide what to do or how to act, so he ends up doing anything.
+[17:06] What are skills? Specific instructions for performing a task or
+[17:11] workflow. If you know you have to do a task over and over again,
+[17:15] we'll turn it into a skill. If you know you have to do something repeatedly,
+[17:19] and you know that you have to do that work by following these steps, then you
+[17:23] will develop a skill so that Claude always delivers the same level of work to you. For example,
+[17:28] AI can create anything. Sometimes the colors are one way,
+[17:33] sometimes another. Sometimes it uses this design, sometimes that design.
+[17:36] We've used a very generic design right now. But if we wanted to make it premium,
+[17:41] if we want it to follow the design language of high-end websites,
+[17:45] and if my AI follows that, then for this we can give it a design skill.
+[17:50] So it knows, "I need to design something like this." And this is the work
+[17:55] flow. I want to create a design that's just like this, with a set of rules.
+[17:59] One way is to tell it that this is the best path. By using this path, it can
+[18:04] handle designing or any other task that requires your skills. You can check this website:
+[18:08] sksh.sh. Now I'll create the same website, but using my skills. So you understand
+[18:13] how important skills are. To install skills,
+[18:17] you should visit sksh.sh. It's a treasure trove of skills. This website offers all the information you need.
+[18:22] You'll find the skills, and you'll see how many people have downloaded them.
+[18:26] You'll find the top skills here. Here's the front page.
+[18:30] I use this skill for my frontend design. If you
+[18:33] want any skill, you can search for it from here and click on it.
+[18:38] You'll get a command like 'npx sksh'. Copy it.
+[18:43] Then you have to go to your terminal and apply that skill to the project you are interested in.
+[18:46] You have to 'cd' in there. There are two
+[18:51] ways to add skills: either you add the skill to the folder, or you
+[18:54] add it globally. If the skill is very generic, you can install it globally.
+[18:59] But if it's specific to that project, you can use that folder.
+[19:02] Install it inside. What do you need to do? Press Enter.
+[19:06] Then it will ask you where you want to use the skills. If you have any of these
+[19:10] platforms, you can activate it by pressing the space bar.
+[19:14] I want to use it in Claude Code, so I activate Claude Code
+[19:18] by pressing space. What will this do? This skill will be added to the '.claude/skills' folder.
+[19:23] It will either be added to this project or globally at the user level.
+[19:27] So let me select Claude Code here and press Enter. Now,
+[19:30] it'll ask me where to add this skill, whether within this project or globally.
+[19:35] I'll leave it inside this project for now and press Enter.
+[19:38] Make sure you choose to 'symlink' because each AI has its own folder.
+[19:42] So this command creates a symlink with all the others.
+[19:47] What is a symlink? It creates a shortcut there. And in the '.agents' folder, it
+[19:50] adds the skill. So your storage is only being used in the '.agents' folder.
+[19:53] All the rest just have a link so Claude Code can read it.
+[19:57] Choosing "copy" would create multiple copies of that skill.
+[20:01] I will click on symlink and press enter to proceed with the installation.
+[20:05] Our skill is installed. You can check it in VS Code.
+[20:08] You can see that our frontend skills have already arrived in '.agents'.
+[20:12] You have a symlink to this skill in '.claude/skills'.
+[20:17] This saves us storage space. Now you can go back to Claude Code.
+[20:21] I'm going to close this terminal. I'm going to re-open this website project.
+[20:24] I'll create it through Claude Code. I'll create another folder here called
+[20:28] fontextractor2. I don't need to create this folder manually because the Astro command
+[20:32] will automatically create it for me. So I'll write 'fontextractor2' here.
+[20:36] So what will this do? 'fontextractor2' will install Astro for me.
+[20:39] The new project will initialize. I do the same here as I did there.
+[20:43] So guys, in this folder, I'm going to open Claude Code. So I'm going to 'cd' into it.
+[20:47] Let me enter 'fontextractor2' and now I'll open Claude Code in there.
+[20:51] I'll give it the same prompt, but now I'll tell it to use frontend design skills.
+[20:56] Let's see what kind of website he creates. Now he has design skills and
+[21:00] it also has an MCP server. It has fetched documentation, I'll give it a yes.
+[21:05] Again, I'll give it a thumbs up. And guys, because of AstroDocs,
+[21:09] he used the MCP. So he already knew how to use Tailwind
+[21:13] in Astro. So guys, this is the power of MCP. Now we made a mistake here:
+[21:17] the design skills, the frontend design skills, we had not installed in this new folder.
+[21:21] I had them installed in the old one. I'll exit Claude Code and fix this.
+[21:25] I've stopped the execution and I'm adding design skills to it.
+[21:29] I will press enter, go to the project level, link the symlink and click on yes.
+[21:34] It has added our design skill. Now I'll tell it to continue.
+[21:39] "I've added frontend design skills. Make sure to use them for designing the landing page."
+[21:49] Guys, if you find something wrong, you can also press escape and tell it to continue.
+[21:53] Yes. So this returns to continuing this task. So guys, now I can press Enter.
+[21:57] He hasn't even started CSS yet. I've already stopped him.
+[22:01] I just installed Tailwind so far. So he's asking now,
+[22:05] wondering whether he should use frontend design skills or not. So I say yes.
+[22:09] Guys, I say yes again. And guys, now the skill is loaded for him.
+[22:12] I'm holding down Shift and turning on YOLO mode so
+[22:16] he doesn't keep asking me to edit. It's loaded with all the skills it has.
+[22:20] Now, using this skill, it will design the frontend. Now let's look at the end.
+[22:24] Let's compare how it's working. So guys, that's what made our landing page,
+[22:28] using our new skills. Now let's go and see how it turned out.
+[22:33] I paste this into my browser, and you can see what a website it has created.
+[22:37] It's such a great website. He's made such a sleek looking website.
+[22:41] This website has a lot of professionalism. You can see that it doesn't even look like I created it.
+[22:45] I created this website? Wow. So guys, you can use different design skills.
+[22:48] Just go to sksh.sh and you have a lot of skills here. You can use any
+[22:53] skills from here. For example, backend skills or Java Spring Boot skills.
+[22:57] If you use Next.js, there's a skill for Next.js as well. You can use that.
+[23:02] There are many skills available here. So guys, now you can become a pro at skills too.
+[23:06] Now I'll tell you about saving tokens, whether you're using Claude Code or another tool.
+[23:11] If you are using any AI tool, you're consuming tokens. So if you need higher limits,
+[23:15] these token tricks will work with any AI agent because tokens are the currency.
+[23:19] So I'm going to share some tricks that will help your
+[23:24] limits last longer and you will be able to get more coding done with your AI agent.
+[23:27] First you need to understand how Claude Code works.
+[23:32] We first give it a prompt, and it does the task for us.
+[23:36] The first prompt goes in as text. And
+[23:40] some words are equal to some tokens. So let's say we sent that many tokens.
+[23:44] After this prompt, Claude will have done a lot of things. That will be saved in the output.
+[23:48] This is our input, this is our output. Then if we send a second prompt,
+[23:52] not only the second prompt goes back, but the first prompt and first output
+[23:56] also go into the second input. So you can see how many tokens are being used here.
+[24:00] So if you send many messages, it exponentially uses tokens.
+[24:04] So you should generally have two to four tasks done and then use /clear.
+[24:10] If you want the context to continue and you don't want to clear it, you can click here.
+[24:15] There's a /compact command. What this does is it summarizes your conversation.
+[24:19] But you don't always have to use it. Why? Because it still takes tokens.
+[24:22] There's a better way, which I've written here. You can find it in the description.
+[24:26] Consider this: you've had a lot of conversation. You can ask Claude:
+[24:31] "Summarize our entire conversation so I can start a new session with this context."
+[24:36] What will it do? It will summarize your entire conversation and give it to you.
+[24:40] Then you clear the session and paste that summary.
+[24:43] Then write down whatever next task you need to give.
+[24:48] What will this do? You'll save a lot of tokens.
+[24:52] And what you should try is to do everything in a new session with /clear
+[24:56] using this summary method. Just by following this, you can save a lot of tokens.
+[25:00] And the second tip is that you should never give too general tasks.
+[25:04] Don't just give a command to "create this website". You have to give him a specific task.
+[25:08] If you just say "create a database, create everything," it will use a lot of tokens.
+[25:12] It's better to divide the task into parts.
+[25:16] Your tokens will be saved. So guys, now I'll tell you how to implement a new feature.
+[25:19] We'll have to implement it on our website. We've already created a website.
+[25:23] I'm going to have the AI add something new. Before I do that, as I told you at the beginning,
+[25:26] I'll share a Claude Code alternative that is completely free.
+[25:30] I'll tell you exactly how to do it. So you'll need to stay tuned to my channel.
+[25:34] The first video you see will be about this unlimited free Claude Code alternative.
+[25:38] You should go and check out this alternative. I've also shown you how to use Claude Code
+[25:41] alternatives, which I sometimes find work better than Claude Code.
+[25:45] And its limits are very high. So I use Claude Code and this
+[25:49] alternative together. Now I will tell you about its features and review.
+[25:52] How do I club these two together? When I run out of Claude Code credits,
+[25:56] I start using its alternative. You can see my limit has just been reset.
+[26:00] It was 7:45. I just created the landing page and 35% is already used.
+[26:04] So I use a lot of tools that are available for free.
+[26:08] These tools are constantly updated, so I post updates on my channel.
+[26:12] So I open that alternative.
+[26:16] I have explained the complete A to Z installation: how to use, how to install.
+[26:19] You can see it. I'll provide the link in the info card on the right side.
+[26:23] And I'll also post it in the description of this video.
+[26:29] So guys, here's my alternative. Now I'm going to add a new feature.
+[26:31] I'll go to the signup page. You can see here that the signup page isn't working right now.
+[26:35] So I'm going to call Claude Code. But before that, in VS Code,
+[26:39] there's a Source Control option on the left. Click on it.
+[26:43] Now we have to create a .gitignore file because it's showing too many files.
+[26:47] So I'm going to ask Claude to create a .gitignore file.
+[26:51] Actually, not to Claude, but to our alternative. So guys, this is the name of the alternative:
+[26:54] Gemini CLI. And I use it a lot. It doesn't have such tight limits.
+[27:01] I've explained everything about how to increase the limit and what to do in the video.
+[27:04] So guys, the .gitignore file has been created. I'll go back to Source Control.
+[27:08] And here you can see all the changes that have been made.
+[27:11] This was done by Claude. And here I'll use Git. So what can you do with Git?
+[27:15] You can keep a history of all your changes.
+[27:19] For example, it implemented a landing page. You need to click on stage here,
+[27:23] type "Landing Page" and click "Commit".
+[27:27] What will happen? Your code will be committed. You can see the graph here.
+[27:30] I downloaded the Git Graph extension from here. You can install Git Graph.
+[27:34] So there's a commit for the landing page.
+[27:38] Now why am I doing this? Because if Claude changes something and
+[27:41] I don't like it, I can revert it from here using version control.
+[27:45] So now I'm going to say, "Add a signup page to this project."
+[27:48] I'm asking Claude to implement a signup page. And Gemini CLI
+[27:52] already has skills loaded. It also supports MCP.
+[27:58] So you can also type '/mcp' here in Gemini CLI. From here you can manage
+[28:03] your MCP servers. We've installed Astro's MCP server.
+[28:07] It also needs to be configured there. So what did we have to do? We simply go to Google,
+[28:12] search 'Astro MCP', and for Gemini CLI it's the same.
+[28:17] I'll just tell Gemini to add his own MCP. I'll send this directly to him.
+[28:20] He will automatically install this MCP server. And
+[28:25] Gemini has installed its MCP server. Meanwhile, our signup page
+[28:29] was also created by Claude. To clear Gemini, we can use '/clear'.
+[28:33] This will open a new session. Imagine if this were code in the backend. We need to
+[28:37] test whether it's working properly. But before testing, I'll get it reviewed.
+[28:42] So what do I do? I get it reviewed by Gemini CLI. I'll say:
+[28:46] "Use git diff to review the new feature added, find bugs/issues, and give
+[28:50] suggestions." I tell Gemini this. What does it do? It will
+[28:53] review Claude's code and make suggestions. Meanwhile, let's use what Claude has created.
+[28:56] Let's see how Claude made it. You can see it's already a quite
+[29:00] nice signup page. Not everything is perfect every time, that's why I'm asking for a review.
+[29:08] And you can see that Gemini has found some mistakes.
+[29:13] If you don't want to use Gemini, you can do the same thing by opening Claude Code here.
+[29:17] Using skills is also simple in Gemini CLI, just like Claude Code.
+[29:21] We can use them by calling "use the skills". Gemini can also use skills themselves.
+[29:25] And guys, he has already started reviewing and editing it. We can say "do not
+[29:29] perform the edits" to prevent automatic changes.
+[29:33] He's in YOLO mode here, so he's done all the editing.
+[29:37] He's only made two or three edits so far. So I'll just say, "Just find bugs and
+[29:40] issues. Do not perform edits." You can also use plan mode from the Shift+Tab menu.
+[29:44] He's given it all to us in writing, whatever problems or issues there are.
+[29:49] So you can see this. He's given us bugs and issues here,
+[29:54] and provided UX suggestions. You can simply copy them. I generally copy them
+[29:58] and give them directly to Claude Code and say, "Fix this."
+[30:02] I first read them and remove some things, but for now I'm doing this.
+[30:06] And Claude Code will fix it. So guys, this is how I implement
+[30:11] features and get them reviewed so that if one model makes a mistake, the other can catch it.
+[30:15] So guys, if you want to know more about Claude Code or the free alternative, click the video on the right.
+[30:20] That was all for today's video. See you next time.
+[30:24] Until then, keep compiling the future!

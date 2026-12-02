@@ -1,0 +1,229 @@
+VIDEO #20: Unlimited FREE Claude Design Alternative (Open Source & No GPU) 🤯
+URL: https://www.youtube.com/watch?v=9MiVWNaeMQc
+Published: 2026-05-02 | Duration: PT11M6S | Views: 18031 | Likes: 785 | Comments: 128
+Caption Tracks Available: English (en, manual)
+Transcript Track Used: English (en, manual)
+Tags (22): claude design, claude design tutorial, claude design website, claude design alternative, claude ai design, claude code design, claude code design system, claude code web design, claude design figma, claude design ui, claude design free, claude for design, open design, open source ai design, free claude design, ai website builder free, claude code tutorial, ai coding workflow, ui ux ai generator, cursor ai web design, anthropic claude ai, open source web dev
+------------------------------------------------------------------------
+DESCRIPTION:
+Want the power of Claude Design without the premium cost? In this video, I reveal the ultimate Claude design alternative that is 100% FREE, open-source, and runs locally with zero GPU required!
+
+If you've been searching for a practical Claude design tutorial that actually saves you money, you’re in the right place. Today, we are diving deep into Open Design—a revolutionary, local-first tool that rivals Anthropic's capabilities. Whether you want to generate a stunning Claude design website, draft mobile prototypes, or create presentation slides, this Claude AI design powerhouse handles it all seamlessly.
+
+In this video, I don't just talk about it; I show you exactly how to use this Claude code design system by building a complete, live project website from scratch!
+
+💡 NOTE: This tutorial focuses on using official Open Source software and legitimate API Free Tiers (like Google Gemini's free requests) to build your workflow.
+
+🔥 Why Open Design is the ultimate game-changer:
+• Local-First & No GPU Needed: Run it seamlessly on your machine.
+• Massive Capabilities: ⚡ 19 unique AI Skills and ✨ 71 brand-grade Design Systems.
+• All-in-One Generator: 🖼 Generate web, desktop, and mobile prototypes, plus slides, images, videos, and HyperFrames.
+• Pro-Level Output: 📦 Sandboxed previews with one-click exports to HTML, PDF, PPTX, and MP4.
+• Universal Compatibility: 🤖 Runs natively on Claude Code, Codex, Cursor, Gemini, OpenCode, Qwen, Copilot, Hermes, and Kimi CLI!
+
+If you want to master Claude code web design without paying monthly subscription fees, this open-source tool is exactly what you need in your workflow.
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://youtube.com/@CompileFuture
+📸 Instagram: https://www.instagram.com/compilefuture
+🧵 Threads: https://www.threads.com/@compilefuture
+𝕏 X (Twitter): https://x.com/futurecompile
+✈️ Telegram: https://telegram.dog/CompileFuture
+
+⏳ Video Chapters (Timestamps):
+00:00 - Intro & Claude Design Overview
+00:26 - Open Design: The Free Alternative
+00:47 - Multi-Model Support (Gemini, Llama, etc.)
+01:17 - Why Open Design is Better for Devs
+02:05 - How to Use Everything for FREE
+02:46 - Installation Guide (Mac & Windows)
+03:22 - Setting up Gemini CLI for Free Requests
+04:30 - Live Project: Building a Website
+05:07 - Creating a Prototype (Font Extractor)
+08:14 - Customizing the UI & Design Files
+08:43 - Designing from a Screenshot (Reference)
+10:15 - Vercel Deployment & Exporting (HTML, PDF, PPTX)
+10:50 - Outro & Bonus Resources
+
+🔗 Links & Resources Mentioned:
+Download Open Design (GitHub): https://github.com/nexu-io/open-design
+Google Gemini CLI: https://geminicli.com
+🚀 Use Claude Code FREE UNLIMITED (No GPU, No Limits!): https://youtu.be/VwW-VcWdPSA
+🚀 Claude Code Tutorial: Full AI Coding Workflow for Beginners (2026) : https://youtu.be/vGx5Y_gSEO0
+🚀  Unlimited FREE Claude Code Alternative (Open Source & No GPU) 🤯 : https://youtu.be/B7wYBmpVsEg
+
+💬 Question of the Day: What are you going to build first using this open-source design tool? Let me know in the comments below!
+
+👇 About this video:
+This video is a comprehensive Claude design tutorial focused on finding the best open-source, free Claude design alternative. If you are interested in Claude code design and want to learn how to leverage a local-first Claude code design system to build web, mobile, and desktop apps, this guide covers everything. We explore how to do Claude code web design efficiently, generating UI/UX prototypes and full projects using the Open Design CLI. Perfect for developers and designers exploring the future of Claude design and Claude AI design tools!
+
+#ClaudeDesign #OpenDesign #AIDesign #WebDevelopment #OpenSource #ClaudeAI #WebDesign #UIUX
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] So hey guys, Claude has launched its new design tool called Claude Design.
+[00:05] You can get all kinds of designs done with AI. You can see examples here.
+[00:09] I'll explain how Claude Design works. It's essentially an automated version of Figma.
+[00:14] You can create websites, apps, slides, images, videos, and anything else with it.
+[00:21] It's a paid tool and comes with Claude's Pro plan. But recently, an open-source tool was launched.
+[00:26] It's called Open Design and it's launched and it runs on your local machine.
+[00:32] An open-source alternative to Claude Design. It includes 19 skills and 71 design systems.
+[00:37] Many of the major brands are already listed here.
+[00:42] And the main thing is that in Claude Design, you can only use Claude models.
+[00:47] But in Open Design you can use Claude Code, Codex, Cursor, Gemini, OpenCode...
+[00:53] And you can use a variety of LLMs like Hermes. You can use whatever you have.
+[00:57] You don't necessarily have to use Claude. I'll open it and show you.
+[01:01] Yes, it's exactly like Claude Design. You can see the designs here.
+[01:05] You can go to the examples and see how well it has designed them.
+[01:09] Look at everything it's created—it looks so professional. These designs...
+[01:13] They're absolutely next-level. So, why does this tool exist? Well, you already know.
+[01:17] If you get the frontend designed by Claude Code or any other coding agent...
+[01:22] It wouldn't have been able to design as well because we give it very generic prompts.
+[01:26] But this is where the Open Design + Claude Code approach comes in.
+[01:31] It asks you questions and already has a lot of skills installed.
+[01:35] And it uses the same design systems as many large sites.
+[01:39] For example, Airbnb. It also incorporates Apple's design language. You can also choose any...
+[01:44] You can select a design language from this list. Many large businesses...
+[01:48] Design systems like Cursor, Expo, Ferrari, Figma, etc. can be found here.
+[01:53] So, it asks us a lot of questions about how we want the design to be.
+[01:57] It will create a very neat and clean design for us based on our requirements.
+[02:02] So today, I'm going to tell you how you can use it for free.
+[02:05] Guys, I've published three videos on my channel. In one, I showed you how to use Claude.
+[02:09] I've described an alternative to Claude Code. In one video, I used the Anyscale API.
+[02:13] I've run Claude Code, and I've shared my entire experience in a video.
+[02:17] How to use Claude Code and how to get it to do your coding.
+[02:21] The Claude Code Alternative video and this Free Unlimited video—both...
+[02:25] Follow these. This will give you free Claude Code and Gemini access. Because we...
+[02:29] Today, we'll use both of these within Open Design to create designs for free.
+[02:34] After this video, you can watch these two videos. The links are in the description.
+[02:37] I'll put them in the video description and on the i-card above. But basically...
+[02:41] I'll also explain the installation in this video. So, to use Open Design...
+[02:46] You need to download the installer. You need to follow this link. And yes guys, all...
+[02:50] All the links or codes that I have used in the video, you will find them...
+[02:54] In the description below. So guys, after coming to this link, scroll down...
+[02:58] Click on the Releases tab. Then scroll down a bit and you will see it here.
+[03:02] Installers are available. If you're using a Mac, you can download the DMG installer.
+[03:06] Mac DMG. If you're using Windows, you'll use the Windows .exe. So...
+[03:11] I downloaded the DMG here. Then you just need to install it. If you...
+[03:14] If you're on Windows, you can install the Windows setup. Then you'll see Open Design.
+[03:18] You will get a screen asking you to open it.
+[03:22] What do you want to use? You can use the local CLI here, or you can...
+[03:26] Use Anthropic's API. But we'll use the Gemini CLI because Gemini...
+[03:30] 1,000 requests are completely free in the CLI. And in my alternative video...
+[03:34] I told you how you can get Google's Gemini Pro in just one offer.
+[03:39] You'll get it for free, so you'll have 1,500 requests per day. So guys, you...
+[03:43] Select Gemini here. If the option doesn't appear, you'll need to select Gemini.
+[03:46] Go to the official CLI website and you'll find a command here. Copy and execute it.
+[03:51] Paste this into your terminal and press enter. And guys, if you...
+[03:55] If you have Windows, copy this command. If you have a Mac, copy it here.
+[03:59] Go to the "More Installs" option and you'll find Homebrew.
+[04:03] Windows users can install it using npm. And...
+[04:06] Yes guys, I'm going to be very brief. In the alternative video, I explained this...
+[04:09] In detail, taking 13 minutes to tell you how to use it...
+[04:13] And how to install it. After installing it, you'll...
+[04:16] Find the Gemini option here. Click on it. If it still doesn't...
+[04:19] Appear, then just reinstall Gemini once if you already have it.
+[04:23] Log in using any Google account. That will save you time.
+[04:26] So guys, today I'm going to show you how to build a website live. Let's see...
+[04:30] What kind of website it creates for us. First, we need to understand the design system...
+[04:33] And you have to choose which design system you want to use.
+[04:37] You can keep the defaults, or choose one while creating the project.
+[04:41] But it's much better if you set the default here.
+[04:45] I like the "Bold" design. I really like the design on their website.
+[04:49] I'm going to create one like that. So I'll select this and...
+[04:52] Make it the default. Then you need to go to Designs. And you...
+[04:56] Have options like Prototype, Slide Deck, From Template, Image, Video.
+[05:00] You can create anything—even audio, images, or...
+[05:03] Videos. But here I'm going to show you how to build a website today.
+[05:07] I'll click on Prototype. Then I'll name it fontextractor.com.
+[05:12] So guys, I've taken an example here and chosen from these.
+[05:16] If you don't choose, it will use the default. But here...
+[05:19] Let me select it to show you. It's the default here, so I...
+[05:22] I'll choose Bold. Then you have to choose fidelity. If you keep it high...
+[05:26] You'll get much better designs. And guys, if you have a Claude Design...
+[05:31] Design file, you can zip it and use it. Generally, people...
+[05:36] Start with a base skeleton design done with paid tools...
+[05:40] Like Claude Design, because it makes them so well. Of course...
+[05:43] That's paid. The iterations are then made using Open Design...
+[05:48] Because it's provided at a very low cost or even free.
+[05:52] Same thing. You can import those as well. But we're doing it completely free.
+[05:55] If we want to create it, we'll click Create. Then it asks if we have...
+[05:59] Any reference for the type of project we're looking for. You can provide it.
+[06:03] Tell us about your website. If you have any design references, please provide them.
+[06:07] If you have an image, click on it and import it.
+[06:11] Those features are coming soon. Then I can click send here...
+[06:14] And it'll start creating our design. And yes guys, you...
+[06:18] Can see that Gemini is being used. Now, it has some more questions for us.
+[06:22] It'll ask, \"Are we making a single tool, a landing page, or all-in-one?\" I'll choose this one.
+[06:26] I'll give my idea because that's what I want to make. I want it to be responsive.
+[06:30] You can specify the target audience, but I'll skip that—it's optional.
+[06:33] But what should the tone be? Modern, minimal, tech utility...
+[06:37] I'll click on Modern. It's asking for brand context. If...
+[06:41] You already have brand specs or know your brand identity...
+[06:45] If you're making a tool, you should specify its colors and brand identity.
+[06:51] You can share all this. If you have a screenshot, you can use that too.
+[06:56] But I'll say, \"Pick a direction for me.\" It can choose for itself.
+[06:59] I'm not going to answer all the other questions. You can fill in the project details...
+[07:03] If you make one. I'll click send now.
+[07:07] It'll process the answers. As I told you, it asks questions...
+[07:11] To create the best website for you. A generic AI agent...
+[07:15] Might lose direction because it doesn't have a specific goal.
+[07:19] So guys, it's asking what kind of direction you want for your website.
+[07:23] Basically, it's asking if I should use a GitHub theme, or a Stripe theme.
+[07:28] Should it be minimal or versatile? Guys, I'm going to click on Vercel here.
+[07:32] I want a minimal website. If you need something more, you can specify it...
+[07:36] Right here. I'll click send. So guys, while this is...
+[07:39] Designing, let me tell you that I'm showing how to get AI for free on my channel.
+[07:43] I'll keep you posted on how to get coding done. A big thank you to all our subscribers.
+[07:47] I really appreciate it. There are free tools and tricks for AI...
+[07:51] But terms and conditions keep changing. Sometimes things are free, sometimes they're not.
+[07:55] Whenever an offer comes, I update everything on my channel.
+[07:58] Guys, you can subscribe for all these updates. And if...
+[08:02] You like our video, please leave a like and a comment.
+[08:06] Comments, any questions, anything—we get a lot of motivation from them...
+[08:11] To continue working. So guys, let's move on to our design. Let's see what it's done.
+[08:14] Has it made anything yet? So guys, it has prepared a design for us.
+[08:17] You can see it's created our website. Here are the design files.
+[08:21] You can view them all by clicking here. You can also select accent colors...
+[08:24] And change them. I told it to keep it very minimal, so it did.
+[08:28] And here we can paste the URL of any font and extract it.
+[08:32] We can also use images. If you have a screenshot of a design...
+[08:36] You can get an even better design made. For example, you...
+[08:40] Can go to Dribbble and search there. Like I searched for \"Tools website\"...
+[08:43] You'll find plenty of inspiration. I found this one and...
+[08:46] I like the design. So I'll click on it, then I'll save this image...
+[08:50] To my PC. Then I'll go back to Open Design and...
+[08:54] Create it again. This time I'll keep it free-form.
+[08:58] I'll click on Create and put my screenshot here.
+[09:01] I'll attach it and tell it about my website.
+[09:05] I've described my website and written...
+[09:08] \"Use the design language from the image I shared.\" Then I click send.
+[09:11] It's asking some questions. I'll answer them quickly.
+[09:15] I'm telling it to match the UI of the image I provided.
+[09:19] And I'll click send. Guys, let's see what kind of website this is.
+[09:23] So guys, it has created a design approach for how our website will look.
+[09:27] It's created a brand spec. Let's take a look. You can review it...
+[09:31] And it's asking if we agree with it.
+[09:34] So let me type \"yes\" here and press Enter. And now...
+[09:39] It'll start designing. Guys, it's using a similar design to our reference.
+[09:43] You can see we're able to add the website URL and image.
+[09:46] It also created a download UI. You can change the accent from here.
+[09:50] You can adjust the card radius or make other changes.
+[09:53] For example, I'll say \"remove the sign-in button.\"
+[09:58] I've asked it to remove the sign-in button and put normal items instead.
+[10:02] You can see my app here. Now it's changing the design.
+[10:06] You can make any changes or refresh here.
+[10:11] You can also view the website's code by clicking on \"Source\".
+[10:15] And the most important thing: if you click on share...
+[10:19] You can deploy it directly on Vercel. You'll get a link...
+[10:23] To share directly with your friends and clients.
+[10:27] You can see it removed the sign-in button as I requested.
+[10:31] And yes guys, you can also download it as a zip.
+[10:35] You can download a PDF, or export it to PowerPoint.
+[10:38] Or just download the HTML. To deploy to Vercel...
+[10:42] You just need a Vercel token, which you can get by clicking here.
+[10:46] So guys, if you want to get coding done for free, watch the video on the left.
+[10:50] And if you want to know how to use Claude Code...
+[10:53] Where you'll learn about skills, MCP, and all the tips and tricks...
+[10:58] Click on the video on the right. That's all for today.
+[11:01] See you in the next video. Until then, keep compiling the future!

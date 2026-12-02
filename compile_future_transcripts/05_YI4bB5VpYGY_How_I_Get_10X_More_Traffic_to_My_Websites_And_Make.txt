@@ -1,0 +1,609 @@
+VIDEO #5: How I Get 10X More Traffic to My Websites (And Make ₹4 Lakhs/Month)
+URL: https://www.youtube.com/watch?v=YI4bB5VpYGY
+Published: 2026-08-31 | Duration: PT42M44S | Views: 59247 | Likes: 1395 | Comments: 467
+Caption Tracks Available: English (en, manual), Hindi (auto-generated) (hi, auto)
+Transcript Track Used: English (en, manual)
+Tags (21): how to get website traffic, international seo, multi language website, i18n tutorial, micro niche website, make money online, seo tutorial for beginners, rank website on google, rank 1 on google, rank in brazil google, portuguese website seo, website localization, low competition keywords, website traffic secret, multi language seo, build multi language website, rank foreign keywords, passive income website, niche website case study, earn using ai, how to earn money online
+------------------------------------------------------------------------
+DESCRIPTION:
+Want to know how I get 10X more traffic to my niche websites and consistently earn ₹4 Lakhs/Month? The real secret isn’t competing in crowded English niches, it’s leveraging International SEO & Multi-Language Micro Niche Websites.
+
+In this step-by-step masterclass, I reveal my exact blueprint for ranking #1 on foreign-language keywords (like Portuguese/pt-BR in Brazil) with almost zero competition. I build and deploy a live project in front of you—from buying the domain, setting up i18n (internationalization), translating dynamic routes, to indexing and scaling international organic traffic fast!
+
+📌 What You’ll Learn in This Video:
+- The International SEO Loophole: Why targeting non-English keywords is 10x easier to rank and monetize.
+- Live Domain & Hosting Setup: Buying a high-potential domain and deploying the website live.
+- Mastering i18n: Step-by-step implementation of multi-language architecture on your website.
+- Single-Language Micro Niche Blueprint: Case study on dominating local search in Brazil (pt-BR) and capturing untapped high-volume keywords.
+- Hreflang & Indexing Secrets: How to properly configure localized meta tags and sitemaps so Google ranks your pages globally.
+- Monetization & Scaling: How to turn international organic impressions into ₹4L/Month in passive revenue.
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://tothe.app/CFyt
+📸 Instagram: https://tothe.app/CFig
+🧵 Threads: https://tothe.app/Threads
+𝕏 X (Twitter): https://tothe.app/CFx
+✈️ Telegram: https://tothe.app/CFtg
+💬 WhatsApp: https://tothe.app/CFwa
+
+Affiliate disclosure: Some links below are affiliate links. If you buy through them I earn a small commission at no extra cost to you, it helps me keep making free videos.
+
+ 🌐 DOMAIN I USE (Spaceship — cheapest .com in India):
+https://spaceship.sjv.io/c/7622160/1794549/21274
+
+🔗 WEBSITE BUILT LIVE IN THIS VIDEO:
+https://fontfinderai.com
+https://reguatamanhoreal.com
+https://realonlineruler.com
+
+📋 ALL TOOLS & RESOURCES MENTIONED:
+https://compilefuture.com/blog/making-50-lpa-from-my-own-ai-business/
+
+⏱️ Timestamps & Chapters:
+00:00 - Intro & Secret
+02:49 - Keyword Competition Loophole
+03:57 - VPN & Localized Research
+08:34 - Single vs Multi-Language Strategy
+13:24 - Finding the Domain
+20:03 - AntiGravity IDE Setup
+21:26 - AI Translation & Prompts
+24:28 - Buying Domain on Spaceship
+27:33 - Local Testing & Lang Tags
+28:34 - Cloudflare Pages Deployment
+30:17 - Connecting Custom Domain
+32:15 - WWW to Root Redirect
+34:31 - De-indexing pages.dev
+36:13 - Multi-Language i18n Strategy
+38:00 - Implementing Astro i18n
+41:24 - Testing Routes & hreflang
+41:52 - Multilingual Sitemap & Outro
+
+
+🔗 Previous Videos in This Series:
+- I Found 5 FREE Claude Code Alternatives (Unlimited & Full Workflow) 2026
+https://youtu.be/hKP9qbBmEqA
+- 0 Jobs to ₹50 LPA: The AI Business That Changed My Life
+https://youtu.be/MeplZvhGkQI
+- 0 Jobs to ₹4L/Month: The AI Business That Changed My Life
+https://youtu.be/tDeLeyPvZn0
+
+
+🏷️ Target SEO Keywords:
+#InternationalSEO #WebsiteTraffic #MicroNicheWebsite #i18n #BloggingTips #SEOTutorial #MakeMoneyOnline #PassiveIncome #WebDevelopment
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] So friends, what I am going to share with you today is going to blow your mind.
+[00:05] And yes, my mind was also blown when I discovered this. In the last video,
+[00:08] I told you how I earn ₹4 Lakhs a month, and that too with AI
+[00:13] by building websites. And in that video, I showed you how to build this website
+[00:18] called Real Online Ruler. And we ranked it in the second position in just 1.5 months.
+[00:25] I had it ranking on Google, and it gets a lot of traffic. If I go to Ahrefs
+[00:30] and show you its traffic through Traffic Checker, it shows around 7.5K monthly
+[00:35] traffic. And you can see we created this website in June. But what if...
+[00:40] What if I tell you that this simple website you see here, which
+[00:45] doesn't have that many features and doesn't rank anywhere on Google—
+[00:49] if you search for 'online ruler', you won't even find this website—
+[00:54] yet it gets way more traffic than ours? Are you stunned? The exact same thing happened to me when
+[01:00] I discovered this two years ago, and it literally changed my life.
+[01:05] My entire perspective on this field changed. But how is this happening? At first,
+[01:10] I didn't understand anything. But when I did some research, I realized this:
+[01:14] I found a secret gem, and it increased my earnings exponentially
+[01:19] ever since. And that's what I'm going to teach you today. I'll explain everything about
+[01:24] what this is, how you should use it, and how it works. So friends, you
+[01:29] must have guessed it from this keyword—which I don't even know how to pronounce properly—
+[01:34] which is 'régua online', and there is massive traffic on it.
+[01:39] It's true that this keyword has even more traffic than 'online ruler', but it's the exact same
+[01:44] tool. So this website ranks in Brazil, and Portuguese is spoken in Brazil.
+[01:50] Naturally, people there won't search for 'ruler online' because
+[01:54] they don't speak English. Even if they do, they search in their native language.
+[01:59] There are so many other countries like this, with so many languages across the world. People search on Google
+[02:04] in their native language. But here in our field, everyone is targeting the US
+[02:09] and focusing only on English. And there is so much competition there, man,
+[02:14] that it becomes very difficult to rank. But the day I realized
+[02:17] that we can rank like this, and that such websites exist
+[02:22] which are driving huge traffic without even targeting the US,
+[02:26] I realized I had found a hidden gem. So, that's what I'm going to
+[02:32] teach you today. This video is going to be very interesting
+[02:36] and insightful. Watch the full video—I'm going to share all my experience with you today.
+[02:41] And don't forget to subscribe to our channel if you want to keep seeing videos like this.
+[02:45] For anyone who doesn't know, I'm a solopreneur.
+[02:49] I build websites and make money from them. If I show you the keyword 'online ruler',
+[02:54] and look at its difficulty, you can see that it's Hard, with around 1K search volume.
+[02:59] Now, if I enter 'régua online' here and change the country to Brazil
+[03:04] in Ahrefs Keyword Generator, you can see what happened: ranking for 'régua online'
+[03:11] is Easy, and it also has thousands in traffic volume. So you can see what
+[03:16] we've found here: everything is identical, just the language and country changed,
+[03:21] and the difficulty completely disappeared! It became so much easier for us to rank.
+[03:25] You'll understand its true power: we have no shortage of ideas.
+[03:30] Suppose someone has already ranked a website in English, and there are many competitors on it.
+[03:36] The website concept is already proven. We just need to change the language and target country.
+[03:40] There are already so many proven ideas, so many countries, and so many
+[03:44] languages. So tell me, how difficult is that? There are many hidden
+[03:48] gems like this that I'm going to share with you on my channel.
+[03:53] Just keep supporting and subscribe to the channel for more hidden gems.
+[03:57] Now you might be wondering: how do we target internationally?
+[04:03] You'll learn everything from how to do keyword research to how to get traffic. And yes,
+[04:08] you might think, 'I can just do a normal search and I'll see everything.' But that's
+[04:12] not true. If you want to target your website internationally, there are multiple things to keep in mind,
+[04:17] and the method of researching it is quite different.
+[04:22] Yes, we need to install a VPN. We also need to change our Google region, because
+[04:26] each country has its own Google domain. Google.com doesn't work the same everywhere.
+[04:31] Google treats each country differently. And if
+[04:35] you don't believe what I'm saying, you can search 'régua online' on Google yourself,
+[04:40] and you'll find that website ranked at number 4. First, because you're in an English region,
+[04:45] you'll only see websites with English content. Why? Because we're browsing Google in English,
+[04:49] not from Google Brazil. And based on our IP address,
+[04:53] whether it's Indian or from the US, Google is very smart:
+[04:58] the search results will depend on your IP address, your location, and the Google domain you're using.
+[05:03] It personalizes results based on your region. But friends, we need to target internationally
+[05:08] for our website. So how do we do that? We need to search this keyword
+[05:13] directly on Google Brazil. Because as you can see,
+[05:18] Ahrefs shows that reguaonline is ranking #1, and getting
+[05:23] so much traffic. So what do you have to do? First, go to Google and search for
+[05:28] the Urban VPN extension. Yes, you need to download this Chrome extension. Just open
+[05:34] Chrome, search for this on Google, and click on the first link you get.
+[05:40] Click on it. And yes, all the links I use in this video
+[05:43] can be found right in the description of this video.
+[05:48] You can easily copy them from there. So, add this VPN to your Chrome browser.
+[05:52] And yes friends, all these things that I'm sharing in my videos,
+[05:57] nobody is going to tell you for free on YouTube. And I'm sharing all of this
+[06:02] because when I was in your position, there was no one to guide me.
+[06:07] There was no one, and people gave misleading guidance. So whatever
+[06:11] I have learned from years of hands-on experience, I'm teaching on this channel so you
+[06:17] don't have to depend solely on a job, and can build something of your own. Once it's installed,
+[06:21] click on the Extensions icon, and you'll find Urban VPN.
+[06:26] Pin the VPN extension. After pinning it, open it up.
+[06:31] Click 'Agree' or 'Accept'. After that, you'll see a list of countries.
+[06:36] Since we want to rank in Brazil, search for Brazil here.
+[06:42] And since Portuguese is spoken in Brazil, we need to target our keywords accordingly.
+[06:48] Now how do we do that? And you don't only have to target Brazil—
+[06:52] you can target your website to any country and any language.
+[06:56] The choice is yours; you just have to research it. I'm demonstrating with Brazil
+[07:01] here as an example. Next, to get the actual localized search results,
+[07:05] search for 'Google Brazil' on Google. Click on the first link for Google Brazil.
+[07:10] This opens the localized Google Brazil domain. Now our IP
+[07:15] address is from Brazil, and our Google region is Brazil. Now when
+[07:20] we search, we will get the exact same results that people in Brazil see.
+[07:24] Next, we need to search in the Portuguese language.
+[07:29] For that, open Google Translate and type in your English keyword,
+[07:34] then select Portuguese as the target language. Google Translate will translate
+[07:39] our keyword into Portuguese—the language used in Brazil.
+[07:44] Copy this translated keyword. Then go back to
+[07:49] Google Brazil, paste the keyword into the search bar, and hit Enter.
+[07:55] Now you will see the actual ranking results as seen in Brazil.
+[08:00] You can see that the reguaonline website is ranking in the #1 position. That's why
+[08:06] it gets so much traffic—it's ranking #1! But notice something else:
+[08:11] an English website is also ranking in the #2 and #3 spots. Let's inspect this further.
+[08:17] What has it done? It translated its English website into Portuguese.
+[08:23] It has a Portuguese-translated version of its entire website under /pt/.
+[08:30] Through this /pt/ subfolder, it ranks for both English and Portuguese searches.
+[08:34] So let me clarify this right here: if you want to rank a website internationally,
+[08:39] you have two distinct approaches. Method 1 is adding translations to your existing English website.
+[08:45] You can expand your website's reach to multiple countries this way. But here's another method:
+[08:50] which is what reguaonline did: creating a 100% dedicated Portuguese website.
+[08:55] This means building an entire website dedicated strictly to Brazil. But why is it ranking #1,
+[09:01] while the translated English website
+[09:05] is ranking below it? That's because this website is a
+[09:09] dedicated micro-niche website! Our website was already a micro-niche—
+[09:15] targeting a single specific tool, which was the online ruler. But here,
+[09:21] the ruler website is also in Portuguese and laser-focused as a micro-niche
+[09:26] targeting solely Brazil. What this does in Google's eyes is that the more
+[09:32] hyper-focused you are in a micro-niche, the higher authority Google gives it. Google
+[09:37] considers this website more authoritative because it's so specific.
+[09:42] And of course, a specialized website beats a general website
+[09:47] because it focuses on one thing and does it extremely well.
+[09:51] It focuses purely on Portuguese, rather than multiple languages.
+[09:55] Even if it has an English version, English is secondary,
+[09:59] and that's why its English version doesn't rank as high—its primary
+[10:03] language is Portuguese. Now let me share another very important detail
+[10:08] with you. Normally, we target global audiences with .com domains.
+[10:13] But if you want to target a specific country,
+[10:18] getting a country-code top-level domain (ccTLD) can make you rank even faster. For example,
+[10:24] Brazil has the .com.br extension, and every country has its own specific extension.
+[10:29] For example, in India we have the .in domain. If we want to target only India
+[10:34] and write all our content strictly in Hindi, using a .in domain
+[10:39] will help our website rank faster than a .com, because it's explicitly tailored
+[10:45] for India. However, these foreign ccTLD domains can be very difficult to purchase
+[10:50] because they require local Brazilian tax IDs or national identity proof. In India,
+[10:55] you might need identity verification as well.
+[10:59] And in Brazil, you can't buy a .com.br domain without a local ID. So here's a simple solution:
+[11:03] The solution is to pick a generic .com domain, but name it
+[11:09] using the target language keyword (like Portuguese) for the country you want to target.
+[11:14] In the previous video I made where I showed you Font Finder,
+[11:18] we found a competitor website called fontdetector.org.
+[11:23] It wasn't ranking on English keywords, but as soon as we checked it on Ahrefs Traffic Checker,
+[11:28] we discovered that it was getting massive traffic, and all of that traffic
+[11:32] was coming from various foreign countries! It had zero rankings for English keywords,
+[11:36] and almost all of its rankings came from international, non-English search terms.
+[11:42] How did they achieve that? They simply added multi-language translations to their website.
+[11:47] Thanks to these translations, although their root domain is in English, they are ranking
+[11:52] globally across different languages. So just by doing this,
+[11:57] even if your website isn't ranking on competitive English keywords, it can start ranking
+[12:03] internationally for foreign-language keywords, multiplying your total traffic
+[12:07] by 4X, 5X, or even 10X! And your overall chances of success
+[12:13] increase dramatically. So as I've explained so far, you have two options:
+[12:17] Either build a dedicated micro-niche website for that specific language, or
+[12:22] add multi-language translation support to your existing website. How do you choose between the two?
+[12:27] How do you decide, and what is my rule of thumb? If the target keyword
+[12:33] has high individual search volume—say 1,000+ monthly searches with low difficulty—
+[12:37] I build a dedicated micro-niche website for it. But if the search volume is lower—say around 100 to
+[12:42] under 1,000 searches—what I do is this: when we searched 'régua online',
+[12:47] it had over 1K monthly volume, meaning building a dedicated website for it
+[12:52] gives the maximum advantage, because 1,000+ monthly searches with low difficulty is a great opportunity.
+[12:56] Yes, and with low keyword difficulty, we can rank quickly. But if the volume
+[13:01] was on the lower side, like around 100 searches,
+[13:06] I would instead add multi-language support to the existing English website.
+[13:11] That way, you aggregate international traffic from multiple countries into one website,
+[13:16] bringing in visitors from all over the world and significantly growing your revenue.
+[13:20] So how do you implement both? In this video, I will demonstrate
+[13:24] both methods for you! First, I'll show you how to build a single-language micro-niche
+[13:30] website targeting Brazil, like 'régua online'.
+[13:35] First we need to find an available domain, since we've already started keyword research.
+[13:39] Let me recap the keyword research process from start to finish:
+[13:44] Step 1: Take your core English keyword—which was 'online ruler'.
+[13:50] Step 2: Translate this keyword to your target language using Google Translate,
+[13:56] which gave us 'régua online'. Step 3: Go to Ahrefs Free Keyword Generator,
+[14:01] enter the translated keyword, and select the target country
+[14:05] where you want to rank—which in our case
+[14:09] is Brazil. Then click 'Find keywords'.
+[14:14] Next, compare your original English keyword with
+[14:18] your translated target keyword to see
+[14:22] the difference in competition. When I checked 'online ruler' in the Ahrefs
+[14:27] Keyword Generator for the US, it showed 1K+ volume, but
+[14:31] the keyword difficulty was Hard. Whereas for our translated Brazilian keyword,
+[14:36] it also has 1K+ search volume, but the keyword difficulty is Easy—meaning ranking is much easier!
+[14:40] And since it has over 1,000 searches, I decided to build a dedicated website here
+[14:44] with a dedicated domain. Now let's find an available domain name. I'll go to
+[14:49] Instant Domain Search, enter the keyword, and check
+[14:53] if the exact match domain is available. Often translated keywords have exact domains available,
+[14:57] but in this case, someone had already registered reguaonline.com. So what should we do?
+[15:02] Since we found the top ranking competitor website,
+[15:06] let's copy their URL and head over to Ahrefs Traffic Checker.
+[15:11] Paste their website URL into the Traffic Checker
+[15:15] to analyze their organic traffic and see which specific keywords
+[15:20] they are ranking for, and which keywords drive the most traffic.
+[15:24] We see 'régua online' brings around 2.2K traffic, but 'régua tamanho real'
+[15:29] also has massive volume. 'Régua tamanho real' translates to
+[15:34] 'actual size ruler', which is very popular in Brazil. Let's verify this in Google Translate.
+[15:38] Switch the translation from Portuguese to English,
+[15:43] paste 'régua tamanho real', and check the meaning.
+[15:46] It means 'real size ruler' or 'actual size online ruler'.
+[15:51] Let's check its keyword difficulty and search volume in Ahrefs Keyword Generator.
+[15:56] You can see this keyword also has 1K+ monthly searches and is Easy
+[16:01] to rank for! And best of all, the domain is available:
+[16:05] reguatamanhoreal.com is completely available! Now if I check another variation,
+[16:11] such as typing 'real online ruler' and translating it into Portuguese,
+[16:16] and searching for it—because that's also a relevant keyword—let's see how much
+[16:21] traffic it gets. You can see it has lower search volume, meaning 'régua tamanho real' is the primary keyword.
+[16:25] And yes, direct translations from Google are often not what native users actually type.
+[16:29] The colloquial phrases used by locals can be different. For example, in Brazil they use pt-BR (Brazilian Portuguese),
+[16:34] which has its own distinct nuances. So we must take that into account. That's why the best method
+[16:39] is to inspect the organic keywords of websites already ranking in that country
+[16:42] to see what real users are actively searching for. That's where I found our main keyword, and
+[16:46] found our exact domain name. Now I will build my website using Claude or AntiGravity—doing everything
+[16:51] very similarly to what we did in our previous video, but now targeting
+[16:55] Brazil and the Portuguese language. In this video, I won't code the entire website from scratch
+[17:00] because in my previous video where I broke down the ₹4 Lakhs/month AI business model,
+[17:06] I already showed you the complete step-by-step process of building this website.
+[17:10] We follow the exact same steps, because the core functionality of the website is identical.
+[17:14] We just need to replace the content and localize everything into Portuguese so that our
+[17:19] website ranks in Brazil. So for this, you first build the website in English
+[17:23] or whatever language you're comfortable testing with, verify that all features work properly,
+[17:27] and then give a prompt to Claude, AntiGravity, or whichever AI agent you use.
+[17:31] Just like I showed using Claude in that video, you can also use AntiGravity.
+[17:35] Many of you already have free access to AntiGravity,
+[17:39] and I explained how to get it in that video.
+[17:44] I explained how you can do AI coding completely free. For that video,
+[17:48] I'll also leave the link in the description. I showed the complete setup of AntiGravity,
+[17:52] and built a live project with it to demonstrate how
+[17:55] it works. So you'll definitely learn how to code with AI for free there.
+[18:00] So now I want to take my Real Online Ruler website and turn it into a micro-niche
+[18:06] website in Portuguese so we can rank in Brazil.
+[18:10] So let's say you've already built your website in English, or have
+[18:15] your initial codebase ready.
+[18:20] What is the key step next? I'm going to explain that. Because for international rankings,
+[18:24] there are several critical configurations to keep in mind—it's not just about translating text.
+[18:28] There are multiple technical SEO steps we must execute. For reference,
+[18:33] check out those two previous videos. I highly recommend that 3-hour video
+[18:37] on the ₹50 LPA AI business. In that video, I explained in deep detail how to build
+[18:42] and deploy websites, which will give you tons of practical experience. I poured all my
+[18:45] years of experience into that 3-hour video, so watch that one too.
+[18:50] After that, once your base website is ready, what did I do? I took my
+[18:55] original Real Online Ruler project, created a new folder named after our Portuguese keyword,
+[18:59] and copied all the project files into it. Now in this new project,
+[19:04] I will delete the old deployment files. Why delete this folder?
+[19:09] Because it contained our old deployment cache from
+[19:14] Cloudflare Pages. If you
+[19:18] are new to this process, you should watch those two videos.
+[19:22] You should follow up with that video, because covering 3 hours of full tutorial content
+[19:27] in this single video isn't possible. So please watch that comprehensive guide
+[19:32] first—it will give you a clear understanding of the fundamentals.
+[19:36] Then continue with this video. I'll still explain
+[19:39] everything as clearly and simply as possible. If you're following along with me,
+[19:43] if you have an existing .wrangler folder in your cloned project, delete it.
+[19:48] And if you're building a brand new website from scratch, you can simply
+[19:53] repeat the setup I demonstrated previously.
+[19:58] I had set up Tailwind CSS and modern web design styling.
+[20:03] Now I'm going to open AntiGravity. I'll open my terminal,
+[20:07] navigate to the project folder where the website code is located—
+[20:12] I'll cd into my Brazilian keyword directory, and then
+[20:16] type 'agy ide .'. This will launch AntiGravity IDE right in this folder.
+[20:22] Alternatively, you can open it from your file manager: simply take your project folder
+[20:26] and drag and drop it into AntiGravity. As soon as you drag and drop,
+[20:30] AntiGravity will open that folder in the IDE. It's that simple.
+[20:35] Also, make sure Git is initialized, as explained in the previous video.
+[20:38] You should already have AntiGravity set up.
+[20:42] And by watching that tutorial video, you
+[20:46] already know how to code with AI for free. Now, whichever AI coding
+[20:51] agent you are using, let me show you the exact prompt you need to write.
+[20:56] So I have my website ready here in English. The foundational step is always
+[21:01] building the core website logic and ensuring all functionality works. I always
+[21:05] build the first version in English because functional testing comes first.
+[21:09] I test every feature myself in English, and then use AI to localize it.
+[21:14] Why do I do it this way? Because I don't know Portuguese, so how could I
+[21:17] test the tool if it was generated in Portuguese first? So first I build
+[21:21] and verify everything in English, and then translate the entire website.
+[21:26] Now in your AI agent, you need to prompt: 'This is my English website. Convert this
+[21:33] full website to Portuguese to rank for this keyword and domain:'
+[21:42] Then enter your target domain and state: 'We want to rank in Brazil and all
+[21:49] Portuguese-speaking countries. Add hreflang markup for Portuguese.' Why
+[21:56] am I including this? This is a crucial step! If you omit this,
+[22:00] your website won't rank properly internationally. Next, provide this specific note—this note
+[22:05] is only needed when you are targeting a single specific language
+[22:09] like Portuguese (single-language micro-niche). If you are building a multi-language site, you don't need this note.
+[22:14] In this note, specify: 'Do not create /pt/ subpages.
+[22:20] Convert this entire website into a 100% Portuguese website on the root domain. We only want
+[22:32] Portuguese content, no other languages.' Make sure to add this note if
+[22:39] you want a dedicated single-language micro-niche site.
+[22:43] That's why I included this instruction. Next, supply
+[22:48] your target keywords: 'Change the full content of this website to rank for the primary
+[22:57] keyword:' and paste your main keyword here. Then add secondary / supporting
+[23:03] keywords. Yes, I've included the complete prompt template in the description so you
+[23:07] can easily copy and paste it. Next, review the keywords that the top-ranking competitor site
+[23:12] is ranking for, and add all relevant keywords
+[23:17] that you want to target. Enter your primary keyword,
+[23:20] and select high-intent keywords from your research tool to include here.
+[23:27] Add the relevant search terms. And if there is any keyword you
+[23:31] don't understand, you can easily use Google Translate: select
+[23:35] Portuguese to English, and you'll
+[23:40] see the exact English translation. Only include keywords
+[23:43] that are genuinely relevant to your website. Then I'll go ahead
+[23:48] and search my secondary keywords and add those into the prompt as well.
+[23:53] Add the supporting keywords. This looks great. Add this keyword too.
+[23:56] That's solid. You want to curate strong target keywords like this. Here
+[24:00] I have added all supporting keywords. Now submit this prompt to your AI agent.
+[24:06] This workflow will transform the entire website into Portuguese, perfectly optimized.
+[24:11] AntiGravity generated a detailed implementation plan for us.
+[24:16] Let's review this plan. I've read through it,
+[24:20] and the plan looks great. Now it's time to execute the changes across our code.
+[24:24] I'll click 'Proceed' to apply the plan.
+[24:28] While the AI is updating our website, let me show you where to buy the domain.
+[24:32] Generally, I buy domains from either Namecheap or
+[24:37] Spaceship. Recently, I've been getting all my domains from Spaceship
+[24:42] because they offer incredible pricing. Normally, a .com domain
+[24:47] costs around ₹1,000. You can compare all the registrars I've listed in the description.
+[24:52] Check each platform to find the best domain pricing.
+[24:56] Whichever registrar offers the lowest price, you can buy from them.
+[25:01] In my experience, Spaceship consistently offers the cheapest .com domains.
+[25:06] Plus, Namecheap, Spaceship, and Hostinger all provide
+[25:11] free WHOIS privacy protection included. That means your personal details and address stay protected—
+[25:15] including your full name, email, and phone number. On platforms like
+[25:20] BigRock or GoDaddy, you have to pay an extra ₹500 to ₹600 just for privacy protection!
+[25:25] Today I'll show you how to get your .com domain on Spaceship for just ₹300 to ₹400 ($3.62).
+[25:31] Let me show you how: normally, the regular price
+[25:36] is $8.88. But as soon as I enter my promo code, look at that:
+[25:42] the domain price drops to just $3.62—which is around ₹360! So that's how
+[25:48] I find the best deals for you. Creating all this in-depth content
+[25:53] takes a lot of time and effort, and pulls me away from working on my own websites. So if
+[25:58] I'm dedicating this much time to teaching you all of this,
+[26:02] completely free—without selling any paid courses or programs—
+[26:06] sharing everything openly on YouTube, keep in mind that other creators
+[26:11] package this exact knowledge into expensive paid courses.
+[26:15] That's what most people do. And even in those paid courses, they rarely
+[26:20] teach you real-world, hands-on experience in this much detail.
+[26:25] I'm giving it all away for free. In the description, I've provided
+[26:29] my Spaceship affiliate link. If you purchase through that link, you support our channel
+[26:35] with a small commission at no extra cost to you, which helps us keep making free videos.
+[26:40] You can grab your domain by clicking the link in the video description.
+[26:46] After searching for your domain name, add it to your cart and proceed.
+[26:50] Now in the promo code box, enter 'COM67' and click
+[26:55] 'Apply'. This will slash the price from ₹1,000 down to around ₹364
+[27:01] (or around $3.62 depending on currency exchange rates). Then click Checkout.
+[27:05] Sign in to your Spaceship account, or create one if you're new.
+[27:09] Proceed with the payment to complete your domain purchase.
+[27:15] The domain will be instantly added to your account. Next, open the Launchpad,
+[27:20] go to Domain Manager, and click on your newly purchased domain.
+[27:24] In Domain Manager, we'll need to update the nameservers. But we'll configure that
+[27:29] after deploying the website on Cloudflare, so let's leave this tab open for now.
+[27:33] Meanwhile, our AI agent has finished localizing the entire codebase!
+[27:38] I'll click 'Accept All'. Let's see what changes it made:
+[27:42] it updated all content, meta tags, and headings. Now let's test it locally.
+[27:45] Open a new terminal and run 'npm run dev'.
+[27:49] Open the local localhost URL in your browser to inspect it.
+[27:53] Let's verify whether the entire website was converted properly. As you can see,
+[27:58] our website has been completely localized into Brazilian Portuguese!
+[28:03] And you can see that all of our content has been optimized accordingly.
+[28:08] You can also optimize FAQs and schema markup, as I explained in my previous video.
+[28:12] So you can see our entire website is fully translated
+[28:17] into Portuguese. Let me open 'View Page Source' to show you something important:
+[28:21] You can see '' is set, which is crucial for international SEO ranking.
+[28:28] The AI followed our prompt perfectly and added the localized language tag.
+[28:34] Now you need to deploy your website to Cloudflare Pages.
+[28:38] Log in to your Cloudflare dashboard. And remember, the VPN we enabled earlier—
+[28:42] make sure to turn it off now, because our keyword research is complete.
+[28:46] Next, we need to authenticate Cloudflare from our terminal. If you've
+[28:51] followed the previous video, you know how to do this: open your terminal,
+[28:56] let me click '+' here to open a fresh terminal tab, and
+[28:59] type 'npx wrangler login'.
+[29:05] After running 'npx wrangler login', it will open your browser.
+[29:09] Authorize the connection by logging into your Cloudflare account.
+[29:14] Your terminal is now authenticated with your Cloudflare account. Then
+[29:19] close that terminal. Now tell your AI agent: 'Deploy this
+[29:24] website to Cloudflare Pages and add a deploy script to package.json.'
+[29:33] What will the AI agent do next? It will deploy our website to Cloudflare Pages.
+[29:38] Cloudflare Pages is completely free with unlimited
+[29:42] bandwidth and traffic. I provided a complete Cloudflare tutorial in that
+[29:46] 3-hour video, so if you haven't watched it, you should definitely watch that
+[29:49] to understand the entire workflow. Once deployed, to avoid duplicate
+[29:54] content issues in Google, we need to handle the default *.pages.dev subdomain
+[29:59] by de-indexing it. Let's approve the deploy script. And as you can see,
+[30:03] we have our live production URL. Let me open it here
+[30:08] and test it. You can see our website is successfully live on Cloudflare Pages!
+[30:13] Now we need to connect our custom domain. How do we do that?
+[30:17] Go to your Cloudflare dashboard and add the domain we just purchased.
+[30:20] Go to the Account Home / Websites overview and click 'Add a domain'.
+[30:26] Click on 'Add site'. Next, enter
+[30:30] the domain name you bought from Spaceship, paste it here,
+[30:35] and click 'Continue'. Select the Free Plan here,
+[30:39] and click 'Continue to Activation'.
+[30:43] Cloudflare will give you two nameservers. We need to copy these into Spaceship.
+[30:49] Go to Spaceship Domain Manager -> Nameservers & DNS,
+[30:53] select 'Custom DNS', and paste the first nameserver here.
+[30:57] Then copy and paste the second nameserver here.
+[31:02] Click the checkmark to save the new nameserver settings.
+[31:06] Now the nameservers for our domain have been updated to Cloudflare.
+[31:10] Back on Cloudflare, scroll down and click 'Check nameservers'.
+[31:15] Your domain will usually become active within 10 to 15 seconds.
+[31:20] You can refresh the page to check. Let's wait 10 to 15 seconds.
+[31:25] Sometimes DNS propagation can take up to an hour, so don't worry
+[31:29] if it's not instant. Let's refresh here—and look at that:
+[31:33] it shows active with a green checkmark! Our domain is now active on Cloudflare.
+[31:37] Next, go back to Workers & Pages in Cloudflare.
+[31:42] Click on our newly deployed website project.
+[31:47] You can see our project deployed on Cloudflare Pages.
+[31:52] Go to the 'Custom Domains' tab and click
+[31:56] 'Set up a custom domain'. Paste your domain name here,
+[32:00] and click 'Continue'.
+[32:04] Then click 'Activate domain'. Cloudflare will automatically configure the DNS records,
+[32:09] and your custom domain will be active in seconds! Now notice something:
+[32:15] we don't need to add www separately as a custom domain anymore. With recent Google updates,
+[32:19] instead of adding www as a separate custom domain, we set up a 301 redirect
+[32:24] from www to the root domain. This consolidates SEO authority and boosts your rankings.
+[32:28] Let me show you exactly how to do this—I have implemented this
+[32:32] for all my websites, removing duplicate www domains
+[32:38] and redirecting www to root. You should do this on all your websites
+[32:42] to ensure the best SEO performance. To set this up:
+[32:47] You only add the apex / root domain under Custom Domains. Then go to your domain overview
+[32:53] in Cloudflare for the site you just added. Navigate to 'Rules' on the sidebar.
+[32:58] Under Rules, go to Overview. Here you will see
+[33:03] pre-built rule templates, including 'Redirect www to root'.
+[33:08] Click 'Create rule from template'.
+[33:12] If you don't see it on the overview page, you can find it under the Templates tab on the left.
+[33:16] Click on Templates, and you'll find
+[33:20] the 'Redirect www to root' template there. Alternatively,
+[33:25] you can go to Redirect Rules and create it manually.
+[33:30] Select 'Create rule from template',
+[33:34] review the rule settings,
+[33:39] make sure 'Preserve query string' is enabled, and click 'Deploy'.
+[33:44] Next, we need to create a proxied DNS record for www.
+[33:49] This is required for the redirect rule to trigger. Go to DNS -> Records, click 'Add record',
+[33:54] select Type 'AAAA', set Name to 'www', and in the IPv6 address field,
+[33:59] enter 100:: (a dummy proxied Cloudflare address), keep Proxy status enabled, and
+[34:04] click 'Save' to deploy the record.
+[34:08] What happens now is that any traffic visiting www
+[34:13] will be automatically redirected with a 301 redirect to your root domain. I have
+[34:18] configured this on all my production websites, and you should enable it too.
+[34:23] Now if you visit the root domain,
+[34:27] our website opens cleanly! However, the default *.pages.dev preview URL
+[34:31] is still publicly accessible and indexed, which causes duplicate content issues. We must de-index it.
+[34:37] Let's go back to Cloudflare Workers & Pages.
+[34:41] Open your project deployment
+[34:45] and copy your *.pages.dev subdomain.
+[34:49] Copy that domain. Then open AntiGravity.
+[34:53] Inside your project's public/ directory, create a new file named _headers
+[34:57] (with a leading underscore: _headers).
+[35:02] I've included the exact snippet in the video description. Paste the rule here,
+[35:06] and insert your specific *.pages.dev domain URL.
+[35:10] Save the file. Keep everything else exactly as provided,
+[35:14] just replace the pages.dev domain with yours. Then simply
+[35:19] open your terminal and run 'npm run deploy'. This command
+[35:23] will deploy the updated headers to your live Cloudflare Pages site. Now if we open
+[35:28] the *.pages.dev URL and inspect the HTTP response headers,
+[35:33] we'll see X-Robots-Tag: noindex. This ensures search engines will NOT
+[35:38] index the preview subdomain, allowing only our custom root domain to rank on Google.
+[35:42] As you can see, the noindex header is live! That completes Method 1—our dedicated single-language micro-niche site
+[35:46] is fully built, optimized, and deployed! From here, the remaining SEO steps are identical:
+[35:51] Submit your sitemap to Google Search Console, as I showed in previous videos,
+[35:55] submit it to Bing Webmaster Tools, add Google
+[35:59] Analytics to track your visitors, and once you start getting consistent traffic after about a month,
+[36:04] apply for Google AdSense to monetize your traffic.
+[36:09] I explained the full monetization setup in that 3-hour masterclass.
+[36:13] Now let's move on to Method 2: what if you want to support multiple languages on a single English domain?
+[36:19] Instead of buying separate domains for every language, if the search volumes in individual languages are smaller,
+[36:23] you can add multi-language i18n support to your main English website to aggregate traffic.
+[36:28] This boosts your overall organic reach and captures long-tail keywords across dozens of languages.
+[36:33] Let's look at Font Finder AI (fontfinderai.com) which we discussed in the last video.
+[36:37] I'll demonstrate Method 2 on Font Finder AI. Our competitor was ranking
+[36:42] for non-English keywords because they had added multi-language support.
+[36:47] They captured traffic from all over the world
+[36:52] by supporting different languages. I will copy the language list they used.
+[36:58] These core languages are the most high-impact ones
+[37:02] with significant search volume across international markets.
+[37:07] Our Font Finder AI website is already ranking
+[37:11] at the top for 'font finder ai' keywords, and will soon rank for broader 'font finder' keywords too.
+[37:16] Let's open the Font Finder AI project codebase
+[37:20] which we built in the 3-hour video. Now we will add multi-language support using i18n.
+[37:25] What will this do? It will add a language selector to our website header,
+[37:30] just like you see on top global websites.
+[37:34] It will generate localized subpaths like /es/ for Spanish and /pt/ for Portuguese.
+[37:41] Setting this up in Astro is very straightforward using Astro's built-in i18n feature.
+[37:46] Astro.js has native i18n routing support. So we can
+[37:51] simply reference the official Astro i18n documentation.
+[37:56] You should already have your base English website built. Now let's add i18n support.
+[38:00] Open the project folder in your terminal, and launch your AI coding tool.
+[38:05] I'm using AntiGravity IDE today.
+[38:10] Let's open the project in AntiGravity: navigate to the
+[38:13] Font Finder AI folder and run 'agy ide .' to open
+[38:19] the project in AntiGravity.
+[38:24] Now let's prompt the AI agent to implement internationalization (i18n).
+[38:30] Provide the Astro i18n documentation reference
+[38:36] and tell it: 'Using this Astro i18n reference, add multi-language support to this website
+[38:41] so that it ranks for foreign-language keywords.'
+[38:46] List all target languages you want to support (Spanish, Portuguese, Italian, German, French, etc.),
+[38:55] and specify that it should optimize SEO and meta tags for each language.
+[39:01] Include all the language codes you want to support.
+[39:07] Add a crucial instruction for hreflang tags:
+[39:13] Make sure it adds proper hreflang alternate link tags in the  for every supported language,
+[39:18] along with the correct lang attribute on the  tag for each localized route.
+[39:24] Submit this prompt to your AI agent. What will it do automatically?
+[39:29] It will restructure the Astro routes into a multi-language i18n architecture. I've shared this exact prompt in the description
+[39:34] so you can copy and use it directly. AntiGravity analyzed the project and created an implementation plan.
+[39:39] Let's review the plan: it details all the file changes and routing adjustments.
+[39:43] Always review the plan to ensure all language codes and routes match your requirements.
+[39:47] I'll approve the plan. Now AntiGravity begins implementing
+[39:52] multi-language support using i18n. So what is i18n? 'i18n' stands for Internationalization—
+[39:58] the industry standard for architecting multi-language websites.
+[40:04] Our default language (English) remains at the root URL /,
+[40:10] while other languages get clean localized subpaths like /pt/ for Portuguese and /es/ for Spanish.
+[40:15] You can see the proposed architecture in the plan.
+[40:21] The AI is structuring everything cleanly.
+[40:25] Let's let it execute the changes.
+[40:29] Once this is deployed, our website will start ranking for international search queries across various countries.
+[40:35] Remember: international SEO takes time—typically 3 to 6 months—
+[40:40] so be patient while search engines discover and index all localized pages.
+[40:45] If the target keyword difficulty is low, your pages will rank much faster.
+[40:49] Through this video, I wanted to open your eyes to the huge untapped opportunities
+[40:54] that most creators overlook because they only focus on competitive English markets.
+[40:58] I'll keep revealing these practical strategies in upcoming videos. Now let's see:
+[41:03] AntiGravity has completed all code modifications, including updating the multilingual sitemap!
+[41:08] In src/i18n/, you can check content.ts (or the translations dictionary)
+[41:14] where all localized UI strings and metadata are stored.
+[41:20] If you ever need to refine any translation, you can edit it directly in this file.
+[41:24] Now let's start our local development server to test everything.
+[41:28] Run 'npm run dev'. You can see our multi-language
+[41:33] routing is live, and all localized routes are working smoothly.
+[41:38] English is at root, Spanish is at /es/, Italian is at /it/,
+[41:43] and Portuguese is at /pt/. If we inspect the page source,
+[41:48] we can see all hreflang alternate tags and localized meta tags are present.
+[41:52] Now let's deploy these updates to production.
+[41:57] Simply run 'npm run deploy' in the terminal.
+[42:02] Since our Cloudflare custom domain was already configured in our previous 3-hour masterclass,
+[42:05] we just need to push the build to production.
+[42:09] Run 'npm run deploy' to publish the changes live.
+[42:13] Now let's verify on Google and check our live site.
+[42:18] Search for Font Finder AI—here is our live website! Look at the header:
+[42:22] the language switcher is working seamlessly across Portuguese, Spanish,
+[42:28] and all target languages. And if we check our sitemap.xml,
+[42:33] all localized URLs and xhtml:link alternates are properly indexed.
+[42:37] That's everything for today's video! I'll see you in the next one.

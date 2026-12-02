@@ -1,0 +1,216 @@
+VIDEO #13: This Claude Alternative creates Professional Websites for FREE 🤯
+URL: https://www.youtube.com/watch?v=gv9L-bAmxMs
+Published: 2026-05-09 | Duration: PT8M37S | Views: 9780 | Likes: 299 | Comments: 125
+Caption Tracks Available: English (en, manual)
+Transcript Track Used: English (en, manual)
+Tags (17): google ai studio, google ai studio tutorial, google ai studio build app, google ai studio website building, google ai studio deploy app, google ai studio basics, build website with google ai studio, build app with google ai studio, build saas with google ai studio, build web app with google ai studio, google ai studio coding, google ai studio course, google stitch, google stitch tutorial, google stitch ai, google stitch to app, google stitch website
+------------------------------------------------------------------------
+DESCRIPTION:
+Stop paying for expensive API tokens and complex setups. In this video, I’m showing you exactly how to build and launch a professional web application from scratch using Google AI Studio—completely for free.
+
+This is a comprehensive Google AI Studio tutorial designed to take you from the Google AI Studio basics to a fully functional, live project. We’ll walk through the entire Google AI Studio website building process, leveraging Gemini's long context window to generate clean, production-ready code. You’ll see the step-by-step Google AI Studio build app workflow, and I won't leave you hanging on your local machine—I'll show you the exact steps for a Google AI Studio deploy app to Vercel so your site is live for the world to see in minutes.
+
+Whether you're a beginner or a seasoned dev looking to speed up your workflow, this free AI coding stack is a game-changer.
+
+🚀 What You'll Learn:
+- Setting up your environment in Google AI Studio.
+- Prompting Gemini for full-stack web development.
+- Connecting your code to a frontend framework.
+- Deploying live to Vercel for free.
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://youtube.com/@CompileFuture
+📸 Instagram: https://www.instagram.com/compilefuture
+🧵 Threads: https://www.threads.com/@compilefuture
+𝕏 X (Twitter): https://x.com/futurecompile
+✈️ Telegram: https://telegram.dog/CompileFuture
+
+🚀 What You’ll Learn:
+- Google AI Studio Basics: How to get started and navigate the interface like a pro.
+- The Claude Free Alternative: Why Google AI Studio is the best Claude ai free replacement for heavy coding tasks.
+- Frontend Mastery: Using Google AI Studio to build apps with clean, production-ready code.
+- Website Building: Step-by-step Google AI Studio website building workflow from prompt to preview.
+- Deployment: My favorite tips for a Google AI Studio deploy app pipeline.
+- Pro Tips & Tricks: How to bypass common pitfalls and get the most out of the Claude free unlimited experience.
+
+🛠️ Timestamps:
+00:00 - Intro & What We're Building
+00:08 - Free Alternative to Claude Code
+00:50 - What is Google AI Studio?
+01:16 - Useful Channel Playlists
+01:49 - Getting Started with Google AI Studio
+02:12 - Pro Tip: Use Gemini to Write Your Prompt
+02:40 - Prompt Template & Structure
+03:07 - Pasting the Prompt into AI Studio
+03:19 - Choosing Your Framework (React / Next.js / Angular)
+03:27 - Selecting Gemini 2.5 Pro Model
+03:36 - Building the Website
+03:44 - Choosing a Design Theme
+04:18 - Setting Theme via Text Command
+04:29 - Applying the Theme
+04:42 - Previewing the Website & Viewing Code
+04:45 - Mobile & Device Preview
+05:08 - Changing Accent Color
+05:27 - Final Design Result
+05:35 - Testing Live Links & Functionality
+05:51 - Making Edits with the Edit Tool
+06:33 - How to Download the Code
+06:37 - Syncing to GitHub
+06:45 - Version History & Rollback
+06:57 - Running Locally (npm install & npm start)
+07:05 - Deploying to Vercel via GitHub
+07:47 - Getting the Live URL
+08:04 - Custom Domain Settings
+08:13 - Outro & Related Videos
+
+🔗 Resources Mentioned:
+Google AI Studio: https://aistudio.google.com
+
+▶️ Playlists:
+- AI Token Saving Tricks: https://www.youtube.com/playlist?list=PLal4oyrZYArQzGMmHawjpmMwya49eL7I9
+- Code With AI FREE: https://www.youtube.com/playlist?list=PLal4oyrZYArT6jsniWUMppk-R1oAxdPlf
+
+🚀 Featured Videos:
+
+- Use Claude Code FREE UNLIMITED (NVIDIA NIM): https://youtu.be/7_bmIT8HZXI
+- Claude Code Tutorial (2026): https://youtu.be/vGx5Y_gSEO0
+- Open Source Claude Code Alternative: https://youtu.be/B7wYBmpVsEg
+- Unlimited FREE Claude Design Alternative! Google Stitch AI: https://youtu.be/ALKaqPALI4E
+
+
+💡 Why Google AI Studio?
+Most people stick to the standard chat interfaces, but this Google AI Studio tutorial reveals how to use the developer-centric tools to handle massive contexts and complex frontend logic that typical free bots can't touch. Whether you are a beginner learning Google AI Studio basics or a veteran looking for a Claude free unlimited workflow, this video has you covered.
+
+TLDR;
+In this video, I provide a complete google ai studio tutorial that covers all the google ai studio basics you need to get started. I demonstrate the full google ai studio build app workflow, focusing on efficient google ai studio website building techniques to create a high-quality product. Finally, I walk you through the google ai studio deploy app process to Vercel, proving that google ai studio is the most powerful free tool for developers in 2026.
+
+#GoogleAIStudio #ClaudeAI #FrontendDevelopment #ReactJS #NextJS #WebDevelopment #AICoding #ClaudeFreeAlternative #CodingTutorial #ArtificialIntelligence
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] So if you do front-end designing using Claude Code or front-end
+[00:04] If you write code, be it an app or a website, then you might be using Claude Code.
+[00:08] No subscription required. Today I'll tell you about a free alternative to Claude Code.
+[00:12] An alternative that's completely free, and you can use it to create some of these front-end designs.
+[00:17] You'll find them very premium, and you can see their quality.
+[00:22] How wonderful! And you'll learn all this today, absolutely free.
+[00:27] You can even create games with it. You can see a game running here. And this
+[00:32] This alternative has created it. And yes guys, the live project I am going to make today
+[00:37] Yes, I will also deploy it on Vercel so that you can see its link.
+[00:42] They can share it with their friends or clients. And the entire website is available online.
+[00:46] It will go live. You'll get a URL. You can share it. So guys, this
+[00:50] The alternative is Google's AI Studio, and I'll tell you about it today.
+[00:54] How to use it and I will create a live website and show you live
+[00:59] How can we build a premium website through it? So guys, front-end design
+[01:03] You can do it with this. But I've already told you on my channel that whatever you
+[01:08] Whether it's back-end coding or general coding or Claude Code which is proper
+[01:13] I've also posted a video on alternative options. And you can also find them on my channel.
+[01:16] You'll find a playlist of Code with AI. And I've told you everything in it.
+[01:20] You'll learn how to code, all through AI, and that's completely free. Plus,
+[01:25] I've also created a playlist of AI token saving tricks. You can use this to save your AI tokens.
+[01:29] You can reduce the cost significantly. And yes, guys, I provide all the updates on my channel.
+[01:33] I keep sharing how to get coding done through AI and that too absolutely free because it is a free tool.
+[01:37] Changes happen very frequently. So guys, you should subscribe to the channel.
+[01:40] It's all about these updates. It gives us immense motivation.
+[01:45] To keep providing all these updates. So guys, let me tell you about Google AI Studio.
+[01:49] You have to come to the URL. And yes guys, in this video I have shown all the URLs or
+[01:53] You will find all the links used in the description of this video.
+[01:56] So you can copy and paste from there. So guys, go to Google AI Studio and you'll find it.
+[02:00] You need to specify the type of website you want to create. You need to type in the prompt and
+[02:04] You can also add files inside. If you already have a design, you can
+[02:08] Give it to the AI. And it'll make the same design and give it to you. So guys, you can get it.
+[02:12] Don't just give it directly. I'll tell you a trick that will help you make your website
+[02:15] Always the best. So, guys, you have to go to normal Gemini. And guys, I
+[02:20] Whatever I put in Google AI Studio, I send it to Google
+[02:23] I get the prompt written by Gemini. So, I get the AI prompt written by AI. Because the website
+[02:28] It becomes better when we give AI a specific detailed prompt.
+[02:33] It moves in a straight direction. It doesn't wander here and there. So we get very
+[02:36] Consistent results. So guys, you should write a prompt like this. Write a
+[02:40] Detailed prompt for a website designer to generate the below website. And guys, this note
+[02:44] You must write it. Otherwise, it starts coding. In this note, I've
+[02:48] Written, "Just write the prompt for me. Don't start coding the website."
+[02:51] Guys, I've given it my website's info. So, guys, I'll send it.
+[02:55] So guys, I sent this prompt over here. Now we have a detailed one.
+[02:58] It will write the prompt, which we will give directly to AI Studio. And AI Studio will write our
+[03:03] So guys, it's written the prompt. I'm going to use this prompt.
+[03:06] I'll copy it. And I'll go and paste it into Google AI Studio.
+[03:10] Yes. And guys, this will generate some information about using these technologies. You have to remove it.
+[03:15] Because it already uses React JS and Tailwind CSS.
+[03:19] You can also change it from here by going to settings that you want to use React,
+[03:23] Should I use Next.js or Angular? I'd recommend keeping it with React.
+[03:27] I'll keep it as is for now. You can change it. And I'm going to select Gemini 2.5 Pro from here.
+[03:31] I'll use the preview model. You can use any other model. I'll close this.
+[03:36] I'll click Build. And it will start building our website. And guys,
+[03:40] Now the design system will ask us how do you want the design? It's written here.
+[03:44] Generating themes. So it's generating themes. And it'll ask us what style you want.
+[03:48] I want it. And guys, it gave us the styles. You can see it. So, it's asking us
+[03:52] To choose a style from here. Click Next.
+[03:55] And you can see what your website will look like once it's finished.
+[03:59] Guys, this looks pretty good too. And this looks pretty good too. So, guys, I
+[04:02] I really like the bold typography. I'll select it. So, guys, if
+[04:06] If you don't choose quickly, you might miss out. So, guys, while I was selecting the theme,
+[04:10] I couldn't select it in time. It created and previewed the website. So that option is
+[04:14] Gone now. But I remember the name of this theme, so I'll type it here.
+[04:18] You can quickly select it by clicking there. But if you miss it,
+[04:22] You can type 'set the theme to bold typography' and press Enter.
+[04:29] So what this does is apply the bold typography theme to the website.
+[04:33] This will apply it. The result we see at that time looks something like this.
+[04:38] It does. It also writes a similar command. So we've done this manually.
+[04:42] This website also looks quite nice. You can export it here.
+[04:45] You can screenshot it. And you can select the device here, like mobile, tablet, etc.
+[04:48] You can select anything. You can also rotate it. And you can refresh from here.
+[04:52] And you can click on the code to see all the code it contains.
+[04:56] It's done. And you can see it's coded in React. So you can see
+[05:00] Yes, it has applied our bold typography theme. And now
+[05:04] The website looks something like this. I don't like the blue color. So I
+[05:08] I'm going to change the color of this website to green. So guys,
+[05:14] I have told it to change the accent color to green so that it looks even better.
+[05:18] You can make any changes to it like this. So guys, this is our accent color.
+[05:22] It's changed. Now let's take a look at it again to see how it's turned out.
+[05:27] Guys, we've made a great website. And it looks simple and nice to me.
+[05:31] Yes. Now I'll try giving a link to a website here. And you can see.
+[05:35] This website is working, which is surprising even to me. Generally speaking,
+[05:40] This is the front end. It was a simple website, so it didn't need a back end.
+[05:44] It's done. This is a client-side website. And guys, you can see it from here.
+[05:47] It's also mobile responsive. So, if you need some editing done, on this
+[05:51] Website, you can click on the edit tool. And guys, for that part,
+[05:54] You can select the text you want to edit. For example, I want to move this text down.
+[05:59] I want to. So I'm going to tell it to bring it down. And you can see this div right here.
+[06:03] The tag is selected. 'Bring this span down' and I'll press Enter. So like this
+[06:08] You can also make changes to this website. And you can make any changes you want.
+[06:12] Guys, you can see it's brought our line down. And it looks quite large.
+[06:16] So let me try minimizing it. I'll click the Edit tool again.
+[06:20] And I'll tell it 'It looks too big, make it smaller' so that this text
+[06:26] Fits on our main screen. So guys, you can see it has made the text
+[06:30] Smaller. And now this website looks a lot better. So guys, now
+[06:33] How do we download this code? Click on Publish.
+[06:37] Then you can directly sync it to your GitHub repo. And you can do that here
+[06:41] You can also see all the versions from here and you can restore any version.
+[06:45] For example, if you make a mistake, you can go back to the previous version.
+[06:49] To download the code, you need to click on the code button. You can download it here.
+[06:53] You will find a button. Click on it and the zip file containing your code will be downloaded.
+[06:57] Once downloaded, you can easily run it by doing npm install and npm start.
+[07:01] You can open it locally or you can publish it on GitHub and open it directly.
+[07:05] You can deploy it through Vercel via GitHub, so guys, for this you
+[07:09] After clicking on Publish, you have to click on Sign in with GitHub.
+[07:13] Yes, and you have to sign in here, so guys, after signing in, you will get access to the repo.
+[07:17] You have to enter the name Font Extractor, I will keep it private here, you can also keep it public.
+[07:21] You can create your repository and you have to click on Create and then stage and
+[07:24] Click on Commit All Changes. So, after this, our repository will be synced.
+[07:28] It's done. Then you need to go to Vercel and log in with the same GitHub account.
+[07:32] Then you have to click on Add New. And then you have to click on Project.
+[07:36] You have to select your repository here and click on Import.
+[07:40] Then, click on Deploy. And your project will be deployed.
+[07:44] It'll be done. And that's completely free. So guys, let's deploy our project.
+[07:47] You have to scroll down and click on Continue to Dashboard.
+[07:51] And guys, you'll find a URL here. In my case, Font Extractor.
+[07:56] And you can see that the website we created is now live.
+[08:00] Its URL has also been generated. You can change this URL as well.
+[08:04] You can edit this by going to Settings > Domains. Whatever URL you want to keep,
+[08:09] You can put it here. And you can also buy your custom domain and add it to it.
+[08:13] So guys, if you want to know how to use Claude Code for free,
+[08:18] You can use it with its alternative, so you can watch the video on the left.
+[08:22] Yes, and if your Claude Code limit is reached too often, to save the limit,
+[08:26] You can watch the video on the right to learn the tips and tricks. So guys,
+[08:30] That's all for today's video. I'll see you in the next one. Until then,
+[08:34] Keep Coding for the Future.

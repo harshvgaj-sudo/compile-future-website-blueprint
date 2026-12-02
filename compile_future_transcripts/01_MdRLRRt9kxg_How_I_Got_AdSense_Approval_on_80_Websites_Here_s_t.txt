@@ -1,0 +1,588 @@
+VIDEO #1: How I Got AdSense Approval on 80+ Websites... Here's the Secret
+URL: https://www.youtube.com/watch?v=MdRLRRt9kxg
+Published: 2026-10-04 | Duration: PT34M51S | Views: 21752 | Likes: 545 | Comments: 384
+Caption Tracks Available: English (manual)
+Transcript Track Used: English (en, manual)
+Tags (19): adsense approval, google adsense approval, adsense low value content, low value content adsense fix, adsense approval for tool website, how to get adsense approval, adsense approval 2026, adsense rejected, adsense kaise approve kare, adsense approval kaise le, google adsense, adsense site review limit, adsense for beginners, micro niche website, website se paise kaise kamaye, make money from website india, solopreneur, long tail keywords, Google AdSense kaise kare
+------------------------------------------------------------------------
+DESCRIPTION:
+Getting "Low value content" from Google AdSense on your tool website? In this AdSense approval masterclass I show exactly how I get AdSense approval for my micro tool websites, and the step-by-step fix for every rejection.
+
+So many of you asked "adsense approval kaise le?", "Getting ready kitne din chalta hai?" and "50 users daily hai phir bhi low value content kyun?" I run 80+ micro tool websites as a solopreneur, and this is the exact process I follow before applying, after a rejection, and before reapplying.
+
+📥 What You'll Learn:
+- Why AdSense Rejects Tool Websites: The real reasons behind "Low value content"
+- How to Apply for AdSense: The correct way to add your site and verify it
+- The Blog Fix: Add a blog section and publish 10–20 posts, 1 per day
+- Long Tail Keywords: How to pick blog topics that bring organic visitors
+- When to Reapply: The 30-day rule and the "site review attempts" limit
+- If Nothing Works: Why website age matters and when to wait 3 months
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://tothe.app/CFyt
+📸 Instagram: https://tothe.app/CFig
+🧵 Threads: https://tothe.app/Threads
+𝕏 X (Twitter): https://tothe.app/CFx
+✈️ Telegram: https://tothe.app/CFtg
+💬 WhatsApp: https://tothe.app/CFwa
+
+▶️ Playlists:
+- Earn with AI: https://www.youtube.com/playlist?list=PLal4oyrZYArSJNLkFookackDloK60bHdF
+- AI Token Saving Tricks: https://www.youtube.com/playlist?list=PLal4oyrZYArQzGMmHawjpmMwya49eL7I9
+- Code With AI FREE: https://www.youtube.com/playlist?list=PLal4oyrZYArT6jsniWUMppk-R1oAxdPlf
+
+🚀 Featured Videos:
+- 0 Jobs to ₹4L/Month The AI Business That Changed My Life: https://youtu.be/tDeLeyPvZn0
+- Use Claude Code FREE UNLIMITED: https://youtu.be/VwW-VcWdPSA
+- Claude Code Tutorial (2026): https://youtu.be/vGx5Y_gSEO0
+- Open Source Claude Code Alternative: https://youtu.be/B7wYBmpVsEg
+
+🛠️ Resources & Links:
+- Ahrefs: https://ahrefs.com/keyword-generator
+- Google AdSense: https://adsense.google.com
+- How I Get Backlinks for My ₹4L/Month Websites: https://youtu.be/HT93qgZ3SAc
+- How I Get 10X More Traffic to My Websites: https://youtu.be/YI4bB5VpYGY
+
+⏱️ Timestamps:
+00:00 - Intro
+00:37 - Who Am I
+01:20 - What AdSense Is & How to Apply
+02:14 - How Long Approval Takes
+02:44 - Fixing "ads.txt Not Found"
+03:50 - Cloudflare Cache Rule
+04:43 - Cloudflare Security Rule
+05:41 - Do All Pages Need Indexing?
+06:00 - Low Value Content Explained
+07:26 - Reason 1: Applying Too Early
+08:12 - Reason 2: No Traffic
+09:15 - Reason 3: New Domain
+10:24 - Reason 4: Thin Content
+10:46 - The Fix: Add a Blog
+12:53 - Expand Home Page Content
+13:28 - Long Tail Keywords
+14:15 - Finding Keywords with Ahrefs
+15:01 - Finding Keywords on Google
+16:10 - Choosing an AI Agent
+18:02 - Blog Prompt for Claude
+19:05 - My Mic & MacBook
+21:19 - Checking the Blog Locally
+21:58 - Home Page Content Prompt
+23:01 - Daily Blog Post Prompt
+24:53 - Deploying the Website
+25:33 - When & How to Reapply
+26:15 - If You Get Rejected Again
+27:26 - AdSense Approval Checklist
+27:44 - Q&A: When to Run Ads
+29:56 - Same Account for YouTube?
+30:50 - AdSense Alternatives
+32:28 - Consent Management Setup
+34:07 - Ad Blocking Recovery
+34:36 - Outro
+
+🏷️ TLDR;
+Google AdSense rejects most new tool websites for "Low value content". The fix: add a blog with 10–20 long-tail keyword posts, build real organic traffic, wait 30 days before reapplying, and give your site time to age. This is the exact AdSense approval process I use for my websites.
+
+Don't forget to SUBSCRIBE for more AI coding workflows
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+Chapter 1: Intro
+[0:00] So you applied for Google AdSense, but you got "Low value content" or "ads.txt not found", or it's been 15 days since you applied
+[0:08] and it still says "Getting ready". Plus, so many of you left comments telling me about all the errors you were getting
+[0:19] with AdSense. And today I'm going to give you the answers and solutions to all those questions in this AdSense masterclass. Today I'm going to tell you
+[0:28] everything about AdSense from A to Z: how to fix all these problems and how to get AdSense approval. Now you might be wondering,
+Chapter 2: Who Am I
+[0:37] who am I, and how can I give you all these solutions? Well, I'm a solopreneur and I have 80+ micro tool websites. And from them I earn around
+[0:46] ₹4 lakh a month from AdSense alone. If you want proof, watch my "0
+[0:52] to ₹4 lakh a month" video. It has around 800K views. In it I've shown you all the proof. You can go check it out fully.
+[1:01] 1 minute, 1 second
+That'll show you whether I'm a credible person or not.
+[1:06] 1 minute, 6 seconds
+Today we'll also add two rules in Cloudflare. And I'll show you live how I reapply for AdSense after making all the fixes. And all these fixes
+[1:15] 1 minute, 15 seconds
+I'm going to do with AI. You just have to follow me, and you'll get AdSense approval. For anyone who doesn't know, through Google AdSense we
+Chapter 3: What AdSense Is & How to Apply
+[1:24] 1 minute, 24 seconds
+put ads on our website. And whenever a user visits our website and sees that ad, we get paid. That's how we earn.
+[1:33] 1 minute, 33 seconds
+And the process to apply is very easy. You simply sign up for Google AdSense and add your website there. After adding it, you simply
+[1:42] 1 minute, 42 seconds
+put this file called ads.txt in your root domain, or if you're using Node.js or similar,
+[1:48] 1 minute, 48 seconds
+in the public folder. Like I've put it here. And after that you verify and apply.
+[1:57] 1 minute, 57 seconds
+It's a very easy process. If you still don't get it, you can watch my "50 LPA" video. I've added chapters there. Go straight to the last
+[2:05] 2 minutes, 5 seconds
+chapter, "AdSense account setup", and you can see the whole process there. I've explained it in full detail. After applying for AdSense, you have to wait
+Chapter 4: How Long Approval Takes
+[2:14] 2 minutes, 14 seconds
+at least 2 to 4 weeks. Only after that can you expect an email about rejection or approval. And yes, your ads.txt
+[2:23] 2 minutes, 23 seconds
+file — always keep it on your website. Don't remove it. I'm telling you this because a lot of people asked me,
+[2:31] 2 minutes, 31 seconds
+"I applied for AdSense but the approval never came. It's been 15 days, 20 days." Wait at least a month, because sometimes it takes 1 to 2 months
+[2:40] 2 minutes, 40 seconds
+for AdSense to reply. There's nothing we can do about that. You just have to wait. Then, after adding ads.txt, a lot of people get the error "ads.txt not
+Chapter 5: Fixing "ads.txt Not Found"
+[2:49] 2 minutes, 49 seconds
+found", even though ads.txt is on our website. So first of all, you have to add ads.txt, and it must be accessible at yoursite.com, or whatever
+[3:00] your domain is, /ads.txt — it must be at this URL. For example, if
+[3:06] 3 minutes, 6 seconds
+my website is realonlineruler.com, then my ads.txt should be at
+[3:12] 3 minutes, 12 seconds
+realonlineruler.com/ads.txt. And if you go to this URL,
+[3:17] 3 minutes, 17 seconds
+the ads.txt snippet AdSense gave you should be exactly the same here. You can see mine is the same. So you have to check that there's no mistake here.
+[3:27] 3 minutes, 27 seconds
+Even one extra space here is a problem. So you have to check it exactly.
+[3:31] 3 minutes, 31 seconds
+How do you do that? Simply copy it from here, go to this URL that you added, and press Ctrl+F or Cmd+F and paste it.
+[3:41] 3 minutes, 41 seconds
+If this whole area gets highlighted, it means everything is correct. You can see mine is all correct too. But still it says "ads.txt not found" here. So
+Chapter 6: Cloudflare Cache Rule
+[3:50] 3 minutes, 50 seconds
+how do we fix this? To fix it, you have to go to your Cloudflare. And of course you must be using Cloudflare. Then go
+[3:57] 3 minutes, 57 seconds
+to your website. Like here I went to Domains, then Overview, then realonlineruler, and here I'll go to Caching. In Caching, go to Cache
+[4:08] 4 minutes, 8 seconds
+Rules, and here you have to add a rule for ads.txt. Simply click Create Rule. Then in the name put ads.txt, or
+[4:18] 4 minutes, 18 seconds
+whatever name you want. It doesn't really matter. Then simply click Custom here, and search for and select URI Path.
+[4:27] 4 minutes, 27 seconds
+Then set it to "equals". After that, write forward
+[4:32] 4 minutes, 32 seconds
+slash ads.txt, then below choose Bypass Cache and save it. Deploy it. So what does this do? Now this URL won't be cached. It will always stay up to date.
+Chapter 7: Cloudflare Security Rule
+[4:43] 4 minutes, 43 seconds
+Then after that we have to go to Security. In Security, go to Security Rules. Then we have to add a rule for ads.txt.
+[4:52] 4 minutes, 52 seconds
+Simply click Create Rule here. Put the rule's name here, whatever you want. Then the same URI Path equals
+[5:00] /ads.txt — enter exactly this. Then go down here and click Skip. After selecting Skip, tick all these boxes.
+[5:11] 5 minutes, 11 seconds
+However many there are, tick them all. Then set this to First here.
+[5:15] 5 minutes, 15 seconds
+Then Status: Active, and Deploy. You have to put these two rules in your Cloudflare. After that, when you go to AdSense, simply
+[5:25] 5 minutes, 25 seconds
+click your URL here. It'll be showing ads.txt here. Just click Update, that's it. As soon as you update, your ads.txt will get sorted. Why isn't mine showing right now? Because my website isn't approved.
+[5:38] 5 minutes, 38 seconds
+If yours is approved, it'll show there. So just do this simple process.
+Chapter 8: Do All Pages Need Indexing?
+[5:41] 5 minutes, 41 seconds
+Next, another question was: "Do all pages need to be indexed for AdSense approval?" No, for AdSense approval all pages don't need
+[5:51] 5 minutes, 51 seconds
+to be indexed. Only your high value page, meaning the one getting the most traffic — only that needs to rank and be indexed. And now let's
+Chapter 9: Low Value Content Explained
+[6:00] get to our main question: the "Low value content" that AdSense gives to
+[6:06] 6 minutes, 6 seconds
+almost every website. And passing it isn't that hard. With what I'm going to tell you today, you'll get AdSense approval within a month or two.
+[6:14] 6 minutes, 14 seconds
+It's nothing to worry about. A lot of people commented here saying, "I'm getting 50 users daily, but I still got the Low value content
+[6:23] 6 minutes, 23 seconds
+error." And Kushal bhai's website is ranking first. So first of all, congratulations, bro. And I read so many comments like this every day
+[6:31] 6 minutes, 31 seconds
+telling me, "After watching your video we're now getting 1,000 clicks, 15,000 clicks." So when you've built such a successful website
+[6:40] 6 minutes, 40 seconds
+after watching my video, it feels really good. And please do comment if you've built something this big, so others know that what I've shared, the value I've provided, actually works.
+[6:54] 6 minutes, 54 seconds
+That's how others will know that what I'm telling you actually works. Otherwise most people don't value what they get for free.
+[7:02] 7 minutes, 2 seconds
+They think everything good is only in paid courses. But those who watch my videos know I don't keep anything paid. I'm giving everyone things more valuable than paid
+[7:10] 7 minutes, 10 seconds
+ones, for free. And yes, if you're still watching the video, comment what your rejection reason was and since when you've
+[7:18] 7 minutes, 18 seconds
+applied. That'll help others. Plus, after doing everything I tell you today, comment how many days it took to get approved.
+Chapter 10: Reason 1: Applying Too Early
+[7:26] 7 minutes, 26 seconds
+So why does this Low value content error come? Let's first understand that. The first reason it comes is this:
+[7:34] 7 minutes, 34 seconds
+I just made a website. It has no traffic. And I applied within the first month. Because of my last two tutorials,
+[7:42] 7 minutes, 42 seconds
+I built the website and applied immediately. And you can see I got Low value content. So if you apply too early without any traffic, you also get the Low
+[7:51] 7 minutes, 51 seconds
+value content error. And this error came to me in May. After that I haven't applied at all. I'll apply again today. I'll show you everything live.
+[7:59] 7 minutes, 59 seconds
+And when the approval comes, I'll post another video. So subscribe to the channel. I keep sharing valuable insights like this. Plus
+[8:08] 8 minutes, 8 seconds
+I also show how to get AI to code for you for free. So the first reason is applying too soon, applying too early. The
+Chapter 11: Reason 2: No Traffic
+[8:15] 8 minutes, 15 seconds
+second reason is traffic. We built the website and no traffic is coming to it. Why does AdSense exist? AdSense exists to earn money
+[8:24] 8 minutes, 24 seconds
+from ads. And when will you earn money? When someone sees an ad. If there's no one to see the ads, why would AdSense approve you? AdSense will also check
+[8:34] 8 minutes, 34 seconds
+whether you have traffic or not. If you don't have traffic, there's no point in approving you. And even if you got approved, what would you
+[8:42] 8 minutes, 42 seconds
+do with that approval? With no traffic, you won't earn anything from that approval. This happened to me. I used to chase AdSense a lot.
+[8:50] 8 minutes, 50 seconds
+And when I got AdSense, I realized the traffic was still the same. 50 people a day, meaning very little traffic. So what was the point of that AdSense?
+[8:58] 8 minutes, 58 seconds
+So don't chase AdSense. Chase traffic. If you have traffic, AdSense will come on its own, because AdSense also earns
+[9:07] 9 minutes, 7 seconds
+from our money. You know it keeps its cut and then pays us. So AdSense wouldn't want to deny approval to a website that has really good traffic.
+Chapter 12: Reason 3: New Domain
+[9:15] 9 minutes, 15 seconds
+The next reason is a new domain. The age of a domain matters a lot. And why? Because a lot of people are now using AI
+[9:25] 9 minutes, 25 seconds
+to make tons of websites. So AdSense has made it quite difficult to get approval starting this year. Not so difficult
+[9:34] 9 minutes, 34 seconds
+that you won't get it at all. But those who just put up anything won't get it. You'll really have to work hard, and AdSense will look at that effort. Only then
+[9:43] 9 minutes, 43 seconds
+will it approve you. They've also added one more factor: your domain should be a bit old. Because domain age builds domain authority. And
+[9:51] 9 minutes, 51 seconds
+domain authority increases your trust with Google, and your rankings get better. In the end you get more traffic. So domain
+[9:59] 9 minutes, 59 seconds
+age is a trust factor. So if you're not getting approval today, there's a very high chance you'll definitely get AdSense approval after 3–4 months. It's happened to me many times that I didn't change anything on the website.
+[10:11] 10 minutes, 11 seconds
+Changed nothing at all. Same website, after 3 months I just pressed the reapply button. And I got AdSense approval. So that's happened to me too. Everything I'm telling you today, I'm telling you from experience.
+Chapter 13: Reason 4: Thin Content
+[10:24] 10 minutes, 24 seconds
+Now the main reason we'll work on right now: too few pages or thin content. What happens is we build a tool website, but
+[10:33] 10 minutes, 33 seconds
+we don't add any content. Or the content is AI generated. So we need to add good content that's helpful to the user. Plus we have very few
+[10:42] 10 minutes, 42 seconds
+pages. Meaning a tool website has just one page. So we need to fix that too. To fix it, we have to add
+Chapter 14: The Fix: Add a Blog
+[10:51] 10 minutes, 51 seconds
+a blog page to our website. And it's not mandatory that you do this. If you're getting approval without it, just apply. Only do this
+[11:00] if you're not getting approved. Because it won't help that much. You won't get much more traffic from it. But still, okay. We're going to do this for AdSense approval.
+[11:08] 11 minutes, 8 seconds
+Whenever I don't get AdSense approval on any website — and yes, I'm talking about after 6 months — I first apply after 3 months. Meaning
+[11:17] 11 minutes, 17 seconds
+I don't apply for AdSense at all in the first month. After 3 months I submit my first application to AdSense. Mostly it passes, because of course
+[11:26] 11 minutes, 26 seconds
+I build traffic over those 3 months and only then apply. Otherwise, if there's no traffic, I know there's no point getting AdSense. So once the website has
+[11:34] 11 minutes, 34 seconds
+decent traffic — decent meaning at least 1,000 people a day — that's when I apply. That's my rule. You don't need to
+[11:42] 11 minutes, 42 seconds
+follow it. Because I've also seen websites of mine with just 10–15 users a day get approved. And if I wait 3 months
+[11:51] 11 minutes, 51 seconds
+and the traffic comes too, and even then my website still isn't getting AdSense approved, that's when I add blogs to my website. Now
+[12:01] 12 minutes, 1 second
+how do we do it? Take our website, for example this one. Here we'll simply add a /blog page.
+[12:08] 12 minutes, 8 seconds
+Right now it doesn't exist. I'll add it live now. And in it we'll write some blogs. And how to write those blogs, I'll explain too. Plus
+[12:18] 12 minutes, 18 seconds
+you have to write at least 10 to 20 blog posts in it.
+[12:24] 12 minutes, 24 seconds
+And don't publish all 20 blog posts at once. Post one blog per day. And stay consistent with it.
+[12:33] 12 minutes, 33 seconds
+Because anyway, if you get a rejection, only reapply after 1 month. In 1 month you have 30 days. Even if you don't do it every day, do 20 in the month.
+[12:44] 12 minutes, 44 seconds
+One a day, then apply. After that you'll get AdSense approval.
+[12:49] 12 minutes, 49 seconds
+Because now we haven't left any reason for AdSense to not approve us. Along with this, you have to do one more thing: on your home page
+Chapter 15: Expand Home Page Content
+[12:58] 12 minutes, 58 seconds
+increase the content. Write good content there. If your content looks a bit AI generated, then write proper content. Or if you
+[13:06] 13 minutes, 6 seconds
+can write it yourself, write it yourself. Or if you can get someone to write it, have them write it. Or you can ask AI to write it for you. Good content,
+[13:13] 13 minutes, 13 seconds
+valuable content. The content must be valuable. Add FAQs here, add everything, and make it long. Really long content. At least 2,000–3,000 words.
+[13:24] 13 minutes, 24 seconds
+Put 2,000–3,000 words of content on the home page. And we've already added 20 blog posts.
+Chapter 16: Long Tail Keywords
+[13:28] 13 minutes, 28 seconds
+After that, apply. But these blog posts — what should we write them about? What should we write on? We have to write these blog posts on long tail keywords. Because long tail keywords are easier to rank for.
+[13:41] 13 minutes, 41 seconds
+For example, "JSON formatter". Okay? Ranking for that would be very hard because there'd be a lot of competition. But at the same time, "how to
+[13:50] 13 minutes, 50 seconds
+format JSON in VS Code" is a long tail keyword. Meaning it's much longer.
+[13:56] 13 minutes, 56 seconds
+Keywords this long are searched by far fewer people. So we need to target keywords like these. And these keywords must be in our niche. Meaning related to our tool. For example, I have a tool called Online Ruler.
+[14:11] 14 minutes, 11 seconds
+I need to find long tail keywords for it. Now how will I find them, and how will I write blogs on them? I'll go to the Keyword Generator tool
+Chapter 17: Finding Keywords with Ahrefs
+[14:19] 14 minutes, 19 seconds
+of Ahrefs. And yes, all the links I'm using in this video, and all the prompts I'll use, you'll find in this video's
+[14:27] 14 minutes, 27 seconds
+description. You can copy-paste them from there. Here you enter your keyword — your website's keyword that you want to rank for,
+[14:36] 14 minutes, 36 seconds
+your main home page tool website's keyword. Like mine was "online ruler". So I'll click Find Keywords, then you'll find a Questions tab here.
+[14:45] 14 minutes, 45 seconds
+We need to make blog posts on these questions, because you can see here we have long tail keywords; these are quite long. And in the Keywords section here,
+[14:53] 14 minutes, 53 seconds
+if you scroll down, you'll find long tail keywords too. That's the first method to find them, because as you can see, we got only a few keywords here. The second method is to simply go to Google and type your keyword.
+Chapter 18: Finding Keywords on Google
+[15:06] 15 minutes, 6 seconds
+After typing the keyword, press space and add "how to" in front. Then add a space.
+[15:11] 15 minutes, 11 seconds
+Then you'll get long tail keywords here too. You can pick from here as well. Then add "what is". "What if" — I added "what if". See, here
+[15:20] 15 minutes, 20 seconds
+you got more keywords. And if you scroll down a bit, you'll find a section here: "People also ask". See, you can get keywords here too.
+[15:29] 15 minutes, 29 seconds
+For example, I added "how to". Then below you'll find more keywords.
+[15:34] 15 minutes, 34 seconds
+And you'll find it right in the first one. Right after adding "how to", you'll get "People also ask". You just have to open these and close
+[15:44] 15 minutes, 44 seconds
+them. As you open and close them, you'll get many more keywords here. Keep pulling keywords from here. And all the keywords you
+[15:52] 15 minutes, 52 seconds
+find should be related. Meaning related to your tool. Don't put in just anything. You only need keywords related to your tool. On each of these keywords
+[16:02] 16 minutes, 2 seconds
+you have to write one blog post daily. Make a list of them. And then publish one blog post daily. And how do you do that? I'll
+Chapter 19: Choosing an AI Agent
+[16:10] 16 minutes, 10 seconds
+show you that too. First, go to your AI. How do you get AI? Just watch any one of our videos. Generally, if you have Claude, you can
+[16:20] 16 minutes, 20 seconds
+use Claude. If you want a free method, a free alternative to Claude, I've put this video here. You can watch this
+[16:27] 16 minutes, 27 seconds
+video, or you can watch this video. In it I've covered five free Claude Code alternatives. Or you can use
+[16:35] 16 minutes, 35 seconds
+Antigravity. And if you can't find it here, go to the playlists and it'll be right here. In this playlist you'll find all the videos.
+[16:42] 16 minutes, 42 seconds
+Watch the latest video. Watch the two or three latest videos. You'll learn which agent is currently working for free.
+[16:50] 16 minutes, 50 seconds
+I'm going to use Claude Code for this video. So I'll show you with Claude Code. The whole process is almost the same for every agent. So simply
+[16:58] 16 minutes, 58 seconds
+I'll open the folder with my website in my terminal here.
+[17:04] 17 minutes, 4 seconds
+Okay? You can also do it in Antigravity. For example, I'll open Antigravity here in this same folder. And you can simply ask Antigravity.
+[17:10] 17 minutes, 10 seconds
+Give it the same prompt. Or you can simply open a terminal here, go to New Terminal, and type claude here. And you can open your Claude here
+[17:18] 17 minutes, 18 seconds
+too. No problem at all. Use it however you like. I use the cmux terminal here. Because look how neat the project management
+[17:25] 17 minutes, 25 seconds
+is here. So that's what I use. And yes, you didn't comment to tell me whether you want my MacBook setup or not. How I set up my terminal,
+[17:34] 17 minutes, 34 seconds
+plus how I manage my MacBook. You can see there's a lot going on on my Mac here. So all of this, plus how I switch tabs so fast
+[17:42] 17 minutes, 42 seconds
+with just one key — all of this I can show you in one video if you want. Just tell me "How I set up my MacBook" and I'll explain everything.
+[17:51] 17 minutes, 51 seconds
+But I can never tell if you actually want it or not. So tell me in the comments, and if you want it, I'll make that video too. After this, I'll
+[17:59] 17 minutes, 59 seconds
+open Claude in this folder, my project folder. Now I'll give it a prompt. I'll tell it: "Add a blog section to my website at /blog
+Chapter 20: Blog Prompt for Claude
+[18:11] 18 minutes, 11 seconds
+and write one blog on the topic of [title]". Then you put in the title. What's the title?
+[18:17] 18 minutes, 17 seconds
+It's the keyword you found. You must have made your list already. So let me check my first keyword here to see what I'll blog about. This
+[18:25] 18 minutes, 25 seconds
+keyword looks really good to me. I'll use this keyword. Do this for your first prompt, the first time you're creating the blog section. You can also do it later, because Claude will see that our blog section already exists.
+[18:39] 18 minutes, 39 seconds
+So later it'll just add one blog. So simply give it this prompt.
+[18:43] 18 minutes, 43 seconds
+What will Claude do after this? It'll create a blog section and also publish a blog inside it. Let me open a new terminal here too. And you'll see
+[18:52] 18 minutes, 52 seconds
+everything large. I've done that for you so you can see everything on your phone screen too. I'll set the scaling here to 720p.
+[19:01] 19 minutes, 1 second
+Otherwise I generally keep it at 4K. But you should be getting the video in 4K.
+Chapter 21: My Mic & MacBook
+[19:05] 19 minutes, 5 seconds
+I make sure my video goes out in 4K. A lot of people were asking which mic I use. I use the Shure MV7+ mic, and it costs around ₹25–30k. I got it for ₹24,000 in a sale.
+[19:19] 19 minutes, 19 seconds
+I've been using it since around 500 subscribers. When I hit 500 subscribers, I was really happy — 500 subscribers!
+[19:27] 19 minutes, 27 seconds
+And I bought this. Because my content was entirely audio based. If my audio isn't good, my content becomes useless, because I don't do face cam. So my entire content is audio.
+[19:39] 19 minutes, 39 seconds
+And please tell me in the comments how my audio sounds to you.
+[19:44] 19 minutes, 44 seconds
+If the audio isn't good, what's the point of it? So share your honest opinions on how my voice sounds in the videos. If you want any
+[19:52] 19 minutes, 52 seconds
+changes, I'll make them. And a lot of people keep asking which Mac I use. I use the MacBook M5 Pro. It has the M5
+[20:01] 20 minutes, 1 second
+Pro chip, 64GB RAM, and a 2TB SSD. It cost me around ₹4 lakh.
+[20:07] 20 minutes, 7 seconds
+But of course MacBook prices have gone up a lot. So now it's ₹5.5 lakh. And I bought it precisely because I
+[20:16] 20 minutes, 16 seconds
+knew prices were going to go up. So I bought it a month before the price hike. And some people asked me which
+[20:23] 20 minutes, 23 seconds
+MacBook they should buy to do all this work. Until this MacBook,
+[20:28] 20 minutes, 28 seconds
+I did all my work on a MacBook Air M2. And I bought that only 3–4 years
+[20:35] 20 minutes, 35 seconds
+ago. Before that I did my work on an Asus laptop that cost 500. So you can do it with that too. You can do it with a ₹20,000 laptop too.
+[20:44] 20 minutes, 44 seconds
+You just need a laptop. The new MacBook Neo — you can do it with that too.
+[20:48] 20 minutes, 48 seconds
+There's no such requirement. People who want to do it even do it on a phone. I have lots of friends doing blogging from their phones. Building websites. Doing everything.
+[20:56] 20 minutes, 56 seconds
+If you want to do it, you'll find a way. But of course a laptop makes it much easier. Around 10x easier to build websites. Before this I used a MacBook
+[21:05] 21 minutes, 5 seconds
+M2. A MacBook Air M2 with only 8 GB RAM. I was running into a lot of problems.
+[21:11] 21 minutes, 11 seconds
+It was lagging and so on. So I got this MacBook, because I also needed to do video editing and there were many other reasons. Anyway, forget all that. Our blog
+Chapter 22: Checking the Blog Locally
+[21:19] 21 minutes, 19 seconds
+page is ready now. In my second terminal I'll type npm run dev. This will open my website on localhost. I'll put this URL in the browser. And I'll check here where it added the blog section.
+[21:32] 21 minutes, 32 seconds
+So you can see the blog section here, at /blog. And you can see the blog section has been added. And you can also see here
+[21:40] 21 minutes, 40 seconds
+that our first post has been published. Let me click on it and show you. So you can see /blog/how-to-use- online-ruler, and it's written a full blog post.
+[21:50] 21 minutes, 50 seconds
+You can tell it to improve this. If something seems off to you, you can have it improved. You can tell it to make the content valuable,
+Chapter 23: Home Page Content Prompt
+[21:58] 21 minutes, 58 seconds
+that it should be valuable. And for the next prompt, give it something
+[22:02] 22 minutes, 2 seconds
+like: "I just got the Low value content error on AdSense. So make the
+[22:12] 22 minutes, 12 seconds
+home page content 2,000 to 3,000 words and make it valuable to the users, so that
+[22:24] 22 minutes, 24 seconds
+I don't get this error again." Add a note here too: "The content should be
+[22:33] 22 minutes, 33 seconds
+of high quality." And yes, if you want this blog post it made to be high value content too, you can tell it: "Edit the content of this blog
+[22:44] 22 minutes, 44 seconds
+post and make it high quality and valuable." Give it this prompt.
+[22:52] 22 minutes, 52 seconds
+What this does is make all of your website's content high value. And it'll understand what we mean, and it'll do whatever it thinks is right
+Chapter 24: Daily Blog Post Prompt
+[23:01] 23 minutes, 1 second
+on the website. So just as I asked it to write a blog post, after doing all this, come back the next day, i.e. tomorrow, and tell it: "Create one
+[23:12] 23 minutes, 12 seconds
+more blog post with high value and rich content, with high quality." In brackets, write
+[23:20] 23 minutes, 20 seconds
+"I got the Low value content error in AdSense" so it understands the context of why we're having it write blog posts. It'll create the blog post accordingly,
+[23:30] 23 minutes, 30 seconds
+with valuable content and rich, high quality content on the topic.
+[23:35] 23 minutes, 35 seconds
+And bring that same kind of keyword. Bring any keyword that seems right to you, paste it here, and send it. After sending
+[23:46] 23 minutes, 46 seconds
+it, simply repeat this for 20 to 30 days. Once you have 10,
+[23:52] 23 minutes, 52 seconds
+20, 30 blog posts, and a month has passed. Meaning, if you posted your first blog post today, apply only after around 30 days.
+[24:03] 24 minutes, 3 seconds
+Don't apply before that. Plus, all the blog posts we publish, we also have to index them in Google Search Console. Let me give it this
+[24:12] 24 minutes, 12 seconds
+message too, so it makes two blog posts right away. So it's done all our work. Let me go check how well it did. Here,
+[24:21] 24 minutes, 21 seconds
+if I go to the blog section, I can see two blogs are already there: "How to use Online Ruler", and then the PowerPoint one we asked for.
+[24:29] 24 minutes, 29 seconds
+And it's added quite a lot of content. And it's interlinked almost all the blogs too. That's really nice. Plus we had it customize the home
+[24:39] 24 minutes, 39 seconds
+page content too. So you can see it's made the content longer. And made it quite valuable too. Like, by adding points and moving things around,
+[24:47] 24 minutes, 47 seconds
+it's made the content really good. Now, like this, for 20 to 30 days I'll publish one blog post on it every day. And how will it get published? Simply I'll
+Chapter 25: Deploying the Website
+[24:58] 24 minutes, 58 seconds
+go to my terminal. Then type npm run deploy. This will deploy my website. And it's deployed. Now I'll refresh
+[25:06] 25 minutes, 6 seconds
+and check. And you can see my blog post is here. And this is running on our main domain. Now let me go to the blog. And all my blog
+[25:15] 25 minutes, 15 seconds
+posts are working. So that's how we add blog posts. Now let's say we've added around 30 blog posts. Let's assume 30 days have passed and
+[25:25] 25 minutes, 25 seconds
+we've added around 20 to 30 blog posts to our website. And of course, a month has passed, so our traffic must have increased too. And now we have to apply
+Chapter 26: When & How to Reapply
+[25:33] 25 minutes, 33 seconds
+again. And of course, don't apply again and again. Because there's a limit on applying too. Meaning if you keep applying quickly and
+[25:42] 25 minutes, 42 seconds
+getting rejected, AdSense even gives you a waiting period of 30 to 60 days. That's why I'm telling you to apply only after 30 days. And how to reapply?
+[25:52] 25 minutes, 52 seconds
+Simply go to AdSense, into the Sites tab. Click the site you want to reapply for. And then simply
+[26:02] 26 minutes, 2 seconds
+tick "I confirm" here and click Request Review. I won't do it right now. I'll first post 30 blog posts over 30 days. Then I'll Request
+[26:11] 26 minutes, 11 seconds
+Review. And after that I'll make a video to show you whether it got approved or not. Then, even after this, say it gets rejected again. Don't stress. Whatever you could do, you've done it all.
+Chapter 27: If You Get Rejected Again
+[26:23] 26 minutes, 23 seconds
+Just wait 3 months. Keep doing your work. As soon as your domain age becomes good in Google's eyes, apply again after 3–4 months, and you'll get it. And I'm saying this from experience. I'm not just talking out of thin air.
+[26:35] 26 minutes, 35 seconds
+I'm telling you all of this from experience. And yes, below this video you'll find the comments. When this video is 3–4 months old, and if you're
+[26:43] 26 minutes, 43 seconds
+watching later, I know my users will have commented below this very video. And yes, whoever is still watching this video, comment
+[26:53] 26 minutes, 53 seconds
+the reason you got rejected and how many days it's been since you applied. Plus, after that, once you've done all the fixes I've shown in this video,
+[27:01] 27 minutes, 1 second
+if you get AdSense approval, comment again below this video saying "I got AdSense approval after following this video",
+[27:10] 27 minutes, 10 seconds
+so that anyone else who comes to watch it can trust that yes, this video really works. Otherwise they won't
+[27:18] 27 minutes, 18 seconds
+know. And yes, like this video so its reach grows and lots more people can comment on it. Now I'll give you my AdSense
+Chapter 28: AdSense Approval Checklist
+[27:26] 27 minutes, 26 seconds
+approval checklist. Take a screenshot of it. Simply follow it and get AdSense approval. Then I'll answer the remaining questions we have. I've already answered this one. We've done ads.txt too.
+[27:39] 27 minutes, 39 seconds
+I answered this one as well. And I've already explained Low value content. This one asks, "Should we run ads after linking AdSense to the
+Chapter 29: Q&A: When to Run Ads
+[27:48] 27 minutes, 48 seconds
+website?" I think they're asking: "I linked it, approval hasn't come, and I put ads up." Don't do that at that stage. Only put ads up
+[27:58] 27 minutes, 58 seconds
+after approval. And if you're asking whether to put ads up after AdSense approval or not — of course! You got AdSense approval for ads, so after AdSense approval
+[28:06] 28 minutes, 6 seconds
+put them up. Next they're asking: "Can we stack multiple websites on the same AdSense?" One person can only have one AdSense. You can't create another AdSense. So all your websites have to go on one AdSense.
+[28:20] 28 minutes, 20 seconds
+And if you're wondering why my AdSense only has two websites — this AdSense is only for showing you. My company's AdSense
+[28:29] 28 minutes, 29 seconds
+is separate. All the websites are on that. I can't show that here. And a lot of people keep asking me, "Tell us your website's name. Tell us your highest
+[28:38] 28 minutes, 38 seconds
+earning website's name." If I told you my highest earning website's name here, it wouldn't stay the highest earning anymore. People would pounce
+[28:46] 28 minutes, 46 seconds
+on it immediately, because when I shared Online Ruler and Font Finder, 100–200 websites popped up after that video. People just started
+[28:56] 28 minutes, 56 seconds
+copying. I'm telling you everything, being fully transparent, but ideas are unique to everyone. That's the main thing, and I can't share it. You'd basically want me to
+[29:05] 29 minutes, 5 seconds
+spoon-feed you, and that's not possible. And it's not a good thing either, because if you work on an idea I've already shared, you'll just fail, because once I share it in a video, 1 lakh, 2 lakh, 8 lakh people watch it.
+[29:19] 29 minutes, 19 seconds
+Imagine how many websites would get made. Even if you build it, the competition will be so high that your website won't even rank. So there's no point in the
+[29:28] 29 minutes, 28 seconds
+end. I'm telling you everything you really need, and on top of that you just have to
+[29:33] 29 minutes, 33 seconds
+apply your own idea, whatever your idea is. Go find it. I'm going to make a video next on how to find ideas. Okay, so of course you'll have to keep
+[29:43] 29 minutes, 43 seconds
+all your websites in one AdSense. There's no other option. But yes, if you're earning really well, you can register a company and get an AdSense
+[29:52] 29 minutes, 52 seconds
+in that company's name. Because a company is a separate entity. So you can do that too. Next, someone asked: "What if we use the same
+Chapter 30: Same Account for YouTube?
+[30:00] AdSense account we use for YouTube?" Of course, the AdSense account is just one.
+[30:05] 30 minutes, 5 seconds
+Keep the same one for YouTube and the same for websites. You can separate them if, say, there's a company account; then you can keep
+[30:14] 30 minutes, 14 seconds
+them separate. For example, if you've set up a company, put your sites on a separate AdSense under it, and keep your personal one for YouTube. This way
+[30:22] 30 minutes, 22 seconds
+both things stay separate and safe. After that, a lot of people were asking me that their account has been disabled and now they
+[30:31] 30 minutes, 31 seconds
+can't apply for a new one. There's no solution for that, because once an account gets banned, you can't create a new account. So there's nothing we can do about that. You'll have to handle it yourself.
+[30:44] 30 minutes, 44 seconds
+This person is asking: "Can we use Adsterra, or is there another ad network
+Chapter 31: AdSense Alternatives
+[30:54] 30 minutes, 54 seconds
+we can use?" You can use Adsterra. But it pays very little. AdSense gives the highest earnings so far.
+[31:03] 31 minutes, 3 seconds
+No one can pay more than that. But there are some premium ones, like Media.net, which pays quite well. There's Ezoic, and Monetag — I don't
+[31:12] 31 minutes, 12 seconds
+use that one much, but Ezoic and Media.net are quite good platforms. You can apply to them, but they only approve you when you have decent traffic. If you have traffic, simply apply to them.
+[31:26] 31 minutes, 26 seconds
+You don't need to use AdSense. So you can use these. There are other ad networks too. You can use those as well. But let me tell you one thing: only if you're not getting AdSense
+[31:35] 31 minutes, 35 seconds
+should you use any of these. For the first year, prefer AdSense, so that
+[31:41] 31 minutes, 41 seconds
+within a year, or with some solution, you get AdSense approval. If you still don't get it, for example, or your account has been disabled, or whatever your reasons are, then you can use all these ad networks.
+[31:55] 31 minutes, 55 seconds
+Adsterra, Media.net, Ezoic. I think Google itself provides AdSense ads, and Media.net has very premium ads. But
+[32:03] 32 minutes, 3 seconds
+the thing is, both of these only approve sites with really good traffic. So just apply and see. If you get approved, that's great.
+[32:12] 32 minutes, 12 seconds
+After doing all this, keep in mind: if you're applying for AdSense and you're thinking, "Okay, until I get AdSense I'll use these" —
+[32:20] 32 minutes, 20 seconds
+don't do that. When you apply for AdSense, none of these ads should be on your website. Only then apply. Otherwise you definitely won't get AdSense
+Chapter 32: Consent Management Setup
+[32:28] 32 minutes, 28 seconds
+approval. So do all this last. And yes, once you've got AdSense approval, after that, in Privacy & Messaging,
+[32:36] 32 minutes, 36 seconds
+the consent management — you must set it up. Without it, your AdSense ads won't run and you'll run into a lot of trouble. So simply go to AdSense
+[32:46] 32 minutes, 46 seconds
+and click Privacy & Messaging. Then simply create both the European one and the US one here. Okay? Let me create one
+[32:55] 32 minutes, 55 seconds
+and show you. You have to create both, though. Here, after clicking Create, choose Create US Message, then click Select Sites here.
+[33:05] 33 minutes, 5 seconds
+Then select your website. Okay? Confirm here. After confirming, simply publish it here. After publishing it — let me just show you. Select Sites — here I clicked Publish.
+[33:18] 33 minutes, 18 seconds
+You can see "Missing logo" showed up. What do we do for this?
+[33:23] 33 minutes, 23 seconds
+Write the site name here: Real Online Ruler, and save. Add a logo. The
+[33:30] 33 minutes, 30 seconds
+logo we made — the favicon — add it here. After adding the logo, simply publish and it'll be published. Then we have to add the European one. For that, go to Create here. Click Create Message.
+[33:44] 33 minutes, 44 seconds
+Do the same thing. Select Sites: Real Online Ruler, confirmed. And add the same logo here and simply publish it. And here in Consent,
+[33:54] 33 minutes, 54 seconds
+turn off "Do not consent". Both of these should be off. That's it, then directly publish it. It'll be published. I showed this in my last video
+[34:03] 34 minutes, 3 seconds
+too, so people probably already know — in the Font Finder AI video. I explained it there. After this, you can also set up Ad Blocking Recovery here.
+Chapter 33: Ad Blocking Recovery
+[34:11] 34 minutes, 11 seconds
+What this does is, if someone uses an ad blocker, they see a small message saying "Please allow ads on our website". For this too, simply click Create.
+[34:19] 34 minutes, 19 seconds
+Same process. Everything is the same. Select Sites, select it, and publish. Simple. For this one I don't think you even need to select anything. There's Custom Choice. If you turn it on here — just leave Custom Choice off here.
+[34:32] 34 minutes, 32 seconds
+And click Publish here. It'll be published. So that's our consent management done too. That's all for today's video. Comment and
+Chapter 34: Outro
+[34:41] 34 minutes, 41 seconds
+tell me which topic you want for the next video. I'll make that video. See you in the next video. Until then, keep compiling the future.

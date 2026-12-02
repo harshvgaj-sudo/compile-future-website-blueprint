@@ -1,0 +1,169 @@
+VIDEO #25: 🔥 [NEW] shadcn create - Build unique websites with shadcn new ui + Google Antigravity (HINDI)
+URL: https://www.youtube.com/watch?v=S8CAJ_o6e9M
+Published: 2025-12-16 | Duration: PT8M42S | Views: 1349 | Likes: 33 | Comments: 10
+Caption Tracks Available: English (en, manual), Hindi (auto-generated) (hi, auto)
+Transcript Track Used: English (en, manual)
+Tags (32): shadcn create, react shadcn, shadcn react, shadcn update, shadcn cli, shadcn, shadcn new feature, shadcn ui react, react shadcn ui, shadcn react js, vite shadcn, shadcn vite, learn shadcn, shadcn cline, shadcn chart, shadcn new update, new shadcn update, shadcn ui, shadcn v4, shadcn v0, shadcn course, shadcn colors, shadcn charts, shadcn cursor, shadcn update 2025, new shadcn, shadcn mcp, shadcn vue, shadcn crash course, shadcn ui form react, shadcnui, shadcn 2025
+------------------------------------------------------------------------
+DESCRIPTION:
+In this video, I explore the game-changing shadcn create update and pair it with the power of Antigravity AI to build a stunning, modern website from scratch. See how the new "create" command lets you instantly customize your UI’s look and feel (styles like Vega, Nova, and Lyra) and how Antigravity AI acts as an autonomous agent to handle the heavy lifting of coding and configuration.
+
+If you're looking to speed up your web development workflow in 2025, this combination of AI agents and the latest Shadcn features is a must-watch!
+
+📌 In this video, you will learn:
+- The New "Shadcn Create" Command: How to use the latest Shadcn update to bootstrap projects with custom visual styles (Vega, Nova, Maia) and base colors instantly.
+- Antigravity AI Workflow: How to use Antigravity's "Agent Manager" to plan, execute, and build your UI autonomously.
+- AI-Driven Development: Watching the AI handle terminal commands, component installation, and code generation.
+- Rapid UI Prototyping: Going from a simple prompt to a fully functional React/Next.js interface using Tailwind CSS and Shadcn components.
+
+🛠️ Tools & Technologies Used:
+- Shadcn UI (New "Create" Update)
+- Antigravity AI (Google's Agentic IDE)
+- Next.js & React
+- Tailwind CSS v4
+
+🔗 Useful Links:
+Shadcn Documentation: https://ui.shadcn.com
+Antigravity AI: https://antigravity.google
+
+⏳ Timestamps:
+00:00 - Introduction to Shadcn Create
+00:50 - Designing Your UI Theme
+01:43 - Exploring Styles (Vega, Nova, Lyra)
+02:52 - Initializing the Project
+03:34 - Using Antigravity AI
+04:43 - Testing the Initial Build
+04:56 - AI Planning Mode
+06:14 - Generating Code with Gemini 1.5 Pro
+06:54 - Autonomous Browser Testing
+08:13 - Final Result & Dark Mode Fix
+
+👇 Don't forget to LIKE, SUBSCRIBE, and hit the BELL icon for more web dev tutorials!
+
+#ShadcnUI #AntigravityAI #WebDevelopment #AIcoding #NextJS #ReactJS #TailwindCSS #FrontendDevelopment #SoftwareEngineering #AIWebBuilder
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] So hey guys Shadcn has introduced a new feature which is Shadcn
+[00:05] Shadcn Create As you know that Shadcn is the best and popular UI
+[00:09] It is a library that gives us full control over our components and currently has 103
+[00:14] stars, so it's a very popular UI component library, but it has a
+[00:18] The problem is that all the websites that use Shadcn have some similar C.
+[00:23] It looks like this. Every website you visit will look something like this. So its version is now called Shadcn.
+[00:29] has brought it in. And in this you can see that you can customize your entire project.
+[00:33] Yes. And accordingly it will create the config for you. It will create a template for you.
+[00:37] And you can customize anything here. And you can see all of these here.
+[00:42] The UI changes automatically, so you'll use the same UI throughout your project.
+[00:46] So today I will make a full project using this and show you how to
+[00:50] You need to go to the Shadcn home page. You will find a Create button here.
+[00:54] You just have to click on it. And here you'll find the introduction to Build Your Own.
+[00:59] Shadcn UI. You just need to click on Get Started here. This is your
+[01:02] Next is compatible with the Next.js 15 and v0. You can find a preview here.
+[01:07] You can preview your theme from the left side.
+[01:11] You can change these components as well. You can chat with v0 here.
+[01:16] You can reverse it here. So this is just for previewing and you'll see it on the right side.
+[01:19] I'll find the presets here. You can see how each one looks here.
+[01:23] Yes. These are prebuilt. So, they have five presets. You can also choose any of these.
+[01:27] You can choose. But we'll make our own. So, for that, we have to go to the components.
+[01:31] on the library. We don't want to select anything here. You use the Radix UI,
+[01:35] So select the Radix UI. If you use the Radix UI, you can choose the Radix UI.
+[01:39] Yes. I personally like the Radix UI, so I'll choose that. Then here
+[01:43] Come in style. In style, you have Vega, Nova, Lyra, Maia.
+[01:48] You'll find everything. You can read the description here about Vega.
+[01:52] It's classic. The Lyra is boxy and sharp. You can see it here.
+[01:56] The boxy style is gone. And the one I have is compact. You can see the spacing.
+[02:00] It's a little compact. So I liked the Lyra. It's a little boxy in style.
+[02:04] It comes. Then you need to select the base color here. Stone, Zinc, Gray.
+[02:09] I personally like zinc. So, I chose zinc. You can choose your theme here.
+[02:12] Yes, you can choose indigo, or green. I'll select indigo here.
+[02:17] I'll take it. Then you'll find the icon library. I use Lucide. So I
+[02:21] I'll stick with Lucide. You can also use Tabler Icons here. Huge Icons
+[02:24] You can also use . But I prefer Lucet. Then you can choose the font here.
+[02:28] I'll leave any font I enter here. Then you can also customize the radius.
+[02:32] Yes. But our radius is already customized to our boxy style.
+[02:36] I'll leave it as the default. Then you get the menu ascent option here.
+[02:40] Here you have your set and bold. Then you can also try random here.
+[02:44] I'll keep shuffling through these options. Now that we've decided on our theme, we need to
+[02:48] Click here to create a project. You can also share it here.
+[02:52] The link will be copied. And if you share it with someone, they can go to this link and see this same UI.
+[02:56] But we'll click Create here. And you can see three here.
+[03:00] I'll get options. So, I'll choose NextJS here. And here I go.
+[03:03] I select Close. And I copy it here. So this is the command we need to use in Terminal.
+[03:07] I've got to run it. You can copy it from here as well. Now let's return to our terminal.
+[03:11] And paste this command here and press Enter.
+[03:15] You need to type the name of your project here. So, I'll type "Shadcn UI."
+[03:19] I was having some issues with build here. So I just used npm here.
+[03:23] I'm doing this. And you can see this will initialize our project. Today I'm
+[03:27] I will show you how to create a complete project from AI.
+[03:31] You can create one. You just need to select your theme from here. Then, I'll use
+[03:34] I'll do Antigravity. So the video on Antigravity is already on our channel.
+[03:39] It's already out. You can go and see it. I've mentioned where you can get it for free.
+[03:43] How can you get the coding done right now? And Google recently made several updates to it.
+[03:48] And now it also includes the Opus model, which is one of the best for coding.
+[03:52] This is the best model. So I'll show you the coding right now.
+[03:56] I've created the template. Now I'll do the Antigravity here. In Antigravity,
+[04:00] I'll open it. And you can see this is your entire project, which was given to us by Sadashian.
+[04:04] I've created it. Here I've selected the Claude Opus model of Antigravity.
+[04:09] But as you know Gemini 1.5 is very good for front end. Use Opus for back end.
+[04:13] I do. But I get the planning done through Opus because it's a great planner.
+[04:17] That's great. So here I have it in the Antigravity settings.
+[04:20] Request review so that this plan doesn't automatically proceed. And I'm going to put the model here.
+[04:24] I'll change it after it creates the plan. So I call it create a two
+[04:28] App using the Shadcn theme already in this template. Before we print it, we
+[04:35] Let's see how this project looks. So, let me run it here with npm.
+[04:39] Install and npm run dev and we'll see what it provides.
+[04:43] Initially. So it looks something like this. Here I can select the role.
+[04:48] Yes. We can see the dialogue. It doesn't have a dark mode. So I'll tell it to add
+[04:52] A toggle to dark mode. And I've selected planning here. So this is the first
+[04:56] Plan will generate a plan for us. Then we'll select it here.
+[05:01] The code model of the front end, which is the Gemini 1.5 Pro, we will proceed with it next. So this
+[05:06] Let's start planning now. This is our project analysis. If you
+[05:09] There is a Google One AI Premium plan that Jio is offering for free in India.
+[05:14] Or if you're a student, you can get it for free. If you like the video,
+[05:18] If you want it, let me know in the comments. I've already taken that plan. And with it, we'll be able to get this Antigravity plan.
+[05:23] Gravity offers more limits compared to Google's free plan.
+[05:27] He. He hasn't planned it. So I guess I'll have to tell him first.
+[05:31] Create a plan first. I reject all changes here. Then one
+[05:35] Let me open a new one. Create a plan first, then proceed. So this is directly coding.
+[05:41] He was starting to do it. So I told him to make a plan first. Then we'll start coding.
+[05:45] I'll do it. So I've got two Antigravity plans. One for me as a student.
+[05:48] I got it because of this and Jio gave me one. So if its limit is exceeded
+[05:53] If it goes away, my limits usually come back within 5 hours. But I can access my account from here.
+[05:57] I'll change my account and use the 2X limit. So, for now, I'm just sticking to this.
+[06:02] I'm coding because it's free. And I've paused the cursor right now.
+[06:06] So this is what my code does. And we can see that it has done our
+[06:10] The plan has been created. The Proceed button has been clicked. Now we need to change the model.
+[06:14] Because the Gemini 1.5 Pro has a very good UI, I'll change the model here and proceed.
+[06:18] I'll click. And this will start building our app. And here, generally speaking,
+[06:24] It requires a lot to accept this. So, I'm going to change it from here.
+[06:27] I'll do it. Always proceed and the app will automatically be created. So, we'll see you when it's done.
+[06:32] The app will then be created. And you can see it has created our project.
+[06:36] It even started it up. And it probably encountered a bug, so it started doing something again.
+[06:42] So that completes the project. I'm here.
+[06:45] I'll select Accept All. And it's telling me to test it now. So you
+[06:49] Do you know that a new feature has come in Antigravity which we can preview.
+[06:54] And it itself controls our entire browser and sees that
+[06:57] Is the project working properly? So let me call it Run the Project.
+[07:01] And check if the project is working. So now what this will do is it will first
+[07:07] The project will run and open in the browser. Once opened, it will appear everywhere.
+[07:11] Clicking it will check if the project is running. So, it will open the browser here.
+[07:15] It launched automatically. And now it will do everything automatically. It will open the browser.
+[07:19] And now it will go to localhost 3000. And you can see it's gone to localhost.
+[07:24] Host 3000. And now it's going to try something. Let's see what it does.
+[07:28] And when you see this blue outline, it means it is controlling
+[07:32] This is your browser. And look, this blue thing is doing all this.
+[07:36] The AI ​​is doing it. My cursor is here. And here it added a new task.
+[07:41] And this dark mode is also working now by clicking on it.
+[07:45] It's saying that the agent needs your input and returns it to the agent. Meaning, it did all the testing.
+[07:49] And here it will give us a walkthrough of everything and show us how it's going.
+[07:54] How are things going? I'll confirm it here. He's done everything.
+[07:58] I've extracted the elements. So, if the dark mode isn't working,
+[08:01] It has identified that dark mode isn't working. So now it's going to fix it.
+[08:05] He's doing it. So guys, he's completed his analysis. We'd also like to see it.
+[08:09] We're asking how our app is performing. And it recently added dark mode.
+[08:13] Fixed it. Let's check. Yes, dark mode is also working properly. And now we
+[08:17] Let's try adding a task. Task One. Oh, yes. So this is being added and completed.
+[08:22] It's also being marked. Yes. So it's doing its full work. Yes. So it's doing its full work.
+[08:27] And it's done quite well. And you can see it's kept the theme the same.
+[08:30] just like we described it. So it will keep the theme of the whole project the same as
+[08:34] We did the configuration in Shadcn. So guys, that was all for today's video. See you!
+[08:38] We're in the next video. Until then, keep compiling the future.

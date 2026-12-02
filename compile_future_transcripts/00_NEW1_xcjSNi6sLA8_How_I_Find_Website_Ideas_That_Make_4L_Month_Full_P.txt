@@ -1,0 +1,377 @@
+================================================================================
+VIDEO: How I Find Website Ideas That Make ₹4L/Month (Full Process)
+URL: https://www.youtube.com/watch?v=xcjSNi6sLA8
+Published: 20261120 | Duration: 21:26 | Views: 25279
+Tags: website ideas, website ideas to make money, how to find website ideas, tool website ideas, micro tool ideas, micro saas ideas, low competition keywords, keyword research, long tail keywords, search intent, ahrefs keyword generator, google trends, make money with websites, ai website ideas, earn with ai, adsense, claude code, compile future
+--------------------------------------------------------------------------------
+DESCRIPTION:
+Can't find website ideas? Here's my full process to find website ideas that make money: 4 places I find ideas, the 5 checks I use to validate them, and how I pick the ones worth building with AI.
+
+So many of you asked "bhai, ideas kaise find karte ho?" and "every idea already exists". In this video I answer all of it: DO intent, search demand in Ahrefs and Google Trends, AI Overview keywords to avoid, the easy-KD trap, long-tail keywords, and how to use AI the right way. This is the exact workflow behind my 100+ micro tool websites.
+
+📥 What You'll Learn:
+- The 5 checks: DO intent, demand, weak top 10, AI Overview, build in 1–2 days
+- Where to find ideas: your own problems, Google autocomplete, big tool sites, Reddit & Quora
+- How I grow from 100 → 1,000 → 10,000 search-volume keywords with backlinks
+- Why "easy KD" isn't always easy (branded keywords)
+- How to beat a tool that already exists
+- Why you should never share your idea
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://tothe.app/CFyt
+📸 Instagram: https://tothe.app/CFig
+🧵 Threads: https://tothe.app/Threads
+𝕏 X (Twitter): https://tothe.app/CFx
+✈️ Telegram: https://tothe.app/CFtg
+💬 WhatsApp: https://tothe.app/CFwa
+
+▶️ Playlists:
+- Earn with AI: https://www.youtube.com/playlist?list=PLal4oyrZYArSJNLkFookackDloK60bHdF
+- AI Token Saving Tricks: https://www.youtube.com/playlist?list=PLal4oyrZYArQzGMmHawjpmMwya49eL7I9
+- Code With AI FREE: https://www.youtube.com/playlist?list=PLal4oyrZYArT6jsniWUMppk-R1oAxdPlf
+
+🚀 Featured Videos:
+- 0 Jobs to ₹4L/Month The AI Business That Changed My Life: https://youtu.be/tDeLeyPvZn0
+- Use Claude Code FREE UNLIMITED: https://youtu.be/VwW-VcWdPSA
+- Claude Code Tutorial (2026): https://youtu.be/vGx5Y_gSEO0
+- Open Source Claude Code Alternative: https://youtu.be/B7wYBmpVsEg
+
+🛠️ Resources & Links:
+- Ahrefs Keyword Generator: https://ahrefs.com/keyword-generator
+- Ahrefs Traffic Checker: https://ahrefs.com/traffic-checker
+- Google Trends: https://trends.google.com
+- Autocomplete words to try: calculator, converter, generator, checker, maker, online, free
+- Reddit search: "your keyword" site:reddit.com (or site:quora.com)
+- AI prompt: Here is my keyword list. Group it. Find DO intent.
+- My backlinks video: https://youtu.be/HT93qgZ3SAc
+
+⏰ Timestamps:
+
+00:00 - Why Finding Ideas Is Hard
+01:22 - Branded Keywords & Intent
+02:30 - The 5 Checks: DO Intent
+03:40 - AI Overview Keywords
+05:17 - Read vs Do (BMI Example)
+06:01 - Check Demand in Ahrefs
+06:28 - My 100 → 1K → 10K Strategy
+07:41 - Google Trends for New Keywords
+08:20 - Place 1: Your Own Problems
+10:17 - Provide Value, Not AdSense
+14:46 - Place 2: Google Autocomplete
+15:36 - Place 3: Big Tool Sites
+16:43 - Place 4: Reddit & Quora
+17:23 - Go Long Tail
+18:02 - The Easy KD Trap
+18:59 - "The Tool Already Exists"
+19:36 - Use AI the Right Way
+20:37 - Never Share Your Idea
+
+🏷️ TLDR;
+Finding website ideas is the hardest part, so here's my full process. Find ideas in your own problems, Google autocomplete, big tool sites and Reddit. Then validate every idea with 5 checks (DO intent, demand, weak top 10, no AI Overview, build in 1–2 days) before building it with AI.
+
+Don't forget to SUBSCRIBE for more AI coding workflows
+--------------------------------------------------------------------------------
+TRANSCRIPT:
+[00:00] So guys, in my old viral videos I already told you how I use AI
+[00:04] to build my own projects and earn from them. But all of you kept
+[00:08] commenting, "Bro, how do you find ideas?" Honestly guys, finding ideas
+[00:13] was really hard for me too. But I've built a workflow that I use
+[00:16] to filter ideas, find them, and validate them.
+[00:21] Only after that do I work on an idea, so that my chances of success
+[00:25] are as high as possible. Of course, we can't know in advance
+[00:30] whether our website will work or not. But we can definitely raise the probability.
+[00:34] And I've got so many comments on past videos saying, "Bro, make a video on ideas."
+[00:38] So today I'm going to clear all your doubts. The most common
+[00:43] question is, "I can't find ideas." I'll clear that up today for sure.
+[00:46] The second most common question I get is, "Every idea already
+[00:50] exists." Meaning there's already a website for every idea. So guys, so what?
+[00:54] We just have to make our website better than theirs. Then we'll start ranking above them.
+[00:59] And of course, when we ask AI for ideas, it gives very generic
+[01:03] responses. I agree with that myself. Today I'll show you how to use AI
+[01:07] properly for this. And a lot of people were also asking, "Bro, the
+[01:11] keyword difficulty in Ahrefs is really low, but the volume is 100K." So guys,
+[01:16] maybe you found a golden keyword that'll change your luck.
+[01:22] But it could also be a branded keyword. For example, if you go to Google
+[01:26] and search "Apple", of course the person will go to Apple's website.
+[01:30] If you search "iPhone", they'll go to the iPhone website. We have to look at the keyword's
+[01:34] intent: what does the person searching it actually want? If it's
+[01:38] a branded keyword and they want to go to that website, we won't
+[01:42] work on it. Of course we can't build Apple's website, and even if we did,
+[01:46] who would come to our site? Because the user intent of that search is that
+[01:51] they want to go to Apple's website. Get it? So we have to filter
+[01:55] keywords like this too. I'll tell you everything today, don't worry. A to Z. After this video
+[02:00] you won't need to watch any other video. So first, I'll tell you seven
+[02:03] places. Seven places where you can find your ideas.
+[02:08] Then after that I'll give you a five-point checklist to
+[02:12] filter your ideas. And after that I'll show you how to shortlist
+[02:16] the best ideas you should work on. So first, let me tell you the checks,
+[02:21] the five checks I use to validate an idea,
+[02:25] whether I should work on it or not. So first,
+[02:30] you have to see its DO intent. Now what is DO intent? What do people
+[02:35] want to do when they search that keyword? For example, they want to convert a file,
+[02:38] they want to calculate something, or they want to generate something. We
+[02:43] only work on keywords that have a DO intent. Meaning they come to our website,
+[02:48] interact, and leave after doing something, not just reading. And
+[02:54] we only target keywords where people come to convert, calculate, generate
+[02:58] or do some task. Then after that we check the demand:
+[03:03] how much demand does it have per month, what's its search volume. Today I'll also
+[03:08] show you Google Trends and the Ahrefs keyword tool.
+[03:13] Then after that you have to check the top 10 results on Google, and see whether
+[03:16] they're weak or good. If they're already really good websites and you
+[03:21] can't do better than them, don't build your website on it. You just have to check
+[03:26] whether they're old, running an old UI, slow, and look really ugly.
+[03:30] If that's the case, and you think you can build a better
+[03:35] website and give better features, only then work on that idea.
+[03:40] Otherwise don't. Then after that comes the main point. The main point is that AI
+[03:45] Overview has arrived on Google. For example, if I search on Google
+[03:48] "how to lose weight", you'll see an AI Overview shows up for this keyword. So guys,
+[03:53] the person won't even go to our website. Get it? They got their answer
+[03:57] right here. So don't work on a website whose main purpose
+[04:02] the AI Overview already completes. We want to build websites where
+[04:06] something gets converted, a file gets converted or uploaded, or the person
+[04:12] comes to our website and interacts, and then gets a result. A tool,
+[04:17] a generator. So we don't work on AI Overview keywords at all. So
+[04:21] search it and check for sure: if the job of that keyword, or
+[04:27] its answer, is already given by the AI Overview, then we don't work
+[04:31] on that keyword. Then after that, the website shouldn't be too big. For
+[04:34] example, you built a whole startup and it takes you a month
+[04:38] to build. Guys, we can't spend that much time on it. We're already
+[04:43] doing a job or some other work. So we have to find an idea
+[04:47] that's small. Built with Claude Code in a day or two, and launched too.
+[04:51] Because we need to launch at least five or six websites a month. I launch at least
+[04:55] 10 websites a month. That's why my posting frequency on YouTube
+[04:58] is pretty low. Because I already have so many websites. I'm managing
+[05:02] 100+ websites. So posting on YouTube gets pretty
+[05:06] difficult for me. But I'm managing it, and soon I'll bring a video every
+[05:09] week. So we have to pick ideas that get built in one to two,
+[05:13] or four or five days, a week max. It shouldn't take
+[05:17] longer than that. Then after that, read versus do. I already told you, guys,
+[05:21] it shouldn't be a keyword where the AI Overview just answers it. Like
+[05:25] "what is BMI?" If we search this on Google, the AI Overview will tell us
+[05:30] what BMI is. But instead we can build a BMI calculator.
+[05:35] Of course AI can calculate BMI too. But generally people will prefer
+[05:40] a website. They'll enter their weight and interact. Enter weight, enter
+[05:45] height. Then change units: centimetres, inches, feet and so on.
+[05:51] Get it? That was just one example. So work on keywords like this. Then
+[05:56] after that we check the demand, how much demand it has. Now how do we
+[06:01] check demand? It's simple. Go to the Ahrefs Keyword Generator.
+[06:06] Click the first website. Enter your keyword, for example "BMI
+[06:10] calculator", and press Enter. Then you'll get its search volume.
+[06:15] For example, you can see here it has 1 million search volume. Meaning it's
+[06:19] searched a lot. And of course we won't target this,
+[06:22] because we target 1,000, 10,000, that range. But how do we know
+[06:28] which one to target? Guys, at the start I targeted 100. Then
+[06:31] after that I'll go to 1,000. Why? Because once my 100 website starts ranking,
+[06:35] I'll move to the 1,000 one. Then I'll target 1,000 keywords.
+[06:40] How will the 1,000 ones rank? Because I'll put this 1,000 website's
+[06:45] backlink on the websites that already rank for 100 keywords,
+[06:49] the ones I worked on earlier. Get it? That's how I keep growing. That's how
+[06:53] I built my whole empire. I started with 100. When the 100 ones
+[06:58] started ranking really easily, because guys, nobody touches these, the search
+[07:02] volume is so low. So I ranked here first. Then I upgraded to 1,000.
+[07:06] To rank for 1,000, I used the 100 websites, because those
+[07:10] were already ranking. So I built the new website's backlinks on the 100
+[07:15] ones. Then after that I moved to 10,000. Then after that I built backlinks on both of these,
+[07:19] the 1,000 and 100 ones. That's how you upgrade. That's how you grow.
+[07:24] And if you don't understand backlinks, I've simply put out a full
+[07:27] 20-minute video on backlinks. Go watch that one. So here
+[07:32] target 100 or 1,000. Whatever level you're at, just target
+[07:37] accordingly. And make sure the keyword difficulty is easy or medium. And
+[07:41] you can also use Google Trends. For example, a keyword that just came out,
+[07:44] like GTA 6 just launched. The Ahrefs tool won't have much data
+[07:48] on new keywords. For example, when PUBG was renamed to BGMI, BGMI
+[07:53] wasn't a word at all. It wasn't a keyword at all. So in that case you can check
+[07:56] Google Trends. Just search "Google Trends" on Google. Then
+[08:00] you'll get a website. Go there. Then simply put "BMI calculator" here
+[08:04] and hit Explore. Then you can see here you get the search
+[08:07] volume, which months get the most searches and which months
+[08:11] don't. Set it to past year here, or past three months,
+[08:15] whatever data you want to see, you can check it there. And you'll get all
+[08:20] its details here. Now let's get to the main thing: how do we
+[08:24] find ideas? Where will we get all these ideas? We learned how to verify. But now,
+[08:28] how do we find them? Guys, the biggest websites I'm running,
+[08:32] their ideas came from my own problems. I've noticed a pattern:
+[08:37] the websites I build for myself are the ones that work. And the ones I build after research
+[08:41] work sometimes. Some of them work. But most of them
+[08:46] don't. And guys, I'm the kind of person who keeps trying lots of fields.
+[08:50] I never sit idle. First I became a developer. Then I
+[08:53] became a solopreneur. Then I did affiliate marketing. Now I'm doing content creation.
+[08:58] Recently I've started trading too. So you see, I keep
+[09:02] exploring lots of fields. Now what happens with this? Guys, every
+[09:06] field has its own problems. For example, when I was in developer life,
+[09:11] I ran into developer-related problems. Lots of problems.
+[09:14] So I built tools for them. They worked. After that I started affiliate marketing.
+[09:19] In affiliate marketing I ran into lots of problems. Because an affiliate
+[09:22] marketer runs into lots of problems. So I built websites for those. Then
+[09:26] after that, now I'm doing content creation. Content creation is going so viral
+[09:29] these days, so many people are doing content creation. So now I'm a
+[09:32] content creator myself. I'm a YouTuber myself now. So now I have to solve
+[09:36] my own problem. What happens then is that other YouTubers' problems get solved too.
+[09:40] And they'll start using my website. So you see, you have to explore.
+[09:44] The problems you run into in your own field, or the things you search
+[09:50] for. For example, if you run a shop, you'll know more than me
+[09:56] about that field and its problems. So build websites on those problems.
+[09:59] Because local shop owners, or small local businesses,
+[10:06] keep running into lots of problems. Build a website for them, and if possible,
+[10:10] bro, go pitch them personally. Just send them a subscription model straight away. No need for ads,
+[10:14] no need for AdSense. Get it? You have to find
+[10:17] problems. And the biggest lesson I learned: provide value. I
+[10:21] was watching a reel of a millionaire, and he said one good thing
+[10:27] that solved 90% of my problems. He said, "When you walk
+[10:32] into a room with lots of people, find their problems.
+[10:36] Find a solution to their problems. Don't focus on how I'll
+[10:41] earn. Just solve their problems. Then watch, the money comes on its own."
+[10:46] Because what did I do before? Guys, I hadn't even built the website, and I
+[10:49] started thinking about AdSense first: I need AdSense approval, I need AdSense
+[10:53] approval. I tried a lot, guys. At the start, on my very first website,
+[10:56] I tried so hard to get AdSense approval. There was no traffic,
+[11:00] zero, but I wanted AdSense approval because I wanted to earn. AdSense
+[11:04] approval is really hard. I got it. I kept at it for 6 months and got it. Now
+[11:08] what do I do with the AdSense approval? There's no traffic at all. And it's
+[11:11] not earning anything. Get what I'm saying? Now provide value. Because suppose
+[11:16] I had traffic and no AdSense, guys, so many people email me saying
+[11:20] "give me a backlink, take $1". People pay $, ₹10,000 per backlink, bro.
+[11:24] If your website ranks well, you don't even need AdSense. Lots of
+[11:28] people ask to do guest posts. Lots of people just say,
+[11:32] "just put up my banner, and take this much every month." So you see, bro,
+[11:36] what we have to focus on? We don't focus on AdSense. We focus on
+[11:40] building value. We have to provide real value to users. If you
+[11:44] focus on providing value, your earnings will start on their own.
+[11:48] You won't even notice. The websites I build now, I don't build them from an earning
+[11:51] point of view at all. I just provide value. Is my
+[11:55] website actually solving a problem? Because at the end I'm solving
+[11:59] my own problem. I use my own websites so much.
+[12:01] Because guys, I have so many problems in my life. My website
+[12:05] solves my problem. So I think, why keep the website only on my local machine?
+[12:08] I'll just launch it. Other people's problems will get solved, and
+[12:12] I'll earn a little too. And if I don't, so what? I'm using it
+[12:16] anyway. So guys, that was the mindset. You have to carry this mindset. I'm telling you
+[12:20] this because in the comments I see people going after AdSense and stuff.
+[12:24] "Not getting AdSense. Not getting AdSense." Guys, build the traffic
+[12:27] first. Then think about AdSense. A couple of people are even saying, "Bro, you didn't put AdSense on
+[12:31] Real Online Ruler." Bro, why would I put AdSense on it? I don't
+[12:36] need to put AdSense on it. Plus there are lots of other reasons too
+[12:39] why I'm not putting AdSense on it, which I can't tell on YouTube. So guys,
+[12:43] understand this: don't focus too much on AdSense. First provide value. Find
+[12:48] ideas. Build a bunch of websites. Get them ranked. Then build more
+[12:53] websites. Then interlink them with backlinks. And like that, build millions
+[12:58] of traffic. Bro, the money will come on its own. You might not understand this
+[13:03] right now. But you will later for sure. Because I'm saying this from experience. And a few
+[13:07] people were even saying, "Bro, do you even earn ₹4 lakh a month or not?" So
+[13:12] guys, what can I even say here? I only showed my AdSense earnings.
+[13:16] It makes me laugh, honestly, people asking for proof, saying, "Bro,
+[13:20] no, he doesn't even earn. He's fooling us." Bro, that's only my
+[13:24] AdSense earning. That's the earning from just one income source. Just for that,
+[13:29] I got so many likes on comments saying "he doesn't earn, he doesn't earn." Bro, what can
+[13:33] I do now? If I showed everything else, you'd still call it fake. Anyway,
+[13:38] in later videos I'll tell you how I do affiliate marketing, trading and so on,
+[13:42] I'll tell you everything. But for today's video, let's focus on how to find ideas.
+[13:46] We've talked about a lot of other things too. And one last thing, some
+[13:50] people are also saying, "Bro, you've put AdSense on YouTube, right?
+[13:54] You're earning from YouTube." So why shouldn't I earn from YouTube, guys? This
+[13:58] is also one of my income sources. I sit here all day making videos.
+[14:02] Why am I making videos for you? I need some motivation too,
+[14:05] right? And of course, I'm a bit passionate about YouTube. I was going to do it at
+[14:09] the end anyway. Plus think of it as a kind of backup plan, at the back of my mind,
+[14:14] that I have an audience. Right? If I launch something in the future, I have an
+[14:19] audience. Right? I can launch it there and show it to them. My
+[14:23] initial audience will come from there. And of course, everyone wants to grow.
+[14:27] So I'm doing YouTube because I'll grow. And in the online world
+[14:31] nothing is permanent. Now even jobs aren't permanent, guys. One Google
+[14:34] update comes and your website goes down. Get it? That doesn't mean
+[14:38] I don't earn from the rest. So guys, now let's move to the second one. You must have
+[14:42] understood the first one: you have to find your own problems. Second, let's go
+[14:46] to autocomplete. Now what does autocomplete mean? For autocomplete you don't
+[14:50] have to do anything. I've simply given keywords here: calculator,
+[14:53] converter, generator, checker, maker, online, free. Copy all of these. After
+[14:58] copying, go straight to your browser. Go straight to Google. First,
+[15:02] we're on Google. On Google, just search "calculator" here. Move
+[15:06] ahead and press space here. You'll get lots of keywords. Get it? You can
+[15:10] take ideas from here too. For example, "percentage calculator". Okay? Now
+[15:14] after that, add a space here again. Now we got "body fat percentage calculator". Now add
+[15:19] a space here again. Get it? You'll get so many keywords
+[15:23] like this, guys. You won't need to go anywhere else. That's the second method. Like this,
+[15:27] I've given more keywords here. Try them all. In this video today
+[15:31] I'll tell you everything, guys, because there was so much demand for this video. So today I
+[15:36] said, let's end this demand today. Now let's move to the third one. What was
+[15:40] our third one? Big tool sites. So guys, there are the biggest sites, lots of
+[15:45] big sites. Really big ones with lots of tools in them. So you have to
+[15:50] use them and reinvent one small tool from them. I do this a lot.
+[15:54] Let me give you an example. For example, right here we had "percentage
+[15:59] calculator". Right? You can see calculator.net came up here. We clicked
+[16:03] on it. This looks like a very generic site. Calculator means it'll have a calculator for everything.
+[16:06] I copied its link. Now go to Ahrefs' Traffic Checker. The Ahrefs
+[16:12] Traffic Checker, we went to it. I'll put all these links in the description.
+[16:17] Simply enter the URL here. Then you'll get its stats here.
+[16:22] In the stats, look at which of its pages get the most traffic. You can see
+[16:26] here: grade calculator, GPA calculator, BMI calculator, age
+[16:29] calculator. Like this you'll get lots more keywords. Like this, put in
+[16:35] other big websites here and keep checking.
+[16:39] You'll get lots of keywords from here too. Then after that comes
+[16:43] Reddit. Now how do you use Reddit? You can use some of these keywords
+[16:47] here. For example, I searched this and wrote "site:reddit.com"
+[16:52] here. So what happens here is that this
+[16:56] term I've written here, okay, should have quotes around it. Okay? Add the quotes.
+[17:00] And after that write "site:reddit.com" or "quora.com". Then after that
+[17:06] you'll get lots of links here. You can check them one by one. Here,
+[17:11] basically, people comment, "I need this tool" or "I need
+[17:15] this tool". So you can see it here. You can read this. So you can
+[17:20] find ideas from here too. There are lots more keywords here. Check these
+[17:23] out too. Then after that comes our main topic: go long tail. Guys, we
+[17:28] don't work on short-tail or small keywords. For example, "ruler" is a
+[17:32] keyword. But we don't work on "ruler". We work on "online ruler".
+[17:35] We take slightly bigger keywords with at least two to three words. So
+[17:39] what happens is there's less competition. "Ruler" will have huge competition,
+[17:42] guys. Right? Even normal physical rulers will show up. Look, see? Here
+[17:46] even Wikipedia showed up. But what did we work on? "Online ruler". And if we
+[17:50] work on "real online ruler", three words, I'm telling you as an example,
+[17:54] that's how I was explaining it. Get it? There'll be even less competition. Like that,
+[17:58] work on long-tail keywords. They should have at least two to three words. Then
+[18:02] after that, let's move to keyword difficulty. It's not that if the keyword
+[18:07] difficulty is easy, it's actually easy. It could be easy because
+[18:12] it's a branded keyword. Like the Apple or iPhone example
+[18:15] I gave you at the start. So you have to research it yourself. What do you do? To
+[18:19] solve this, research it yourself. Go and see which websites are on the first
+[18:24] 10, the top 10 pages, go to those websites, look at their weaknesses, and then
+[18:30] decide whether it's actually easy or not. For example, if I show you
+[18:33] "SIP calculator" here, a really good example, the Groww website shows up.
+[18:38] Guys, Groww is such a big website, they have so much funding, so much money,
+[18:41] how will we beat them? Get it? Don't work on these.
+[18:46] So go check it yourself first. And I already told you
+[18:50] about the AI Overview: if Google already gives it in the AI Overview,
+[18:55] why would the person even come to our website? So definitely keep this in mind.
+[18:59] And of course a lot of people have the doubt, "Bro, the tool already exists,
+[19:03] why should we build it? Who'll come to our website?" So guys, if the tool already exists
+[19:07] there, check whether it's fast or not, mobile-first or not, whether it works well on
+[19:11] mobile or not. Is there an opportunity for you or not? Is its
+[19:15] design really old? Can you do better? Guys, check all of this.
+[19:19] Can you add some new feature to it? Right? So use their tool
+[19:23] and see what's missing. Note down all the gaps and fix them in your tool. Of
+[19:28] course people will come to yours then, why would they go to theirs? If you don't
+[19:32] use their tool yourself, why would anyone else use yours? Then after that I'll tell you
+[19:36] how to use AI. Say you've pulled out a keyword list of five or six ideas like this.
+[19:40] Then give the keyword list to AI, or Claude Code,
+[19:44] give it to anyone, you can give it to Gemini. Then after that write this here,
+[19:48] give it this prompt: "Here is my keyword list. Group it. Find DO intent."
+[19:53] Meaning find the intent, bro. Then it'll explore those ideas further
+[19:58] and give you even more website ideas from them. Get it? Meaning
+[20:04] that's how you use AI. Not by telling it, "Give me micro tool ideas." Don't
+[20:07] say that. You have to give it your ideas and research on top of them. Only then will you
+[20:12] succeed at this. Because if you know the DO intent, you'll be able to build
+[20:16] the right website. Because that keyword has an intent: what the person wants to do
+[20:19] by searching that keyword, you should know that. Suppose you don't know
+[20:24] the intent. You built some other website, so they'll go to your website and come back
+[20:29] disappointed. And Google will know right there that they came back to Google.
+[20:33] That means the website isn't doing the job. Then it'll rank you even lower.
+[20:37] That's how Google works. And the most important thing, bro, so many people say
+[20:42] to me, "Bro, tell us your highest-earning
+[20:46] website." Bro, if I told you that website, it wouldn't be my highest-earning
+[20:51] website anymore. Get it? I've told you everything. But if
+[20:55] I literally told you the idea, I'd be shooting myself in the foot,
+[20:58] right? For example, the online ruler idea I shared, after my video,
+[21:02] 50+ websites have been made on it. So you see? Don't share your idea.
+[21:08] Don't share it with anyone. Not in this video's comments, not with any
+[21:13] friend. Don't share your idea at all, because you never know where competition will come from.
+[21:18] So guys, that's it for today's video. I've told you a lot
+[21:22] today. See you in the next video. Until then, keep compiling the future.

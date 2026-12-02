@@ -1,0 +1,933 @@
+VIDEO #9: I Found 5 FREE Claude Code Alternatives (Unlimited & Full Workflow) 2026
+URL: https://www.youtube.com/watch?v=hKP9qbBmEqA
+Published: 2026-06-07 | Duration: PT1H3M34S | Views: 72057 | Likes: 2702 | Comments: 854
+Caption Tracks Available: English (en, manual), Hindi (auto-generated) (hi, auto)
+Transcript Track Used: English (en, manual)
+Tags (17): claude code free, claude code free unlimited, claude code free alternative, claude code free tutorial, claude code free api, claude code free setup, best free claude code alternative, claude ai code free, claude code, how to use claude code ai completely for free, how to use claude code ai for free, claude code cli free, claude code free download, claude code for free, use claude code for free, how to install claude code for free, how to run claude code for free
+------------------------------------------------------------------------
+DESCRIPTION:
+Stop paying for expensive AI coding assistants! 🚀 In this video, I’m sharing the top 5 FREE Claude Code alternatives. If you've been searching for a free claude code alternative that gives you unlimited access without needing a $3,000 GPU, this is the ultimate guide for you. You don't need a high-end PC, any old laptop or basic Windows/Mac desktop will work flawlessly with these cloud-powered tools.
+
+I ditched Claude Code and found these 5 incredible platforms: Antigravity 2.0, Opencode, BlackboxAI, Kilocode, and OpenRouter. Whether you want a full terminal workflow, a web IDE, or API access, this full setup guide will show you exactly how to code with AI completely for free. Forget local hardware lag; we are moving the heavy computing to the cloud so you can build massive projects with zero hardware limits.
+
+Stop searching for how to use claude code ai completely for free and start building with these unlimited alternatives today.
+
+📥 What You’ll Learn:
+- 5 Free Claude Code Alternatives: A complete breakdown of Antigravity 2.0, Opencode, BlackboxAI, Kilocode, and OpenRouter.
+- Zero GPU Setup: How to run these powerful AI coding assistants on any low-end laptop or PC.
+- Full Workflow Integration: Step-by-step setup to get these tools working seamlessly in your terminal and code editor.
+- OpenRouter Free APIs: How to route top-tier coding models for free without rate-limiting your workflow.
+- Live Project Demo: Watch me build a web application live using these 5 free coding platforms.
+
+🚀 Follow Us On:
+🌐 Website: https://compilefuture.com
+▶️ YouTube: https://tothe.app/CFyt
+📸 Instagram: https://tothe.app/CFig
+🧵 Threads: https://tothe.app/Threads
+𝕏 X (Twitter): https://tothe.app/CFx
+✈️ Telegram: https://tothe.app/CFtg
+💬 WhatsApp: https://tothe.app/CFwa
+
+⚠️ IMPORTANT NOTE:
+npm i -g opencode-ai
+Use this command to install opencode in windows
+
+🛠️ Resources & Links:
+https://compilefuture.com/blog/5-free-claude-code-alternatives-unlimited-full-workflow/
+
+▶️ Playlists:
+- Earn with AI: https://www.youtube.com/playlist?list=PLal4oyrZYArSJNLkFookackDloK60bHdF
+- AI Token Saving Tricks: https://www.youtube.com/playlist?list=PLal4oyrZYArQzGMmHawjpmMwya49eL7I9
+- Code With AI FREE: https://www.youtube.com/playlist?list=PLal4oyrZYArT6jsniWUMppk-R1oAxdPlf
+
+🚀 Featured Videos:
+- 0 Jobs to ₹4L/Month The AI Business That Changed My Life: https://youtu.be/tDeLeyPvZn0?si=Fg6THwU6oNA2lyp7
+- Use Claude Code FREE UNLIMITED: https://youtu.be/VwW-VcWdPSA
+- Claude Code Tutorial (2026): https://youtu.be/vGx5Y_gSEO0
+- Open Source Claude Code Alternative: https://youtu.be/B7wYBmpVsEg
+
+⏱️ Timestamps:
+00:00 - Introduction & The 5 Free Alternatives
+01:59 - Why I Ditched Claude Code (Paid Limits)
+04:19 - Alternative 1: Antigravity 2.0 Overview
+05:35 - How to Setup Antigravity IDE
+13:51 - Alternative 2: OpenCode CLI Overview
+17:15 - OpenCode Terminal Installation
+23:55 - Alternative 3: BlackboxAI
+25:04 - BlackboxAI Integration & Kimi K2.6
+28:55 - Alternative 4: Kilocode AI & NVIDIA Models
+33:14 - Alternative 5: OpenRouter & Auto Router Setup
+39:03 - Live Project Setup: Building from Scratch
+41:10 - Initializing Astro.js Project
+48:20 - Using Vercel DESIGN.md for Modern UI
+49:19 - Configuring Agent System Rules AGENTS.md
+51:27 - Building the App with this Setup
+55:48 - Debugging Code & Git Version Control Setup
+59:28 - Switching Models & Alternatives mid workflow
+01:02:57 - Outro & Earn with AI Playlists
+
+🏷️ TLDR;
+This video is designed for developers searching for a reliable free claude code alternative and how to get unlimited AI coding without paying subscriptions. We cover the top 5 free AI coding assistants (Antigravity, Opencode, BlackboxAI, Kilocode, and OpenRouter) that require zero high-end hardware. Learn the full workflow setup for 2026 and start building on any basic PC or laptop today.
+
+Don't forget to SUBSCRIBE for more AI coding workflows and tutorials on how to code for free! 🔔
+
+#ClaudeCode #ClaudeCodeAlternative #FreeAI #AICoding #BlackboxAI #OpenRouter #WebDevelopment #Programming #NoGPU #CodingAssistant
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] So guys, today I am going to tell you about five such free alternatives to Claude Code.
+[00:05] You can build a complete website with it, plus you can create a wide range of applications.
+[00:10] You can. And yes, all five of these alternatives are completely free.
+[00:15] You can see I can also use Claude models here.
+[00:19] I can also use the Gemini 3.5 Flash, which is the latest.
+[00:24] I will also write code and show you if it works or not, so you can be assured that what I am going to tell you in this video today actually works. Here, I am going to use MiMo V2.5 absolutely free.
+[00:34] I can use it. Plus I have a lot of other models right here.
+[00:39] They're available for free. I can use any of them here. Plus, on the left,
+[00:43] there are other alternatives. We also have Kimi K2.6 and Mini Max 2.7 available. They are very capable.
+[00:51] I can use them too. Plus, let's say the limit for all three is exhausted.
+[00:55] Then I can use this fourth alternative, which gives me plenty of free models.
+[01:00] From here, I can use NVIDIA's Nemotron-3 Ultra.
+[01:05] I'll also write code and show you if it works or not, so you can be confident.
+[01:10] Let's see what I'm going to say in this video. And guys, you can see these four
+[01:14] All four currently work perfectly. And this one is responding as well.
+[01:19] Plus, our fifth alternative is also going to work, which has plenty of models available.
+[01:24] These models are available for free. You can use them even if you run out of limit on one.
+[01:29] If one is exhausted, you can switch to another. Once that one is also exhausted, you can use the third. That's how I
+[01:34] Today I'm going to tell you about five alternatives. And you can find this setup video on YouTube.
+[01:39] But you won't find it anywhere else because I use it personally. And I'm all for it.
+[01:43] I create multiple micro-sized tools through it. And I did this in my last video.
+[01:48] I told you how I earn 4 lakh rupees per month using these micro-tools.
+[01:53] In this 1.5 hour video, I told you everything from A to Z about how you can do all this.
+[01:59] You can. But in that video, I used Claude Code, which is paid.
+[02:03] I tried it for some time, and now I don't use it anymore. Why?
+[02:07] Because its limits are very low. It costs around ₹2,000 per month.
+[02:12] And I bought it on offer at 50% off for 3 months.
+[02:17] It was offered for $10. I tried it out, and its limitations didn't sit well with me.
+[02:21] I didn't like it at all. And I noticed that every new tool comes out, every new model comes out.
+[02:26] It's free for the first few days. And there are plenty of tools that are free.
+[02:30] There are tiers we can use to get the coding done. And these five alternatives
+[02:35] I am going to tell you, it will not be like this that these are running now and later.
+[02:39] It won't work. That's not going to happen. Because all the new models that come out, they
+[02:43] To promote these tools on their platforms, they offer these models for free for a few weeks.
+[02:49] They offer their models for free. And you know how it is.
+[02:52] New models will always be released, and you'll find updates here.
+[02:58] The model is free, and tomorrow some other model will be free. And if I make any changes to this setup,
+[03:03] I'll post updates on my channel as well. All you need to do is subscribe to my channel.
+[03:06] You should do it. And you'll keep getting all the updates. And I'm using these tools today.
+[03:11] I'll show you how to create a live website. And I'll use all five of these tools.
+[03:15] I'm going to show you how to set it up today. And I'll cover these five alternatives one by one.
+[03:21] I'm going to explain in detail how to set them up. If you're interested in coding,
+[03:26] Even if you don't know how to do it and you don't have a tech background, you can still watch this video.
+[03:30] You will be able to create a website by watching because today I will tell you in a very easy way and that too
+[03:36] Here's a step-by-step guide on how to achieve this setup. But first, I want to thank you wholeheartedly.
+[03:42] I want to say thank you because you showed so much love to my last video.
+[03:46] It showed that it had around 2.5 million views, and that too within a week. And you
+[03:51] The comments that have been made are so lovely, so good that my heart
+[03:56] I was delighted to read these comments. And I sat down and replied to each one one by one.
+[04:00] Yes. There are some comments every now and then. I'll reply to them too. So, friend, you just keep it that way.
+[04:04] Keep showing your support. I'll keep posting videos like this on my channel. And thank you for your support.
+[04:09] I'll teach you everything I've learned from my struggles. So today we're going to talk about AI.
+[04:14] I'll learn how to create a website. So, the first alternative is
+[04:19] Google Antigravity. Yes, Antigravity has brought about a lot of changes.
+[04:23] We used to use the Gemini CLI, which provided us with much higher limits.
+[04:27] It used to be. But the Gemini CLI is now going away on June 18th. And it has been replaced.
+[04:33] Antigravity. Here we get Antigravity 2.0, which is absolutely
+[04:38] similar to the desktop app that comes with Claude Code. You will be able to use
+[04:42] Gemini models, and while doing this, you don't even need any other tools.
+[04:47] You won't have to switch back and forth. So we need to create a setup where we
+[04:52] We want to be able to use all the coding for AI agents in one place.
+[04:57] Antigravity IDE. That's what I'm currently using. And this is what you see.
+[05:02] This is the IDE of Antigravity. This is basically a VS Code fork. And
+[05:08] Google has integrated its own Antigravity features into it. It's VS Code itself. So,
+[05:13] in this, we get VS Code. In this, we have Gemini models.
+[05:18] In this, we also get Gemini 3.5 Flash Models, etc. Plus, we also get Claude Models here.
+[05:22] We get it built in, and it's completely free. All you have to do is add your
+[05:26] Sign in with your Google account. And of course, this is VS Code, so we'll just do the rest.
+[05:31] All AI agents will also be able to use it. So, right now I'm working on Antigravity, which is my first
+[05:35] alternative, and I'll teach you how to set it up. So, you have to search for Antigravity on Google.
+[05:41] On the website. And yes, all the websites I used in this video, or
+[05:45] You can also use codes, you will find them all in the description of this video.
+[05:50] You can copy and paste from there very easily. So you have to go to this website.
+[05:54] Then you need to scroll down. You will see the Antigravity IDE here.
+[06:00] You can download it for your machine. I have Mac OS, so I'm using Apple Silicon.
+[06:06] I'll download this one. If you have Windows, you can download this one.
+[06:09] Yes. If you have Linux, you can download this one. After downloading
+[06:14] Install it and open it. After opening it, you will have a
+[06:19] The setup will appear. You just need to click Next and then OK. You'll see the default settings.
+[06:24] You don't need to make any changes. A screen like this will open.
+[06:28] Now, what is this thing? I'll show you
+[06:33] Let me show you. Now let me tell you a basic thing: what is Antigravity IDE?
+[06:37] So we can open our projects in the Antigravity IDE.
+[06:42] You can see the files on the left side. Let me show you one of my folders.
+[06:46] Here I will click on Open Folder and I will open my folder.
+[06:51] Then I'll trust this here. Then I'll use anti-gravity.
+[06:55] The project is open. We can now work on it. I'm here.
+[06:58] I can also resize it, etc. So, the number of files in your project
+[07:02] You will see it on the left side. Then if you click on any file, that file
+[07:07] It will open in the middle of our screen. We can then edit or view it.
+[07:11] The one on the right is our AI agent, which is Antigravity.
+[07:16] We can call this anything. We can type anything here. And then enter.
+[07:20] Antigravity will do that for us. And where will it do it? It will do it for us in this project.
+[07:25] It will do this in the folder itself. It won't have access to the outside environment or outside the
+[07:30] project folder. It will only have access to this project.
+[07:34] Here we can select the model which model we want with Antigravity.
+[07:39] For example, I'm using Gemini 3.5 Flash (Medium), which is the latest Google model.
+[07:45] I can use it for my coding or to perform any task.
+[07:49] Then there's a plus option. I can add a photo or a file.
+[07:54] I can mention or tell it any action to perform any task.
+[07:58] For example, if I type a slash, we have the goal feature, the schedule feature, and so on.
+[08:03] All the features are there. I'll explain them in detail in this video. And if
+[08:07] If you don't understand anything, don't worry. I'll explain everything to you in detail later.
+[08:11] I'm going to explain. So if I ask it to perform a task here, for
+[08:15] For example, if I say create a tic tac toe game in html CSS and
+[08:22] JavaScript. Antigravity will then perform this task for us.
+[08:27] So I will press enter and it will start doing our work.
+[08:31] And you can see this is a very fast model. So this is our very fast way.
+[08:37] It will perform the task. So it starts performing our task.
+[08:42] I've set it to auto-proceed here. How did this happen? So, Antigravity
+[08:46] You need to go to Settings. Here I have enabled Auto Execution, and under Review Policy,
+[08:51] I have selected 'Always Proceed' so that it automatically does all the coding.
+[08:56] And guys, you can see it has even created our project. And this
+[09:00] blue edge light you see means Antigravity
+[09:04] has opened its browser to play the game, and it opened the browser by itself
+[09:09] to test if this game is working. Look, my cursor is here. And
+[09:12] all the other tasks are happening automatically. Antigravity itself
+[09:16] is doing it by itself. It will click the mouse by itself, it will test your website itself. And
+[09:21] if any bugs arise, it will automatically resolve them. And guys, all of this is
+[09:25] completely free, so you can use it to create amazing websites.
+[09:28] And guys, it's also taking screenshots so it can generate a walkthrough report.
+[09:32] It will show you how it created the app and the website. You can see.
+[09:37] You can see here how it takes screenshots. Plus, it can resize the browser as well.l.
+[09:41] Checks if the website is mobile-friendly. And as soon as the blue edge lights up
+[09:45] Go ahead, you can cross here. And you'll see your website is ready.
+[09:50] And you'll get a walkthrough. What a workthrough is after a website is built.
+[09:54] It generates a complete report of how the website was built. It does this by recording the screen.
+[09:58] We've created a website to show you just that. You can check it out. And the
+[10:02] implementation plan, which we basically had set as auto-proceed,
+[10:07] didn't ask us whether we want to proceed with this implementation plan or if
+[10:11] we want to make some changes. So, if we don't enable 'Always Proceed' here,
+[10:16] we would have to click on Proceed, and only then it would start working.
+[10:20] If you need something like that, you can request a review here instead of always proceeding.
+[10:26] I need to keep the settings. But I generally always keep it on. So, here it is.
+[10:30] The power of Antigravity. So, I would recommend that you use Claude's
+[10:34] Don't use models. They'll quickly exhaust your limit. If you're a Gemini
+[10:38] If you use models of then your limits will last for a longer time.
+[10:42] And you'll be able to get more work done with Antigravity. After you're done, you'll
+[10:48] You'll find all the changes here. You can click on these changes. This will tell you
+[10:52] I've made these changes. You can see if they're correct or incorrect. End
+[10:57] You can also accept changes for individual files here.
+[11:02] Or I want to accept all the changes that have been made. So, I'm here for that.
+[11:06] I can go to the Files tab and click Accept All. This will accept any changes.
+[11:10] Whatever Antigravity has done, all of it will be accepted.
+[11:15] If you want to try it out, you don't have to do anything, just open this file.
+[11:20] Or if you want Antigravity to do it, you can tell it to "open @index.html".
+[11:26] Why do we use the @ symbol? If you want to give the context of any file, you have to use it.
+[11:30] So if we have some work in a file, you just have to type @ and you will get the list of files.
+[11:34] Select the file and press enter, and this is how you can mention a file.
+[11:39] In the case of Antigravity, as I called it, open index html now.
+[11:44] What this will do is open this html for me and it says it's already open.
+[11:49] But I have not specified that it should be opened in the browser, so I will read it again.
+[11:53] If I say in browser, now it will open the index in my browser and you will see
+[11:59] You can see it's turned on in my browser. And guys, it even has sound here.
+[12:03] It happens with every click, but I've turned it off. So I'll try it out.
+[12:07] So guys, he's made a really nice website. You can see how perfect it is.
+[12:11] It's made it. And yes, it even offers a computer option. So here I am.
+[12:15] I can also play with the computer and see how it works.
+[12:19] It's been. Easy medium is impossible here. So guys, I never expected this.
+[12:23] I had thought that it would become such a good website because I had given this prompt to Claude.
+[12:27] I also gave this prompt to Claude Code. It wasn't that well made.
+[12:30] He. So there's also a play again button here. So this is how you can create tool websites.
+[12:35] Gemini 3.5 Flash has given us such a good website because Gemini
+[12:40] 3.5 Flash is almost as intelligent as Claude Code Claude Opus
+[12:47] It's many times faster. You can see this in these benchmarks.
+[12:51] It's around four times faster than all other models, so we're pretty confident about it.
+[12:56] You can get the coding done, and that too for free. But those who want to learn about Antigravity
+[13:00] There are limits, they refresh around every 5 hours, which is about the same as Gemini.
+[13:05] There are models. But if you use Claude's models, it'll be around five-plus.
+[13:10] It takes days to refresh. So, I recommend that you use Gemini
+[13:15] 3.5 Flash (Medium), as it's a fairly balanced model.
+[13:20] Whether you want to build micro-tools, utility apps, or code any website,
+[13:25] this is the best model for what you'll be building. Why? Because it
+[13:30] won't consume too many tokens, and you'll be able to use it for a long time. But let's assume
+[13:35] We've used it enough to exhaust it. And its limit is now reached.
+[13:40] You have to wait five hours. But I don't wait. I switch my
+[13:46] I also use the second best AI agent, which is free.
+[13:51] The agent is OpenCode. So, OpenCode runs in our terminal, like Claude Code.
+[13:56] It works in the same way. And it's an open-source application. You can go to its GitHub repo.
+[14:02] You can see it has around 17.1k stars. And that's a big deal.
+[14:08] And it's a great tool. I've been using it for quite some time recently.
+[14:12] And you can see that the developers put a lot of work into it. And the bugs
+[14:16] And so on, all of this gets fixed. So, here we have some free models.
+[14:20] For example, we get DeepSeek-V4-Flash for free.
+[14:25] We can get small tasks done with it. We've got MiMo V2.5, which
+[14:30] comes from Xiaomi and is also available for free. Also NVIDIA's Nemotron-3
+[14:36] Ultra is also available for free. So, you can easily get all three models for free.
+[14:41] You can use it. And you might be thinking, these models are useless models, or they
+[14:46] They must not be that good. But that's not the case. These models are also very good models. I'll show
+[14:51] you proof of that. And you can see the NVIDIA model
+[14:55] benchmark. Here, the Nemotron-3 Ultra model
+[15:01] completed the entire task in 3 minutes. And you can see by comparing how much
+[15:06] these are amazing models. You can also compare the frontend and see that DeepSeek-
+[15:11] V4-Pro, which is a very amazing model in itself, does even more amazing work.
+[15:16] And Qwen needs no introduction.
+[15:20] You already know how good that model is.
+[15:24] All these models are comparable to Claude Opus. And Minimax M3 is also included, which took 5 minutes.
+[15:30] So you can see how capable Nvidia's model is.
+[15:34] You can use it completely free in OpenCode. Plus, if you run out of limit,
+[15:38] you'll also find this model in our next alternative.
+[15:42] If you're done here, you can use it from there. In the next alternative,
+[15:46] I will show you how to use Minimax M3. Just watch this video completely.
+[15:51] Today I'll tell you about all the free models available.
+[15:55] After watching this video you will not need to go to any other video.
+[15:59] I guarantee it. And Xiaomi's MiMo V2.5 model is also quite good.
+[16:05] This is the model. You can see here it is compared to Claude. And it offers
+[16:10] almost the same benchmarks, which
+[16:15] are comparable. So, you get this model here for free.
+[16:19] Plus, there's DeepSeek-V4-Flash. Now, how do we set it up in Antigravity?
+[16:24] I'm in the Antigravity IDE. I'll tell you this: I want you to be able to
+[16:29] control all AI agents from one place so you can switch between multiple AI agents.
+[16:35] So I've used the Antigravity IDE here.
+[16:39] Because in the official Antigravity app that comes by default, you can't do this.
+[16:43] Not everyone can do this. So, you need to click here on Terminal. Then you
+[16:48] Click on New Terminal here. What will this do? A new terminal will open.
+[16:52] And you can make it bigger or smaller from here. Then I've already told you
+[16:57] have the integrated Antigravity's AI agent. So, I'm going to
+[17:01] close it from here. If you want to bring it back, you can click this button.
+[17:05] This is the Toggle Agent button. As soon as you click it, your
+[17:10] Antigravity's AI agent, it will be back. So, for now, I'll close it.
+[17:15] Now we need to install OpenCode. How do we do this?
+[17:20] Go to opencode.com. You'll find a command there. Copy it and
+[17:27] you just need to go to the terminal and paste it in. And OpenCode will be easily
+[17:32] installed. You don't need to do anything extra. Just one command.
+[17:36] And the installation is done. Next, we need to type 'clear' here. This will clear the
+[17:41] terminal. Then we need to type 'opencode'. What will this do?
+[17:46] We'll be able to open OpenCode. Let me make it a little bigger
+[17:50] here. So whenever you need to open or close OpenCode, you can
+[17:55] do this. There is a trash icon here. You can click on it and close
+[17:59] the terminal. After closing it, if you want to open OpenCode again,
+[18:04] You have to open it. Suppose your Antigravity limit is reached. So you have to go
+[18:08] In the terminal. Click on New Terminal. Then you have to type the open code here.
+[18:13] Then you just need to press Enter. Your Open Code will open.
+[18:18] I'll explain the basics in this video. But if you want a dedicated video
+[18:22] on OpenCode in which I will tell you everything,
+[18:27] You can comment on this if you are interested, it will get a lot of comments.
+[18:31] Only then will I make a video about it. But right now I'm going to cover the basics of open code.
+[18:35] You only need the minimum and you can get almost all the coding done with it.
+[18:40] I'll show you. So, to use the free models of OpenCode,
+[18:45] you have to type '/connect' and
+[18:49] you'll find OpenCode Zen here. If you don't find it, you can simply select Zen.
+[18:54] You can enter it here.
+[18:59] You'll then get a URL here. You can sign in by going there.
+[19:03] And you have to generate the Zen API key and paste it here.
+[19:09] Press Enter. So let me show you how. So, I've used this link.
+[19:12] I copied it from here. Now I went to my browser. Then I pasted it here.
+[19:17] If you don't want to copy the link, you can go directly to the open code website.
+[19:21] You can go there and click on Zen and then click on Log In. And you can login with any
+[19:26] Get it by any ID or method. Here you will find the API Keys section.
+[19:31] You'll find it. You have to go in. Then my key is already set up here. I'll go.
+[19:35] I'll delete this one for now. I'll make a fresh new one and show you.
+[19:38] I'm going to click on Create API Key here. I can choose any name here.
+[19:42] I'll give it to you. Click Create here. Your key will be created.
+[19:46] You have to copy this key and then paste it into your open code.
+[19:52] After pasting, you'll need to press Enter. It'll take a little time, and OpenCode
+[19:56] Zen will connect to your OpenCode CLI. That's all you had to do.
+[20:01] Then you had to press Escape. Now you have to select which model you want.
+[20:06] You simply type '/models' and you get
+[20:10] the models list. Here, select OpenCode Zen
+[20:16] Free. After that, you'll have access to all the free models in OpenCode Zen.
+[20:20] All the models will be listed. I already told you this.s.
+[20:25] Open Code Zen offers some models for free. So, currently, four models are available for free.
+[20:29] And they last for a limited time. They're not forever.
+[20:33] It's free, but updates are made as new models arrive.
+[20:37] And you don't need to check this page again and again. You simply
+[20:41] I just searched for models here. All you have to do is search for it. If you're new
+[20:46] The model must have arrived and it will be available for free, so you will find this list updated here.
+[20:50] You'll find it. You just select it here and you're good to go. And as I said,
+[20:54] As we mentioned, this list is constantly updated. So you can see the Minimax M3 here.
+[20:59] It is showing for free but it is not showing here in this list. This means that
+[21:03] This has recently appeared. And it hasn't been updated on the OpenCode website.
+[21:07] You simply type '/model' and select 'OpenCode Zen Free'. Before coding,
+[21:11] you can check here to see which models are available for free.
+[21:15] You can also go to Google and type these four models to see which model it is.
+[21:20] That's great. Google will tell you. Like, I'll even show you here.
+[21:24] Suppose you are watching this video after 1-2 months and after 1-2 months this is the list.
+[21:28] This must have changed for free models. So I went to Google and I Googled
+[21:31] I simply asked after seeing the names of these four models which one is the best.
+[21:36] And rank these four models. So, here Google is telling us that the Minimax
+[21:40] M3 is the best model for coding right now. So we'll select it.
+[21:45] And as I said, Minimax M3,
+[21:49] you can see the stats for the Minimax M3 here.
+[21:53] How good they are. In some cases, it is even superior to Gemini. And OpenCode
+[21:57] is providing all of this for free, but it also has some limitations.
+[22:01] No. But the limits on open code are IP-based. In case you're wondering...
+[22:06] No, the limits on OpenCode are IP-based. In case you're wondering...
+[22:06] You might want to use another IP address. But that won't happen because your IP is based on your IP address.
+[22:12] Those limits will be tracked by IP address. So, make sure you don't use any VPNs or similar devices.
+[22:16] If you're using VPN, disconnect it. It will work.
+[22:20] No, because many people may already be using the same VPN. And yes.
+[22:23] I'll set everything up right now and show it to you. After we're all set up, that's when we're done.
+[22:29] I'll show you how to build a live project using all five tools.
+[22:33] How do I use it? Generally, it's a small project that can be done with just one tool.
+[22:37] Maybe. But I'll show you a little bit about using all the tools. And of course,
+[22:41] that's how I work. I use Vercel's design.md. I use Astro.js, MCP,
+[22:46] and skills. So how do we get those skills and all that?
+[22:50] I'll show you how these five work together by creating a live project.
+[22:55] We've set up OpenCode here. Now let me show you how to use it.
+[22:59] Yes. Currently, our website looks something like this. And it works like this.
+[23:04] We get it to make some changes, like changing its name.
+[23:07] I'll type "change this game name to a good one" and press Enter.
+[23:14] You can see here how many of your tokens have been used.
+[23:18] And you can also see all the thought processes that are going on here.
+[23:22] Here it has started its work. And this Minimax M3 model uses
+[23:26] You'll see the path to your folder here, which is your project folder.
+[23:31] It's because he's started changing our title. And like
+[23:34] The task will be completed soon. The loading icon that was appearing here will be removed now.
+[23:38] It will go away. This means our task is complete. Now let's go and see what it has done.
+[23:42] What work has it done, and it has changed our name. So this is also currently
+[23:46] working. So you can use all these models with it. So, our two alternatives are
+[23:51] done. One is Google Antigravity and its AI agent. Second is OpenCode
+[23:55] that we just used. The third one is Blackbox
+[24:00] AI. Currently, we're getting Kimi K2.6 for free, plus MiniMax 2.7. And
+[24:07] I'm telling you this order for a reason. First is Antigravity, second is
+[24:10] OpenCode, and third is Blackbox AI. You should use them in this
+[24:15] order because the best one is Gemini 3.5 Flash, and
+[24:20] you get a good limit with it. Once this limit is exhausted, you can switch to OpenCode.e.
+[24:24] In OpenCode, you can compare models. After that, you have to use Blackbox AI.
+[24:28] There will always be some free models updated for you, as you can see.
+[24:32] Here, Blackbox AI is giving us Minimax 2.7 for free. But
+[24:37] we're getting Minimax M3 for free here via OpenCode. So,
+[24:41] you need to follow the order I'm telling you. That way, you'll get the best out of it.
+[24:46] For example, I did not choose Blackbox AI for Minimax because for Minimax,
+[24:50] I'm already using M3 on OpenCode. I chose Blackbox AI because it has Kimi K2.6.
+[24:54] And this model is quite amazing. You can see it occupies
+[24:59] a top position in terms of intelligence, and is only slightly behind Minimax M3.
+[25:04] So, you've got this in Blackbox AI. Now let's learn how to set this up.
+[25:08] Let me explain. You'll simply find the Extensions tab in the Antigravity
+[25:13] IDE. Click on it. After this, you have to do one thing because
+[25:17] the extensions you see by default are from the Open VSX marketplace.
+[25:22] The standard VS Code marketplace isn't available here,
+[25:26] and you won't find many extensions here that you find in VS Code.
+[25:30] For that, we will have to change our marketplace URL.
+[25:34] Go to Settings inside Antigravity IDE.
+[25:39] There you'll find the Marketplace Service URL and the Gallery URL.
+[25:44] I'll put these two URLs in the description. Just copy and paste them there.
+[25:49] After pasting, simply restart the Antigravity IDE.
+[25:53] All the VS Code extensions will start showing up in the Extensions tab.
+[25:57] Now search for "Blackbox AI" here, and you'll find it right at the top.
+[26:01] Click on the extension that says "#1" and has over
+[26:07] 2 million downloads. Just download it. As soon as you
+[26:11] download it, the extension will be ready.
+[26:14] You don't even need to sign in. Simply
+[26:18] click on the Blackbox AI icon on the left panel.
+[26:27] You have to give it. After that, you can simply select the model from here. I'll go into it a little more.
+[26:31] I'll enlarge it so you can see it clearly. Then I'll leave it here for free.
+[26:35] I can choose the model. So I'll select Kimi here because currently,
+[26:39] this is a better model than any other free model available.
+[26:44] You can use it here. Also, about OpenCode,
+[26:48] I forgot to tell you how to clear it. So you'd type '/clear' or '/new'.
+[26:52] A new session will begin, and you'll be able to start fresh.
+[26:56] It already reads the skills and other instructions from the .agent folder.
+[27:00] I'll show you when I create the live project. So there's no problem.
+[27:04] No. So all you need to know is that from here you can type prompt and press enter.
+[27:08] If you do this, it will do the work for you. And you can select the model from here. For example,
+[27:12] I told you about the slash model and in the black box AI, you can directly use the GUI.
+[27:16] You get full prompts, you can select any of these here.
+[27:19] There is no need to write commands etc., so simply select and type any here.
+[27:23] Give it the task and it will do it, let's give it some task like something
+[27:27] Let's see what changes we need to make to our website. For example, mine here
+[27:30] I don't like this reset score icon a bit. So I'm trying to change it.
+[27:34] Let me change that. Fix the reset scores icon and I'll press Enter here.
+[27:38] I will do it. So, after thinking about it myself, I will perform my job.
+[27:43] It will do it. And it's the same here. You can send files here with @.
+[27:48] It's not a problem. And the black box AI is asking me questions, etc.
+[27:52] It will ask. And it will perform our task. And you can see it
+[27:56] Some changes have been made. It's basically just changed the icon. And you'll see it on the side.
+[28:00] You'll find the option of either auto or manual. I'd stick with auto so it can operate automatically.
+[28:03] Otherwise, you will have to manually approve every single change.
+[28:08] So, I generally stick to auto. You can use skills, MCP, etc. here.
+[28:13] You can. But I don't use it from here. I'll explain the skills and other things to you live later.
+[28:17] I'll show you how to do it in the project. I'll tell you this so that everyone can win.
+[28:22] There are also five alternatives, which we will integrate into one place.
+[28:26] He will work on all of these. I will tell you something like this because if for each one
+[28:30] If we start installing it, it will cause a lot of trouble. This will accomplish our task.
+[28:34] It's complete. Now let's see how it did. Previously, there was a button like this, so guys, it
+[28:38] We fixed this button. You can see it's working. And you can use it to do anything.
+[28:43] You can get the job done. So, here are our three options. After this, if you have this
+[28:47] Blackbox AI limits, then what? Although you probably won't reach that point.
+[28:51] But let's assume you exhaust that as well. After this, our fourth
+[28:55] alternative is Kilocode AI. We'll install this inside Antigravity.
+[29:00] And it also provides us with some free models.
+[29:03] They keep changing. These models will be provided to you for free.
+[29:07] We'll keep you updated. Like recently, they released Qwen 2.5 Coder,
+[29:12] which was free for a while. You'll find all the updates on our channel.
+[29:16] See you soon. And guys, you can also follow Compile Future. Our username is
+[29:21] Our Compile Future username is on Twitter and Instagram. We're there
+[29:25] I also keep posting some videos and give all the updates there too.
+[29:29] You'll find all our social links in the description.
+[29:33] You can follow us from there. So to install it, we need Antigravity.
+[29:37] I have to go to the Extensions tab. Then search for "Kilocode AI"
+[29:42] and click on the extension.
+[29:46] Here, you should check the logo. This is the official extension with a verification tick.
+[29:50] It has around 1.1 million downloads. You can install it.
+[29:55] You will find the install button there. After installing it, you will see
+[29:59] the Kilocode AI icon here, just like we got the Blackbox icon.
+[30:03] Then you'll have to log in. Just like in Blackbox, we logged in.
+[30:07] If you haven't already, we'll need to log in to Kilocode. To do this, click the
+[30:11] Profile button. Then you will have to click on Login with Kilocode.
+[30:14] Your browser will open. Simply log in to your Google Account.
+[30:19] You can do it through Google or email. You can authorize it here.
+[30:22] Click it. After this, your login will be successful. And you'll see
+[30:26] you have a zero balance because we haven't paid anything.
+[30:30] But you can still use all of these for free. Once you're logged in,
+[30:34] restart Antigravity. You'll find it ready to use.
+[30:38] But I don't use the sidebar here. On the left, I'm using Blackbox AI.
+[30:41] I use it here instead. How do you do this?
+[30:45] So, all you have to do is go to File Explorer.
+[30:49] Open any file, and you'll find a Kilocode icon there. Click here.
+[30:53] If you do this, your Kilocode will open. Then you will get the file you opened.
+[30:58] You can close the file. Then your Kilocode AI will start showing here.
+[31:02] And you'll be able to use Blackbox AI on the left.
+[31:06] You can select the model here, and you can type freely here as much as you want.
+[31:10] You'll find free models above, and you can see them right here.
+[31:14] For now, we're getting NVIDIA Nemotron-3 Ultra for free. But
+[31:19] this list is constantly updated, so you'll find new models here every week.
+[31:23] We'll keep coming. Keep trying them. Search Google to see which model is better.
+[31:26] You can use that for coding. So here, as I know, the
+[31:30] The Ultra one is pretty good. So I'll click on it. Then, click on it too.
+[31:33] You can find the code here, the model, the ask model, etc. I simply put the code here.
+[31:37] And then I'll go to Auto Approve and enable it.
+[31:41] If the green light is on, it means that it will auto approve automatic coding.
+[31:45] will do it all. And you get another nice button here called Enhance Prompt. For
+[31:48] example, if you are writing a prompt, you can click on this button,
+[31:52] This will enhance your prompt. You can then send it here.
+[31:56] Let's try some tasks with it to see what it does. Instead of making it
+[32:01] code, let's ask it for suggestions. We can also reference files
+[32:05] here using @. I will reference index.html, and
+[32:10] ask it to find problems and suggest improvements.
+[32:14] Even if you don't reference a file, you can just say: "Find problems and give suggestions for this
+[32:21] website." We're not coding here, so I will select the 'Ask' option.
+[32:26] If we select the 'Code' option, it will start editing the file.
+[32:31] We don't need to code it for now. We've already done enough of it.
+[32:35] I'll select 'Ask' here. And if you need to fix a bug, you can click Debug.
+[32:39] You can also get bugs fixed by asking. So I'll click Ask here and press Enter.
+[32:43] I'll press "Send." Now let's see what suggestions it gives us.
+[32:48] It has read our file, and started thinking. It's found some critical issues and so on.
+[32:53] Yes. And it lists all the issues in priority order. So, you can see
+[32:56] It's working perfectly. So, guys, that's our four alternatives. Now for the fifth one.
+[33:01] It's an alternative; sometimes it works. Sometimes it doesn't. It doesn't work just a little bit.
+[33:05] Meaning, it's a perfect alternative. You won't even get there. Anyway, you're good with four.
+[33:10] That'll do. But I'm telling you this anyway. Suppose you finish all four.
+[33:14] The fifth alternative we'll use next is OpenRouter.
+[33:18] These free models on OpenRouter sometimes rate limit you. So,
+[33:23] I use a trick called 'Auto Router'.
+[33:28] Basically, all the free models on OpenRouter will rotate automatically,
+[33:32] so if one gets rate limited, another works. Don't rely too much on it, though;
+[33:36] use it only when you have exhausted everything else,
+[33:41] Use it only for small tasks. So let me show you how.
+[33:45] How to do that? Simply go to the Open Router website.
+[33:48] Click on the Models tab, and then filter by
+[33:52] free models. After that, sort them by
+[33:56] context length from high to low to find the best models at the top.
+[34:01] As you can see, Qwen models are available for free.
+[34:05] We can try to use Qwen, but sometimes Qwen doesn't work.
+[34:09] I don't know if the limits are traffic-based, but it throws
+[34:12] rate limit errors. So, I use the Auto Router trick.
+[34:16] Let me tell you. So we're not going to select a model here. But I'll just show you.
+[34:19] You'll see that Kimi K2.6 is also free.
+[34:23] Gemini is also free, and Qwen 3 is free.
+[34:27] So, all of these are free here for now. Now, let's learn how to set them up.
+[34:31] Simply go to OpenCode here. Then you can find it here.
+[34:36] Type '/connect', then type 'openrouter', and press Enter.
+[34:41] And simply enter your OpenRouter key here. To get it, go to OpenRouter,
+[34:45] I'll go here. I'll sign in with my account. Then I'll go here to my profile.
+[34:50] I'll go in. After going to the profile, you will find the API Keys option here.
+[34:54] You can click on it. I've already created a key here. Let me delete it.
+[34:57] I'll give you that. And I'll tell you again. You'll get a screen like this. You can go here.
+[35:01] Simply click on New Key. You can enter a random name here.
+[35:06] You should keep the expiration here as no expiration.
+[35:09] and click Create. Copy the key, and then simply paste it into OpenCode.
+[35:14] Paste it in, then press Enter. Your OpenRouter setup
+[35:18] is complete, and it is integrated within OpenCode.
+[35:22] There is no need to download anything extra. Now, to select the model,
+[35:25] type '/models' in the OpenCode terminal.
+[35:29] We have set up OpenRouter here. So, I will open the terminal,
+[35:34] type 'opencode', and press Enter. This will take us to the OpenCode screen.
+[35:38] Type '/model' and press Enter.
+[35:42] First, type 'OpenCode Zen Free' to see the free models of Zen.
+[35:46] After that, type 'OpenRouter Free' to see the free models on OpenRouter.
+[35:51] You can find all the free models here.
+[35:56] Let's select one. I will recommend using the best model you can find.
+[36:00] Let's see. For example, I selected
+[36:04] the most amazing model, Qwen 2.5 Coder 32B.
+[36:09] I have selected Qwen 2.5 Coder 32B and I will test it.
+[36:15] You can see what happens: we got a rate limit message. And guys, this is why
+[36:19] it throws this error and doesn't run.
+[36:24] If you want to cancel the running task, you simply press Escape.
+[36:33] If you press Escape, it will cancel the task. Now, let's learn the trick for this.
+[36:38] Let me explain. You need to type '/model', and select 'Auto Router'.
+[36:41] This is the OpenRouter Auto Router model. So, what does it do?
+[36:46] It automatically routes your requests to the free models on OpenRouter.
+[36:51] It will keep rotating them. For example, if I write a prompt here,
+[36:55] it will work. In the background, it will route it to whichever model
+[36:59] is available for free without a rate limit.
+[37:03] It is my last resort, and I don't usually use it. But
+[37:07] if we're doing a lot of coding one day, we can use this.
+[37:11] Now, let's test it. Type '/new' to clear the session.
+[37:15] Let's ask it to change the title of our website.
+[37:19] I'm telling it to change the name of this website to 'CF
+[37:22] Games'. Let's see how it performs. In the background, it will use whatever model is free.
+[37:27] It might use a smaller model, but it gets the job done.
+[37:36] And you can see, it has successfully changed it. There's no problem.
+[37:48] Guys, it's changed. Now let's refresh and see. So, guys, let's go.
+[37:52] It's been great. No issues as such. So, here are five alternatives to Claude Code.
+[37:57] Through these, you can create a website, and that too for free.
+[38:01] All five options will be updated automatically, regardless of the number of models.
+[38:05] They'll keep coming for free. You just have to keep changing the model. And every week you'll get something.
+[38:10] I'll get a new model for free. So, this is my current setup. I'm using this setup.
+[38:14] I get all the coding done from him. And I'm quite happy with this setup. It's doing a great job.
+[38:18] And yes guys, the bonus steps that are still in this video
+[38:23] I would like to say that higher limits can be achieved in Antigravity.
+[38:27] You can get this through the AI Pro plan. And if you have a Jio SIM with a 5G plan,
+[38:32] Google has partnered with Jio to offer their AI Pro plan for free.
+[38:36] They're offering their AI Pro plan for free. So you can try this too.
+[38:41] You can claim it. Simply go to the MyJio app. You'll find a banner at the top.
+[38:45] Simply click on "Claim" and you'll be able to claim it.
+[38:50] And whatever email you have claimed it on, you have to log in with that same email
+[38:54] in Antigravity. So you'll find higher limits here, and you can get
+[38:58] to use Antigravity even more. So, guys, these are our five alternatives. Now, let me share
+[39:03] How do I use it? How do I build a website? I'm going to start with the Micro Tools I use.
+[39:07] how I build my websites. Because nowadays, so many AI websites look
+[39:11] generic or like a basic template. Let me
+[39:16] show you. If I search here, this is a generic website built
+[39:19] with AI. You can easily tell that it was made by AI, which ruins the impression.
+[39:24] It feels like a low-effort website, and your mood gets spoiled.
+[39:28] To prevent your website from looking like it was built with basic AI, I use a few tricks. I'll share them with you.
+[39:32] I'll give you some tips today. I'll tell you from personal experience how I make it.
+[39:36] And my website doesn't look like this. My website is very professional.
+[39:40] So today we'll create a live project of these five alternatives.
+[39:44] By using it. So now let's start this. So you must have noticed that this
+[39:48] How to open it. So I'm just going to close everything for now. And yes, guys.
+[39:52] And if you open the new terminal, you'll see the old terminal.
+[39:55] If you click on the cross on this, because this is not a close option.
+[39:59] There's a hide option. This will only hide your terminal. If you want to use the shortcut
+[40:02] If you want to open it from the Control-Tilde icon, you can also press that. So you can see
+[40:06] Yes, here's the shortcut. You can click on whatever shortcut is displayed on your machine.
+[40:10] You can open Terminal by pressing . This will open your existing Terminals.
+[40:14] Like I've run OpenCode here. I can enter some more commands here.
+[40:18] If you really want to close it, you'll find the dustbin icon. You can simply click on it.
+[40:22] You can click on it. Or you can find it here. This will actually change your terminal.
+[40:26] And yes, guys, you can also click the plus icon. This will let you
+[40:29] The new session on Antigravity will open. So, let's create a website.
+[40:34] I'll close this Tic-Tac-Toe game. I'll open another folder.
+[40:38] To do this, simply press Command-O or Control-O, and select the folder.
+[40:42] I have created a new folder here for the todo app.
+[40:46] Then I go to the Files tab, and you can see that my files are empty.
+[40:50] First, let me open a new terminal. And yes, guys, I explained this in the previous video.
+[40:54] I'm deploying to Cloudflare Pages and Cloudflare Workers.
+[40:59] I'll deploy it. You can also use Vercel, no problem. Netlify too,
+[41:02] you can use it. I'll explain the deploying part in detail in the next
+[41:06] video. In today's video, we'll just learn how to code in detail.
+[41:10] So first, we've opened a terminal here. Now, I'm using Astro. If
+[41:15] you're using Next.js, enter the Next.js create command. But of course, I'm using Astro.js.
+[41:20] I use it because it's the best for SEO. So I go to my
+[41:23] In the browser, I type Astro JS and click on Docs here.
+[41:28] I'm here. Then I go to installation. And here I get a command
+[41:32] is: npm create astro@latest. And yes, guys,
+[41:37] you'll need to have both Git and Node.js installed on your machine.
+[41:41] I've already uploaded videos to my channel. I have explained how to
+[41:45] install Node.js and how to install Git for Mac.
+[41:49] I've also explained how to install it for Windows.
+[41:54] No matter which machine you have, just watch these videos. You'll need to know how Node.js and
+[41:58] Git should be installed. You can watch my videos or someone else's to
+[42:02] understand. You just need to install Git and Node.js on your machine.
+[42:07] Once both are installed, all you have to do is copy these commands. Then, you'll see the terminal.
+[42:11] I'll go to the terminal. And here I am going to type npm create astro@latest followed by a space
+[42:16] and a dot. Then I'll press Enter. This will create the project inside this directory.
+[42:20] This will initialize our project. I'll enter the value here.
+[42:24] Then I'll hit enter again here. Then I'll hit enter again here.
+[42:28] This is our basic Astro template.
+[42:32] This will save us a lot of tokens for our AI agents.
+[42:37] Agents will do all this, so basically we are ending their limits.
+[42:41] You can do as much of the basic work as you can yourself. But the real work will be done by us.
+[42:46] We'll get it done by an AI agent. This would save us a lot of tokens.
+[42:50] So this will initialize our project. After this, we'll need to do something.
+[42:54] You'll need to incorporate skills into this project. And why you'll need them?
+[42:58] Let me explain. So, what are skills? They're a direction for our AI agent.
+[43:04] either defines a set of rules or tells it that it
+[43:09] How does it work? It prevents our AI agents from hallucinating.
+[43:13] They don't wander here and there. They simply know in advance that I have to do this work.
+[43:18] And I need something like that. They know our requirements.
+[43:22] So they do the work we need and give it to us. It's better for them too.
+[43:26] It would be better for us. So for that, we need to install some skills. Now
+[43:31] How to install skills? So we have to go to our browser and type
+[43:34] We need to develop skills. This is Vercel's website. They launched it. We need to
+[43:40] All skills are available there. So, the first skill I'll add is the Astro skill.
+[43:44] Because our AI agents don't know how to use AstroJS yet, or
+[43:49] Then they will check on the internet etc., who knows they might get wrong information, it is better than this.
+[43:53] We should provide them the correct information and they should go somewhere else.
+[43:57] There will be no need to waste tokens, they will see right here how to do it.
+[44:01] I will simply copy this command which is given to me here to install
+[44:06] To do it. So, if I didn't understand, I first went to skills. Here I searched
+[44:10] Astro Dan was the first one I got, the more installs I get in it, the better I will be.
+[44:15] I'll choose it because it's more authentic. Click here to find my
+[44:18] You'll find the command. I'll simply copy it. After copying, run it in the same terminal.
+[44:23] Where we did it, or open a new terminal if this one is closed. I'm here
+[44:27] I'll paste it in and press Enter. Then you'll need to type "Y" here and press Enter.
+[44:31] Press . Next, you need to select some coding agent here. For example,
+[44:36] I'll select Claude Code. You can toggle it off with the space bar.
+[44:40] I turned on the Claude Code by pressing space. Then I also used the kilo code here.
+[44:45] So I'm going to turn on the kilo code by pressing space. I'm going to go to Gemini here.
+[44:48] I'm going to use that too. But you don't see the Gemini option here.
+[44:52] There's no need to worry about Gemini or any of the other agents.
+[44:56] Neither by default which is standard nor dot agent skills use this folder.
+[45:00] You can see it here. It even says it uses anti-gravity.
+[45:05] It's universal. So you don't need to select it for them. You just
+[45:08] Select the Claude Code, if you have one. If you don't have one, select that too.
+[45:11] Don't select it. I don't have it, but I just mentioned it in the video.
+[45:14] I've got the kilo code. I'll enter it. Then I'll press Enter.
+[45:19] You'll find 'Global' and 'Project' options. I'm going to install the skills to the project.
+[45:23] I keep it in the same ID. What happens is that if I keep this folder in some other ID
+[45:28] Should I open it in another AI agent? Should I use it somewhere else or in another AI agent?
+[45:32] And if I use it on the computer, I don't need to worry much.
+[45:36] I have all the skills inside my code. Then I click on the project
+[45:40] I will enter it. After this, you will get the option of simulating or copy to.
+[45:44] Agents. I use Copy to Agents. What's in it is that we have different
+[45:48] Folders are created. A separate folder is for the Claude Code. A separate folder is for the Kilocode. And dot.
+[45:53] Agents, which is the universal folder, will be separate. So I'll click there. Then
+[45:57] After that, you'll be able to install it by clicking "Yes." You can see the different versions of the Kilocode.
+[46:01] A folder has been created. The cloud folder is separate, and the agents folder is separate. It's the same thing.
+[46:05] The skills will remain mD. But we'll be using multiple agents here. Therefore, we'll need to
+[46:10] This needs to be installed for all the agents we're going to use. So, first, Astro
+[46:14] That's the skill. Then we'll go back to the skill. After that, I'll use it.
+[46:18] I'm using the Web Design Guidelines skill. You can see how popular this skill is. So, this
+[46:25] There are universal guidelines for websites, which I like and everyone likes them.
+[46:30] So this teaches our AI agents what the website's
+[46:35] What are the guidelines, how much spacing should be given, how much margin should be given
+[46:39] And how to build a website, what you like and what you dislike.
+[46:43] This skill will be given to all our AI agents. So, I can simply command it.
+[46:47] I'll copy it exactly as is. It's the same process. So keep it the same. This time, I'll press Enter.
+[46:51] I will do it. Here you simply have to copy it to all agents. Then you have to enter it.
+[46:55] You have to give it. This skill will also be installed. You can see two of the agents.
+[46:59] The skills are in. Now, Astro and Web Design Guidelines. You can see the cloud
+[47:04] I'm also into code and so on. So, you can use any of these skills. Then,
+[47:08] Then I'll go back to sks.dev. And I'll use one last skill here, which
+[47:13] I use a lot, the Tailwind skill. Now we'll use Tailwind CSS
+[47:17] In our projects. Why? Because it's the industry standard. Using it
+[47:21] This is very good for our website because it removes unwanted CSS.
+[47:25] This reduces the amount of data in our files or projects. So, you should use Tailwind.
+[47:29] You don't need to code anything yourself here. AI will code it for us.
+[47:33] So, you simply type in "Tailwind" here.
+[47:38] You'll find a skill. Click on it. Then copy this command.
+[47:41] And you have to repeat the same process as you did normally.
+[47:46] Yes. After this, this skill will also be installed. So, we have three skills.
+[47:50] Installed which are our Astro Skill, Tailwind Skill and Web Design
+[47:54] Guideline skills. We need these three skills to make our website work well.
+[47:58] To create. If you use any other tools, add their skills, so that's yours too.
+[48:03] All the AI ​​agents will be working. Then I add a design MD to my
+[48:07] In the project which is Vercel's Design MD, I write Vercel Design MD.
+[48:12] I click on the first link I find on Google, which is getdesign.dev.
+[48:16] I go to this website. If you don't like Vercel's design
+[48:20] and you want some other website's design, like v0,
+[48:24] you can click on 'Get DESIGN.md', or
+[48:29] you can come to the home page where you will find all the DESIGN.md files.
+[48:34] And you'll see how many installs there are. And you can also sort by installs.
+[48:39] Yes. And you can see which websites you like best by going here.
+[48:43] For example, if you like Cloud's website, you might want to design something similar.
+[48:48] If you want your own website, you can copy its code. So, I need Vercel's code.
+[48:53] If I need it, I'll search for Simply Vercel here. Then I'll go here and find its code.
+[48:57] I'll copy it. Then I'll go into my terminal here and paste it.
+[49:01] What will happen is that a file gets downloaded inside our project folder.
+[49:05] This will be a design file and it will contain all the design data of Vercel.
+[49:11] That's the entire list. So all our AI agents will follow this design.
+[49:15] We'll use it and create our website just like this. Now we're almost done.
+[49:19] Okay, now all our work is done. After this, we have to tell
+[49:24] our AI agents that they must use all these skills.
+[49:29] First of all, we have to use this DESIGN.md. Instead of writing it in every prompt,
+[49:33] we can write it once. To do this, we need to create system instruction files.
+[49:38] These files are rules files. So, Claude uses
+[49:43] its own .clauderules file. Gemini uses .geminirules. GitHub Copilot uses .copilot-instructions,
+[49:49] and Cursor uses its .cursorrules file. So, whichever tool we are using,
+[49:54] like Gemini or Claude, we can create their respective rules files
+[49:57] too. And these files are loaded automatically by the agents.
+[50:02] First, they'll read what is written in these files, and only then they'll process
+[50:05] the prompt. So, first, I'll create an AGENTS.md file here. What this does
+[50:10] is act as a universal file that all agents follow.
+[50:15] But since many agents need their own rules files, we'll create those too.
+[50:19] So what I do is, first, I create the AGENTS.md file, and then
+[50:23] whatever I write in it, I will paste it into the rules files of all the other agents.
+[50:28] I'll do it. You don't have to do anything to create the file here. You simply need to create it here.
+[50:31] You have to double click on the blank area and you will see your file here.
+[50:36] Enter the name and press Enter. You can also click here to select New File.
+[50:40] You can also create a new file from here. Like I'm creating a .md file here.
+[50:45] All you need are these files. I created these four files. And here I go.
+[50:49] "Always use." So I've written in the AGENTS.md file: "Always use
+[50:54] Astro, Tailwind, and Web Design Guidelines skills for this project." Meaning
+[50:59] you must use these three skills in the project. And after this, I have written:
+[51:04] "Always use DESIGN.md for this project." So what will it do now? It will first
+[51:09] read whatever is written in AGENTS.md, and then
+[51:14] analyze our prompt. So we don't have to write these instructions again and again. Now,
+[51:18] I'll just copy this and paste it into the other rules files.
+[51:23] Let me paste it in. And then I'll save it. Now we're all set up.
+[51:27] So, first we'll use Gemini 3.5 Flash and simply
+[51:33] type: "Create a todo website with useful features". This prompt might seem simple or
+[51:40] short to you, and I haven't mentioned any other details here. But since
+[51:44] we're using Gemini, it plans the steps first.
+[51:48] So the website it creates will be quite detailed, comprehensive,
+[51:53] and beautiful, because we've provided it with the AGENTS.md file. It will use all of these
+[51:59] It will. So with this prompt, our DESIGN.md and AGENTS.md file instructions
+[52:04] will be loaded first. And see, all these skills and files that we
+[52:09] configured, it will use all of them to create this website. For example,
+[52:13] you can see here that it has read the design file first, followed by loading all the skills.
+[52:18] First, Astro skills, then Tailwind, then Web Design Guidelines.
+[52:22] And this also lets the agent know that we need to use Tailwind
+[52:26] in our project. We didn't have to explicitly prompt it to use Tailwind.
+[52:30] This makes our work even easier and also saves our tokens,
+[52:35] because it will create the exact website we need in one go.
+[52:39] We won't need to prompt it out again and again to get changes made.
+[52:44] You can see it is reading the Tailwind docs because we added the Tailwind skill.
+[52:49] It also provides a plan first, creating an implementation plan.
+[52:52] You can see here it has explained in full detail what it is going to do.
+[52:56] It lists all the steps and files, and now it has started working as well.
+[53:00] And you can see that all of this is happening completely free of charge. And how big is this?
+[53:04] The thing is, we can use all these things for free. So guys, I'm going to tell you about my
+[53:07] I'll keep sharing this on the channel. And in future videos, I'll go even further.
+[53:11] I'll tell you some good things. And even if you don't know how to code, you can still do it.
+[53:15] You'll be able to build websites better than a coder. I'll make you such a pro.
+[53:19] You don't have to do anything for this. All you have to do is subscribe to our channel. End
+[53:23] We need to show some support. This will give me even more motivation.
+[53:27] To bring even more great content. So guys, you can see it has made our
+[53:31] The website is ready. And now it's time to test it. You can click here.
+[53:35] You can skip it and do it alone. So, you can watch it.
+[53:40] It turned our entire website into a complete app. And it even ran it for us.
+[53:45] It's done. We didn't even have to run it. And these are all the files that
+[53:49] It has made the changes. You can go into each file and see what it coded.
+[53:54] You can accept each file individually or you can accept the changes individually.
+[53:59] And you can reject it. But I'll simply click Accept All here.
+[54:02] If you don't see this, you're probably currently in this view.
+[54:07] Then click on Changes and you will find all the changes.
+[54:11] Then you need to click Accept All here. Then, go back.
+[54:15] Now let's see what kind of website it has created for us. I'll copy the URL.
+[54:19] I'll copy it, then I'll go to my browser, paste the URL, and hit Enter.
+[54:23] And, guys, you can see what a great website it has created.
+[54:27] It looks almost identical to Vercel. And it even added a dark mode for us.
+[54:31] Oh my god, it has also added a command menu. For example, if
+[54:36] I type "New" here, we can add a new task. You see,
+[54:40] Such a detailed application has never been created in a single prompt.
+[54:46] People do build applications, but with the tips and tricks I've given you,
+[54:49] such a detailed and good app is created and ready in no time.
+[54:54] And that too in a single try, in a single query. Let's write "new task" here.
+[54:58] I'll set the priority to high, and you can see the colors changing here as well.
+[55:02] I'll set the due date to the 25th, and add tags here.
+[55:07] It has also added the subtasks checklist feature. For example, here is the task,
+[55:10] I'll add the tags. Since it has created a subtask checklist, I'll add them here.
+[55:15] New task. New subtask one. I'll add another subtask here.
+[55:22] I'll click Save Task. So I've filled this out, and I'll click Save.
+[55:26] And I can also toggle dark mode. But wait, our task...
+[55:29] has not been added. I don't think they have the backend integrated yet.
+[55:34] So now I will tell the agent that our task is not getting added.
+[55:38] We'll get this fixed by Antigravity, telling it that this is our task
+[55:42] which is not adding. So it will search for the issue and fix the bug for us.
+[55:48] And, guys, while that's happening, let me tell you about Git.
+[55:51] So what Git does is, it saves and tracks all our code for us.
+[55:57] In a way, let's say Antigravity or any AI agent makes a mistake,
+[56:02] and we need to go back to our old code. For that, you have to click here
+[56:07] on the third tab, which is the Source Control tab. If you don't have this initialized,
+[56:12] you will get an option to initialize repository, and you can simply click it.
+[56:16] After initialization, any changes you make will appear here. For example,
+[56:21] you created the project and then you liked it, or you made any changes.
+[56:24] You've tested it, and the change works perfectly. So what should you do?
+[56:29] Simply go to Changes and click the plus icon to stage. I'll check the website first.
+[56:33] Let's see if the changes Antigravity has made are working or not. So, we'll go
+[56:37] to the website, then let's try to add a task.
+[56:41] Wait, the task is still not showing. So this means that these changes...
+[56:45] are all bad changes made by the AI. So I'm going to discard them for each file one by one.
+[56:50] Or I can discard all changes at once by clicking the discard icon.
+[56:55] If I click the discard icon, all my changes will be discarded. For example, I
+[56:59] don't want to accept this for now. Instead, I'll discard all.
+[57:03] I'll click Changes and then click Discard All Files. What will this do?
+[57:07] All the incorrect changes made by Antigravity will be removed.
+[57:12] The code will go back to the previously working state. Then I'll tell the agent:
+[57:17] "I have discarded your changes as they were not working. The tasks are still not visible
+[57:24] in the task list, it's showing no tasks found." So I'll assign this task to it, and now
+[57:30] it will find a better way to fix this issue. And guys,
+[57:34] it has made the changes now. It has updated the files, so I'm going to
+[57:39] open the URL now and check if the new changes are working.
+[57:42] And yes! As you can see, we are now seeing tasks. I'll click on it.
+[57:46] I can see that all my tasks are visible here.
+[57:50] Let me add a new task here and show you. For example, let's create a task named 'Example',
+[57:54] I'll choose a priority, select a date, and save it here.
+[57:58] And you can see that our task is now saved and working perfectly. You can do this
+[58:03] to get all your bugs fixed. And since this is a
+[58:07] working change, we want to save it. Because if we start another task
+[58:11] and something goes wrong, we don't want to lose this progress.
+[58:16] So I'll accept the changes, and then commit them.
+[58:21] To do that, I'll go to the Source Control tab and stage the changes.
+[58:26] I'll click the plus icon for all changes, and then you'll see
+[58:30] a commit message box. You can write your commit message manually,
+[58:34] or you can click generate, and Antigravity will generate a perfect
+[58:39] commit message for you. After generating this, you will
+[58:44] click on Commit here, and you can see your commit message in the git history.
+[58:48] And now, even if Antigravity
+[58:53] makes any mistakes or breaks the code in the next task, you can simply revert it.
+[58:58] It will jump back to the last working commit. So for every task,
+[59:02] you should commit it. Start a task, complete it, and commit. If it fails,
+[59:07] just revert to the previous commit. This way, you can safely build your project.
+[59:12] Now our tool is working perfectly, and we did it all for free.
+[59:16] Now let me show you how to use the other tools. For example, here
+[59:19] we have this app name, but I don't like it. Let's change it. But wait,
+[59:23] our Antigravity limit has been reached, so we have to wait for a while.
+[59:28] So, first, I'll switch to the second alternative, which is OpenCode.
+[59:32] I'll close the Antigravity agent, or you can keep it open, it's up to you.
+[59:37] I'll open a new terminal here, and then I'll start OpenCode by running:
+[59:41] opencode and press Enter. Then I'll type /model to select the model.
+[59:45] I'll select a free model here. Let's select MiniMax M3 here,
+[59:50] because it is one of the best free models on the list. Now I
+[59:54] will tell it what to do. For example, the app name here,
+[59:57] I want to change it. So I'll write: "Change the name of this project to ToDo App as the
+[60:04] current name is Flow." So now it will read our code and do exactly what we asked.
+[60:10] It will perform the task, and you can see that all of this is completely free.
+[60:14] Also, if you want to perform a new task in Antigravity,
+[60:18] to avoid hitting limits, you should start each task in a new session.
+[60:24] To do that, just click on the plus icon to start a new session.
+[60:28] A new session will open, and you can get your work done there.
+[60:32] You just need to open a new session and repeat the process.
+[60:37] Do not chat too much in a single session, as it consumes a lot of context tokens,
+[60:42] and you will hit the limits faster. This is true for all AI agents.
+[60:47] Always start a new session for a new task. In OpenCode, you can
+[60:52] type /new to start a new session. And as you can see,
+[60:57] it has completed our changes. Let me refresh the website and see.
+[61:01] And yes, it has renamed our app to ToDo App.
+[61:05] Our third option is BlackboxAI. Here,
+[61:09] we can also get tasks done. For example, I
+[61:13] don't like this headline, so I'll tell it to change it to a better one.
+[61:20] It will take that task and update the headline for us.
+[61:23] I'm just asking for a minor change here so
+[61:27] we don't waste too much time. As you can see, it is asking me
+[61:31] what headline I want, so I'll reply: "You choose the best one."
+[61:36] It will automatically choose a suitable headline and update it. And of course,
+[61:41] you can select whichever model you want from the list.
+[61:44] Once the task is complete, I'll
+[61:48] close the terminal and return to the OpenCode terminal.
+[61:52] I'll type /new here as that task is finished. And Blackbox
+[61:56] has already done its job. Now for our fourth alternative:
+[62:00] that is Kilocode. Let me open its panel here. I'm going to close
+[62:05] OpenCode, and now Kilocode will show up here. Let me
+[62:09] get some work done with it to show you how it works. I'll ask it to
+[62:13] change this heading to a better one. And this
+[62:18] will update the code. Kilocode uses NVIDIA's
+[62:21] Nemotron model, which is an extremely good model. You can experiment with
+[62:25] different models to see what works best for your use case.
+[62:29] You should always select the best available model.
+[62:33] You can use all of these alternatives to get your coding tasks done.
+[62:37] And now let's look at our fifth alternative.
+[62:41] I'll open a new terminal and run OpenCode again.
+[62:44] Then, run the /model command and select
+[62:48] Auto Router from OpenRouter. This is our fifth option.
+[62:53] It runs on the same OpenCode CLI but uses OpenRouter to route requests.
+[62:57] This is our fifth alternative. So, if you're a student or
+[63:01] if you are looking for a job, or if you want to earn some extra income
+[63:06] on the side for financial freedom, check out the video on the left.
+[63:10] I explained how I went from being a jobless BTech graduate to earning 4 Lakhs a month.
+[63:16] Click on the video on the left to watch it.
+[63:20] If you want to see the entire playlist, click on the video on the right.
+[63:24] I've shared a complete playlist on earning with AI. That's all for
+[63:28] today's video. I will see you in the next video!

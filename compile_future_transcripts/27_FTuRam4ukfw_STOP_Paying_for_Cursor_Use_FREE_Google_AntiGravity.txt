@@ -1,0 +1,168 @@
+VIDEO #27: STOP Paying for Cursor! Use FREE Google AntiGravity Instead [HINDI]
+URL: https://www.youtube.com/watch?v=FTuRam4ukfw
+Published: 2025-11-28 | Duration: PT8M44S | Views: 7218 | Likes: 110 | Comments: 15
+Caption Tracks Available: English (en, manual)
+Transcript Track Used: English (en, manual)
+Tags (21): cursor vs antigravity, antigravity vs cursor 2.0, google antigravity vs cursor, cursor vs google antigravity, antigravity ide, antigravity code, antigravity demo, antigravity tutorial, google antigravity, antigravity review, antigravity vs bolt, antigravity google, antigravity gemini, antigravity ide test, antigravity ide tutorial, claude in antigravity, how to use antigravity, google antigravity ai, agent manager antigravity, antigravity vs lovable, google antigravity ide
+------------------------------------------------------------------------
+DESCRIPTION:
+Is Cursor AI getting too expensive? In this video, I show you how to use Google AntiGravity, a powerful and FREE Cursor alternative that is changing the way we code.
+
+I’ll walk you through exactly how to install it, set it up, and use its AI features to write code faster. If you are looking for a free AI code editor for macOS or Windows, you need to try this out.
+
+👇 In this video, we cover:
+
+- What is Google AntiGravity?
+- How it compares to Cursor AI.
+- Step-by-step installation guide.
+- Live coding demo & features.
+
+🔗 Links Mentioned:
+
+Download/Try Google AntiGravity here: https://antigravity.google/
+Google AntiGravity Chrome Extension: https://chromewebstore.google.com/detail/antigravity-browser-exten/eeijfnjmjelapkebgockoeaadonbchdd
+
+⏳ Timestamps:
+00:00 - Intro: Free Cursor Alternative 
+00:11 - Pricing & AI Models (Gemini/Sonnet) 
+00:59 - How to Download & Install 
+01:28 - Interface Tour: File Manager & AI Agent 
+01:51 - Agent Manager Explained 
+02:59 - Browser Preview Feature 
+03:42 - Hands-on: Building an Image Converter 
+04:06 - Planning Mode vs Fast Mode 
+04:34 - Settings & Auto-Execution 
+05:04 - Generating UI Designs with Imagen 
+06:20 - Code Generation & Review 
+07:02 - Running the Web App 
+07:55 - Testing the Application 
+08:11 - Current Limitations & Bugs 
+08:31 - Conclusion
+
+❤️ Support the Channel: If this video helped you save money on AI tools, please Like and Subscribe for more tech tutorials!
+
+#GoogleAntiGravity #CursorAlternative #FreeAIEditor #Coding #WebDevelopment #TechTutorial #AI
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] Hey guys, we finally have a free alternative to Cursor, from Google.
+[00:05] Google has launched its new AI code editor, and it's named AntiGravity.
+[00:11] It is AntiGravity, and you can confirm this by checking its pricing section.
+[00:16] It's completely free for now, offering features like Gemini 1.5 Pro and Sonnet.
+[00:21] These models are completely free to use. Plus, for now,
+[00:25] you get unlimited tab completions and unlimited command requests,
+[00:30] with generous rate limits. As you know, Cursor's plan is $20 a month,
+[00:36] so for now, you can use AntiGravity while it's free.
+[00:41] So today in this video, I'll tell you all about Google's AntiGravity.
+[00:45] I will also share some tips and tricks on how to use it, install it, and more,
+[00:50] so you can perfect your workflow. And your coding
+[00:54] experience will be very easy. Google AntiGravity also offers some unique features
+[00:59] that are not in Cursor. So guys, first of all, search for 'AntiGravity' on Google.
+[01:04] Or I'll put the link in the description. You can also
+[01:08] open it from there. After this, click on 'Download' here.
+[01:12] You can click on any download button. For example, if I click the download button in the top right corner,
+[01:16] I clicked the option, and as you can see, it's for macOS.
+[01:20] It is also available for Windows and Linux. So guys, you can download it from here.
+[01:24] After downloading, if you open it, you will see a screen like this.
+[01:28] Let me open a folder here for now. On the left side, you'll see
+[01:32] a file manager just like in VS Code.
+[01:37] On the right side, you'll find an AI agent powered by Gemini.
+[01:42] There's also Claude Sonnet and GPT. And you'll see the files in the middle here.
+[01:46] You can also find the Agent Manager here, which opens in a separate tab.
+[01:51] You can see it's open in a separate tab. Now you might be wondering,
+[01:55] about the agent we already had on the home screen versus the one in the Agent Manager.
+[01:59] Is there a difference? It's the same thing, but your main task will be coding
+[02:03] related work on the right. This one on the right is for you.
+[02:08] You can also see it here. In the AntiGravity tab, you'll see
+[02:13] all ongoing tasks visible. If I go back to my previous tasks,
+[02:17] I can delete them from here. Guys, I've been using this for a while, so
+[02:20] I'll explain everything from my experience. So, whatever tasks are running here,
+[02:24] what the Agent Manager does is, let's say you have a coding task
+[02:29] running here on the right side, but you need to run another task in parallel. So,
+[02:33] you can perform another task by going to the Agent Manager.
+[02:37] This task will be independent of the task on the right. So you can complete both tasks.
+[02:42] You can find them in this AntiGravity tab and see the progress of both.
+[02:46] You can see everything that's going on, and you'll get all notifications in your inbox.
+[02:51] You will know where to approve actions or see other details here.
+[02:56] I'll close this now. The next feature is
+[03:00] the browser preview. What happens is that Google AntiGravity
+[03:04] integrates with Chrome and can record your screen
+[03:09] or fix bugs by viewing everything happening in your browser.
+[03:13] It can fix frontend and backend bugs all at once.
+[03:17] It can also resize the Chrome window to view your website.
+[03:21] It can also check mobile responsiveness. For this, you need to install its extension.
+[03:26] You'll need to do this because it requires an extension. You might not find it by searching,
+[03:30] so I'll put the link in the description.
+[03:34] Just go to the link and add it to Chrome.
+[03:38] The extension will be installed. Now close this browser.
+[03:42] Let me create a new folder. We're going to create a project today,
+[03:46] which is an Image Converter. Go inside this folder and open AntiGravity.
+[03:51] You can type 'agy' followed by the folder name to open a window.
+[03:55] It will open AntiGravity in that folder. I'll open another window here.
+[03:59] Let me close it. Now I'm going to code in this window, so I'll write a prompt.
+[04:03] Before that, let me explain its features.
+[04:06] There are two modes here: Planning and Fast.
+[04:10] Planning goes into full detail and is a bit slow. Fast
+[04:14] can handle small tasks very quickly.
+[04:18] It doesn't require much thinking, so it's for simple tasks. Then here,
+[04:22] you can select the model. I'll use Gemini 1.5 Pro here.
+[04:26] You can mention any image or file. I'm going to give a proper
+[04:30] prompt here. You'll also find the AntiGravity settings down here.
+[04:34] Let me explain. Here's auto-execution. I've
+[04:37] set it to Turbo. You can set it to Auto or Off. If set to Off,
+[04:41] it will not auto-execute any commands in the terminal.
+[04:46] I'll put it on Turbo so everything is automated. Then
+[04:51] here's the review policy. I always follow it so it works seamlessly.
+[04:55] You can choose your preference. And the rest,
+[05:00] you can explore all the settings. Guys, there's Imagen in it, which is Google's
+[05:05] image generator. I have access to that too. So I told it what I like most.
+[05:10] First, show me example images of the UI. Then, I'll select one of those styles.
+[05:14] Then start coding. We'll see how to do that too.
+[05:18] Guys, let me prep it here and see what kind of website gets ready.
+[05:22] It gives us a plan. Within that plan, you can choose any
+[05:27] text and add a comment, like I did here.
+[05:32] Commenting on the download functionality, I asked to add 'Download ZIP' for
+[05:38] multiple files. Here, I'll click 'Add Comment'. This creates
+[05:43] a comment. You can add any number of comments this way.
+[05:47] I said in the first step that first,
+[05:51] it should create images of UI styles, and I'll choose the one I want.
+[05:55] I like the style. Here's how we can give you a taste of that style using Google Imagen.
+[06:00] It's providing images. You can see it generating images here.
+[06:04] So guys, it's given me three images here. One is Cyberpunk,
+[06:08] one is Glassmorphism, and the other is Minimal. I chose Glassmorphism.
+[06:12] To choose, simply type 'Glassmorphism' here and press Enter.
+[06:16] Just do that, and it will start coding. Let's see how it works.
+[06:20] It created the website for us. You can see some parts here.
+[06:24] You can accept it, or accept the entire file down here.
+[06:28] On the right side, you'll find the 'Accept All' button to accept the entire code.
+[06:32] I'll accept the entire code here. And now I
+[06:36] will preview and test the website. Guys, it has multi-file support,
+[06:41] which was missing before. So it's implemented here. I'm here
+[06:45] accepting all. Now I'll try to run the website.
+[06:49] Let's see what it does. Guys, it's got our website running.
+[06:53] You can see it says 'Previewing the website' here. So, guys, it's all
+[06:58] done. Now let me try running it. It looks very small.
+[07:02] The task is to run this website. So I'm using Fast to run the index.
+[07:06] If you want to select a file, write '@' and some letters to get
+[07:11] suggestions for files, and you can include them. I've added them here.
+[07:15] I've included it and given the command. Now it's running the website.
+[07:19] This will do it in our browser. It created a Python 3 server on port 8080.
+[07:24] It's now trying to open our browser. Let's see if
+[07:28] the browser opens or not. Guys, this 'Open Browser' feature
+[07:32] is quite buggy right now because it's in beta, so sometimes it works
+[07:37] and sometimes not. If I close and cancel it,
+[07:42] if the request isn't accepted, you'll have to start a new chat.
+[07:47] You can see it's not able to open it, so let's go.
+[07:52] I'm going to open it manually. You can see the website is open.
+[07:55] It is ready, let's try it out. I have selected a WebP image here.
+[07:59] If I want to convert this to JPG, I can do it here.
+[08:03] I'll click 'Convert and Download'. It converted my image.
+[08:08] So, the tool works perfectly, but it's missing a few features.
+[08:11] For example, I can't close it here anymore. I have no option.
+[08:14] I have to refresh. And there's no multi-file support here.
+[08:18] It added it, but hasn't opened the browser yet. So guys,
+[08:22] you'll find many bugs, but at least you can use it for free for now,
+[08:26] whether for bug fixes or creating a new website. So that's it, guys,
+[08:31] for today's video. If you liked it and want to see more content like this,
+[08:34] and want to know how to make coding easy with AI, subscribe to my channel.
+[08:39] So guys, see you in the next video. Until then, keep
+[08:42] Compiling the Future.

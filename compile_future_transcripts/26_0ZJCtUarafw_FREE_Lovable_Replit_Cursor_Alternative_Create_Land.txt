@@ -1,0 +1,118 @@
+VIDEO #26: FREE Lovable, Replit & Cursor Alternative! Create Landing Pages in Seconds (HINDI)
+URL: https://www.youtube.com/watch?v=0ZJCtUarafw
+Published: 2025-12-01 | Duration: PT5M50S | Views: 1769 | Likes: 67 | Comments: 14
+Caption Tracks Available: English (en, manual)
+Transcript Track Used: English (en, manual)
+Tags (18): landing page ai, ai landing page, ai for landing page, ai landing page creator, ai landing page maker, landing page framer ai, ai landing page design, ai landing page builder, create landing page with ai, ai landing page tutorial, ai landing page generator, create landing pages with ai, landing page, ai landing page builder 2025, best ai landing page builder, ai landing page builder free, best ai landing page generator, how to create landing pages with ai
+------------------------------------------------------------------------
+DESCRIPTION:
+Are you struggling to build a website for your business or portfolio? Stop paying expensive monthly fees for ClickFunnels or Wix. In this AI landing page tutorial, I demonstrate how to go from a blank screen to a live, published website in under a minute.
+
+We will cover how to use artificial intelligence to generate layout, copy, and images automatically. Whether you are a beginner looking for a "no-code" solution or a developer looking to speed up your workflow, this free AI tool is a game changer.
+
+👇 Resources Mentioned: 🔗 Google AI Studio (Free): aistudio.google.com
+
+⚡ What You'll Learn in This Video:
+00:00 - Intro
+00:30 - Google AI Studio & Gemini 3 Pro
+00:48 - Getting Started with AI Studio
+01:13 - AI Studio Interface Tour
+01:53 - Setting up the Model (Gemini 3.0 Pro)
+02:15 - Uploading Images/Context
+02:52 - Generating the Landing Page
+03:16 - Reviewing the Code & Preview
+03:34 - Exporting & Deploying
+04:24 - Running Locally (VS Code)
+04:56 - Installing Dependencies & Running
+05:33 - Conclusion
+
+💡 Why Use Google AI Studio? While tools like Lovable and Replit charge monthly fees for their "Agent" features, Google AI Studio gives you direct access to Gemini 3 Pro. This model rivals Claude 3.5 Sonnet in coding capabilities and offers a massive context window, allowing you to paste entire codebases and build complex features without spending a dime.
+
+📈 Search Keywords: Build SaaS for free, Google AI Studio tutorial, Gemini 3 Pro coding, Lovable AI alternative, Replit Agent free alternative, Vibe coding tutorial, AI web builder free, Generate website with AI, No-code SaaS builder 2025.
+
+#GoogleAIStudio #Gemini3Pro #SaaS #NoCode #WebDevelopment #LovableAI #Replit #AILandingPage #FreeWebsiteBuilder #WebDesign #ArtificialIntelligence #NoCode #LandingPageTutorial #AIWebsite #TechTutorial
+------------------------------------------------------------------------
+FULL TRANSCRIPT:
+[00:00] Hey guys! Today I will show you how to create landing pages for your website like this one.
+[00:05] I'll show you how to design these for free. Let's look at some examples.
+[00:10] All these landing pages were created by AI, and you can create the same.
+[00:16] For example, take a look at this page created entirely by AI. I'll show you this one today.
+[00:21] In this video, I'll walk you through creating landing pages just like this.
+[00:26] You don't need to do anything manually. Just type a prompt, and you're done.
+[00:30] Your landing page will be ready. For this, we'll use Google's AI Studio.
+[00:35] It's a very underrated tool, especially now that Gemini...
+[00:39] ...3 Pro is available for free. With this, we can...
+[00:43] ...create landing pages and websites. It handles all the frontend work.
+[00:48] To get started, search for "AI Studio" on Google and press enter.
+[00:52] I'll include the link, along with any other resources mentioned...
+[00:56] ...in the video description below. Click the first link for AI...
+[01:00] ...Studio.
+[01:04] You'll land on this page. Click "Get Started" in the top right corner.
+[01:08] Click it, and you'll see an interface like this.
+[01:13] You'll see a few things, like a "Playground". This is for temporary chats.
+[01:17] You can build small things here. But then, you have "Build" here.
+[01:21] Click on this tab. You can create as many frontends as you want here.
+[01:26] Whether you want to design web pages or landing pages, you can do it here.
+[01:30] I'll come back to that. Here is the Gallery, where you can find...
+[01:35] ...frontends designed by other users.
+[01:39] Yes, these are nice frontends that others have designed and shared.
+[01:44] Games are also being developed here. This AI builds very good frontends.
+[01:49] It will make it for you. So let's try it now. Pay attention here.
+[01:53] The model you want to select here is "Gemini 3.0 Pro".
+[01:58] You can choose between React TypeScript or Angular TypeScript.
+[02:02] I'll choose React here. Then there's the microphone section.
+[02:06] You can leave it, or use it to speak your prompt verbally...
+[02:11] ...to tell it what you need. You can also upload files here. For example...
+[02:15] ...if you have an idea or an existing image you want to recreate...
+[02:20] ...you can upload it here. This gives it an idea of what kind of website...
+[02:23] ...to create. You can provide images, audio, and video context. So guys...
+[02:28] ...we can generate it through Gemini. Go to Gemini and...
+[02:32] ...give it your idea, and it will suggest a proper name for you.
+[02:36] This makes our frontend even better...
+[02:40] ...because the prompt preparation is important.
+[02:43] It defines how our website will look and be built.
+[02:48] So here, I'm going to ask for a "Project and Task Management Tool".
+[02:52] I'll ask AI Studio to create this landing page. So, this is our script.
+[02:56] I'll copy this. Now I'll go to AI Studio and paste it.
+[03:00] I've pasted it. Now you'll see a "Build" button. Click on it.
+[03:04] This will start executing our code. It will start building the frontend landing page.
+[03:08] It will start writing the code. Let's see what it creates for us.
+[03:12] It's creating the page. You can see it generating files here.
+[03:16] And this is our code using Tailwind CSS.
+[03:21] It will create it. You can also download the code here as a ZIP file.
+[03:25] You can save it to Google Drive, or even export it to GitHub.
+[03:30] It can create a repo in your GitHub account. And the...
+[03:34] ...best part is that you can deploy this app directly from here. Just click it...
+[03:39] ...and your app will be deployed. That's the best feature. Now anyone...
+[03:43] ...if you want to share the link, you can deploy and share it directly.
+[03:47] Guys, now let's wait a moment while it gets our frontend ready.
+[03:52] If there are errors, it will fix them automatically. You can see it happening.
+[03:56] You can click on the code to see what it's doing. And it has given us...
+[04:00] ...our website is ready, so quickly! We can make it full screen.
+[04:04] Let's see how it looks. Guys, it made a pretty good website.
+[04:08] It looks very professional. The features are there. Pricing isn't working yet because...
+[04:13] ...those are separate pages. You need to set up billing to deploy this project.
+[04:17] That's important. I'll skip deployment for now as this is my temporary account...
+[04:20] ...without billing setup. So I'll just download the code and use it.
+[04:24] I'll run it locally. My code is downloaded. I'll open it now.
+[04:28] I'll unzip it. After unzipping, I'll open it in VS Code.
+[04:32] Let me open it. If you haven't seen the AntiGravity video...
+[04:36] ...I've already made one. You can get any coding done for free with it.
+[04:40] You can find that video on our channel. Look for...
+[04:44] "I learned how to code for free with Google AntiGravity."
+[04:48] I explained it simply there. You should definitely check it out. Now moving on...
+[04:52] ...back to our code. This is the code it created. If we want to run it locally...
+[04:56] ...we need to type `npm i`. This will install the node modules.
+[05:00] It installs the dependencies. Then we check `package.json`.
+[05:04] We see a `dev` script. So we'll type `npm run dev`.
+[05:08] Our frontend is now running. Copy this link.
+[05:12] Go to your browser and paste the link.
+[05:16] You can see the same landing page is now on your local network.
+[05:22] You can make changes if you don't like something.
+[05:26] You can tell it to change things, and make iterations.
+[05:29] You can get anything changed. You can even create multiple pages. So guys, that's it...
+[05:33] ...for today's video. If you want more AI-related videos, subscribe to our channel.
+[05:38] Subscribe so I can let you know about new free AI tools...
+[05:42] ...and how to use them on a budget. So guys, that's all for today's...
+[05:46] ...video. I'll see you in the next one. Until then, keep compiling...
+[05:49] ...the Future.
